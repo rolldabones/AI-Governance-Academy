@@ -9,6 +9,8 @@ This repository, including all program templates, publications and companion fil
 
 You are free to share and adapt this material for non-commercial purposes, provided you give appropriate credit to Son-U Michael Paik, indicate if changes were made and distribute any derivatives under the same license. Commercial use requires prior written permission.
 
+One figure is excepted: the adapted Business Model Canvas in [*The Goalie and the Toolbox*](the-goalie-and-the-toolbox.md), Tool 5, is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License, as its caption states.
+
 The canonical license text governs: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 Human-readable summary: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -1,12 +1,12 @@
 # AI Governance Academy
 
-Version 1.29.3 | 2026-11-29 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
+Version 1.30.0 | 2026-11-29 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
 
-**Acceptance status at version 1.29.3 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
+**Acceptance status at version 1.30.0 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
 
 **Caution.** The templates were last accepted with residuals under [tests.md](tests.md), not without them: in 1 of 27 samples of the accepting run the model still stated a Client fact the Profile Block does not give, two samples of that run glossed the principles outside their canonical forms, and the program spines have not been checked against a delivered program. Every output rests on the human check at Workflow item 5.
 
-This repository has two halves. The first is the Client Content Prompt Pack: eight prompt templates that generate Client-specific sales and delivery content for the AI Governance Academy program options. The second is the Publications: seventeen client-facing pieces, from an essay on how to characterize AI output to a reading of the agentic-commerce stack of 2026 as Informed Intent instruments, an introductory primer on following one request through an enterprise AI service and a unit on strategy for choosing open or closed AI models, published here as the text of record and indexed in [PUBLICATIONS.md](PUBLICATIONS.md). The halves share one version number, one license and one closing line. After the Publications, one entry points to work in progress outside this repository.
+This repository has two halves. The first is the Client Content Prompt Pack: eight prompt templates that generate Client-specific sales and delivery content for the AI Governance Academy program options. The second is the Publications: eighteen client-facing pieces, from an essay on how to characterize AI output to a reading of the agentic-commerce stack of 2026 as Informed Intent instruments, an introductory primer on following one request through an enterprise AI service, a unit on strategy for choosing open or closed AI models and a field guide for building governance, risk management and compliance where there is none, published here as the text of record and indexed in [PUBLICATIONS.md](PUBLICATIONS.md). The halves share one version number, one license and one closing line. After the Publications, one entry points to work in progress outside this repository.
 
 ## Client Content Prompt Pack
 
@@ -88,7 +88,7 @@ Templates 02 to 08 state these rules in their own Style Rules, because a model s
 
 ## Publications
 
-Seventeen client-facing publications sit beside the templates, each the text of record for its piece. None is a program template and no Output Contract applies to any of them. [PUBLICATIONS.md](PUBLICATIONS.md) indexes them with each piece's kind, length, occasion and citation.
+Eighteen client-facing publications sit beside the templates, each the text of record for its piece. None is a program template and no Output Contract applies to any of them. [PUBLICATIONS.md](PUBLICATIONS.md) indexes them with each piece's kind, length, occasion and citation.
 
 | File | Title | Date |
 |---|---|---|
@@ -109,6 +109,7 @@ Seventeen client-facing publications sit beside the templates, each the text of 
 | [the-boundary-and-the-limit.md](the-boundary-and-the-limit.md) | *The Boundary and the Limit* | 17 November 2026 |
 | [systems-architecture-for-ai.md](systems-architecture-for-ai.md) | *Systems Architecture for AI* | 22 November 2026 |
 | [the-supplier-and-the-customer.md](the-supplier-and-the-customer.md) | *The Supplier and the Customer* | 22 November 2026 |
+| [the-goalie-and-the-toolbox.md](the-goalie-and-the-toolbox.md) | *The Goalie and the Toolbox* | 29 November 2026 |
 
 ## Work in progress
 
@@ -131,7 +132,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.29.3. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
+> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.30.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -140,6 +141,8 @@ A machine-readable citation is in [CITATION.cff](CITATION.cff).
 This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 You are free to share and adapt this material for non-commercial purposes, provided you give appropriate credit to Son-U Michael Paik, indicate if changes were made and distribute any derivatives under the same license. Commercial use requires prior written permission.
+
+One figure is excepted: the adapted Business Model Canvas in [*The Goalie and the Toolbox*](the-goalie-and-the-toolbox.md), Tool 5, is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License, as its caption states.
 
 Commercial use, including a Client's use in its own operations, is set out in [LICENSING.md](https://github.com/rolldabones/rolldabones/blob/main/LICENSING.md).
 
