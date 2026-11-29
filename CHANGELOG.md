@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.30.4] – 2026-11-29
+
+Patch release: one sentence of *The Goalie and the Toolbox* is reworded on the author's instruction. Prepared with Claude, approved by Michael Paik.
+
+- **`the-goalie-and-the-toolbox.md`, Section 2:** "The goalie also stands in front of a second net." now reads "The goalie also has more to stop now." A goalie guards one net, and the image did not hold. No statement of law, standard or fact changes.
+- **No template text changes.** Templates 01 to 08 change only in the version on their masthead line, which is outside the tested text; the acceptance status is the one run A10 set and reads as it did.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.30.4. No file is added, removed, renamed or moved.
+
 ## [1.30.3] – 2026-11-29
 
 Patch release: three sources of *The Goalie and the Toolbox* that had been read through a page-summarizing fetch were read on screen the same day, and one qualifier the source carries is restored. Prepared with Claude, approved by Michael Paik.
