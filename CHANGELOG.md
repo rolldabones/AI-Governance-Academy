@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.30.1] – 2026-11-29
+
+Patch release: a full proofread of *The Goalie and the Toolbox* after its first publication the same day, on Michael Paik's instruction. Prepared with Claude, approved by Michael Paik.
+
+- **`the-goalie-and-the-toolbox.md`:** one name corrected (Hanna Hasl-Kelchner, the author of *The Business Guide to Legal Literacy*, misspelled in v1.30.0) and one firm name put in its standing form (CUBE Consulting & Communications). One sentence added to Tool 10 at the ⚠ mark, on his ruling of the same day: until counsel in a jurisdiction has said otherwise in writing, the firm works on the assumption that its communications with its lawyers, in-house ones included, may not be protected; no law is stated. Thirteen corrections of wording and punctuation that change no statement: United States English in four places ("Reorient", "more expensive", "Agree on" twice), two names made precise (Oliver Wendell Holmes Jr., the United States Securities and Exchange Commission) and seven sentences recast or repunctuated.
+- **No template text changes.** Templates 01 to 08 change only in the version on their masthead line, which is outside the tested text; the acceptance status is the one run A10 set and reads as it did.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.30.1. No file is added, removed, renamed or moved.
+
 ## [1.30.0] – 2026-11-29
 
 Minor release on Michael Paik's express request of 29 November 2026 (KST): an eighteenth publication, `the-goalie-and-the-toolbox.md`, *The Goalie and the Toolbox*, a field guide and the origin story of this account, which consolidates four of the author's working documents written for firms without governance, risk management and compliance, brings each up to date and shows how to use AI to do the work. January 2027's addition under the additions budget, brought forward by his ruling of that day, so January 2027 carries no further addition. Home ruled the same day: this repository, because `grc`, which held the earlier reading of *Ten Tools*, was archived on 26 November 2026. Prepared with Claude, approved by Michael Paik.
