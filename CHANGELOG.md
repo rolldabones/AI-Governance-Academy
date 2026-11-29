@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.29.3] – 2026-11-29
+
+Patch release: the disclosure paragraph of *The Boundary and the Limit* states the Claude Partner Network status in the wording Michael Paik approved on 29 November 2026. Prepared with Claude, approved by Michael Paik.
+
+- **`the-boundary-and-the-limit.md`, disclosure paragraph:** one sentence added after the Perplexity, ForHumanity and MindStudio sentence: "GRC Solutions Korea is working toward a partnership with Anthropic through the Claude Partner Network." No OpenAI partner-network wording is added. The paper stays at version 1.4 of 17 November 2026, as it did for the front-matter changes of v1.25.1 and v1.25.4: the change is a disclosure, not the argument. The author note is unchanged; it makes no partner-network statement, so the two agree.
+- **No template text changes.** Templates 01 to 08 change only in the version on their masthead line, which is outside the tested text; the acceptance status is the one run A10 set and reads as it did.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.29.3. No file is added, removed, renamed or moved.
+
 ## [1.29.2] – 2026-11-26
 
 Patch release: pointers and wording. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.

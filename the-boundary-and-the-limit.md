@@ -559,7 +559,7 @@ James Brian Quinn, whose class I attended in Japan in 1992, taught me to ask wha
 
 ## Declaration of interest
 
-I am the founder and CEO of GRC Solutions Korea, which sells training, education and consulting in governance, risk management and compliance, including the practice described in Sections 3 and 12. I am a director of CUBE Consulting & Communications and a board advisor to Hoppe Marine GmbH. GRC Solutions Korea is a Perplexity Implementation Partner and a ForHumanity licensee for the Independent Audit of AI Systems, and CUBE is a MindStudio Agency Partner. I use products of the AI providers named in Section 1. No funding was received for this paper.
+I am the founder and CEO of GRC Solutions Korea, which sells training, education and consulting in governance, risk management and compliance, including the practice described in Sections 3 and 12. I am a director of CUBE Consulting & Communications and a board advisor to Hoppe Marine GmbH. GRC Solutions Korea is a Perplexity Implementation Partner and a ForHumanity licensee for the Independent Audit of AI Systems, and CUBE is a MindStudio Agency Partner. GRC Solutions Korea is working toward a partnership with Anthropic through the Claude Partner Network. I use products of the AI providers named in Section 1. No funding was received for this paper.
 
 ## Statement on the use of AI
 
