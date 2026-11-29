@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.30.3] – 2026-11-29
+
+Patch release: three sources of *The Goalie and the Toolbox* that had been read through a page-summarizing fetch were read on screen the same day, and one qualifier the source carries is restored. Prepared with Claude, approved by Michael Paik.
+
+- **`the-goalie-and-the-toolbox.md`, Section 20:** the second question of the Department of Justice's *Evaluation of Corporate Compliance Programs* (updated September 2024) asks whether the program is adequately resourced and empowered to function effectively; the guide had dropped "effectively". Read on screen without change to the text: the same document's questions on emerging technology and on access to data, Items 1A and 3 of SEC Form 10-K and the nine block names in *Business Model Generation*.
+- **No template text changes.** Templates 01 to 08 change only in the version on their masthead line, which is outside the tested text; the acceptance status is the one run A10 set and reads as it did.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.30.3. No file is added, removed, renamed or moved.
+
 ## [1.30.2] – 2026-11-29
 
 Patch release: five references in *The Goalie and the Toolbox* that had been checked against bibliographic records only were read at a source the same day, on Michael Paik's instruction, and one of them is now stated exactly. Prepared with Claude, approved by Michael Paik.
