@@ -6,6 +6,8 @@ Son-U Michael Paik · CEO, GRC Solutions Korea
 
 29 November 2026 · revised 30 November 2026
 
+Korean edition: [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a machine draft under the author's line review (초벌 번역, 저자 검토 중). This English text is the text of record.
+
 ---
 
 ## Preface

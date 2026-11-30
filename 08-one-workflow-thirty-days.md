@@ -1,6 +1,6 @@
 # Prompt Template 08: One Workflow, Thirty Days
 
-Version 1.31.0 | 2026-11-30 | License: CC BY-NC-SA 4.0 | Program constants: 30 Days | by proposal
+Version 1.32.0 | 2026-11-30 | License: CC BY-NC-SA 4.0 | Program constants: 30 Days | by proposal
 
 ---
 
