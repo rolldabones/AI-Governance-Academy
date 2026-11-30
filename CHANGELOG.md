@@ -2,6 +2,18 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.31.0] – 2026-11-30
+
+Minor release: *The Goalie and the Toolbox* is revised the day after its first publication, after a fresh evaluation on Michael Paik's instruction of 30 November 2026 (KST). Two points of United States federal law that the guide's own subjects call for are added, each read at its source that day, and seven passages are tightened. Prepared with Claude, approved by Michael Paik.
+
+- **`the-goalie-and-the-toolbox.md`, Tool 10 (Section 13), added:** a paragraph on privilege and AI tools stating *United States v. Heppner*, No. 25 Cr. 503 (JSR) (S.D.N.Y. Feb. 17, 2026), and *Warner v. Gilbarco, Inc.*, No. 2:24-cv-12333 (E.D. Mich. Feb. 10, 2026), both read in full, as trial-level rulings on their facts, with the working rule that follows. Later rulings were not read and are not stated.
+- **Tool 7 (Section 10), added:** 15 U.S.C. § 7001(h), under which a contract may not be denied legal effect solely because an electronic agent took part in forming it, so long as the agent's action is legally attributable to the person to be bound; how that applies to an AI agent is left to counsel.
+- **Tightened, no statement of law changed:** Section 1's table of scarcities, whose rows did not correspond, is now a sentence and a list; Tool 2, one sentence reworded; Tool 3, *Mata* dated and followed by the *Heppner* court's remark on later cases; Tool 4, the diagram's two unnumbered arrows explained, "checks first" withdrawn as unsupported, "no legal personality" replaced by "answers for nothing" because no authority was cited for it, and the caution on a model's arithmetic limited to arithmetic produced without running a calculation; Tool 8, "in five years" replaced by "in time"; Section 20, a *Watch for* paragraph added; Section 23, the count of added areas corrected to five.
+- **Source note:** the two rulings and the two sections of Title 15 added with their read date; SWOT's origin, formerly Unknown, now cites Puyt, Lie and Wilderom, *Long Range Planning* 56, no. 3 (2023): 102304, read in the abstract only; the origin of the five change strategies stays Unknown. Section 22 gains one row. The date line reads "29 November 2026 · revised 30 November 2026".
+- **Read again without change:** DOCTRINE.md section 8 and the Slow AI Kitchen's five operating rules, word for word; all anchors and links; the Mermaid diagram and the canvas, seen rendered on GitHub; the Department of Justice's *Evaluation of Corporate Compliance Programs* (still the September 2024 update); ISO 31000:2018 and the ISO 9001:2026 announcement. The iso.org page for ISO 37301 could not be opened in a browser this day and was not re-read.
+- **No template text changes.** Templates 01 to 08 change only in the version on their masthead line, which is outside the tested text; the acceptance status is the one run A10 set and reads as it did.
+- README, the template mastheads, `PUBLICATIONS.md` (the guide's length to 22,300 words) and `CITATION.cff` to v1.31.0. No file is added, removed, renamed or moved.
+
 ## [1.30.4] – 2026-11-29
 
 Patch release: one sentence of *The Goalie and the Toolbox* is reworded on the author's instruction. Prepared with Claude, approved by Michael Paik.
