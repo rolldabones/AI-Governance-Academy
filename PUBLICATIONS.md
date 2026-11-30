@@ -1,6 +1,6 @@
 # AI Governance Academy: publications
 
-**The index of the eighteen client-facing publications · v1.32.0 · 30 November 2026 (Korea Standard Time, KST)**
+**The index of the eighteen client-facing publications · v1.33.0 · 30 November 2026 (Korea Standard Time, KST)**
 
 Eighteen client-facing publications sit beside the prompt templates of the [AI Governance Academy](README.md), each the text of record for its piece, dated with its first publication and described by the occasion its own masthead names. None is a program template and no Output Contract applies to any of them.
 
@@ -23,51 +23,51 @@ Eighteen client-facing publications sit beside the prompt templates of the [AI G
 | [the-boundary-and-the-limit.md](the-boundary-and-the-limit.md) | *The Boundary and the Limit* | 17 November 2026 | working paper | 19,300 | none; the fuller treatment of the theory of the firm that *The Core and the Capability* left out; dedicated to Jerry Evensky |
 | [systems-architecture-for-ai.md](systems-architecture-for-ai.md) | *Systems Architecture for AI* | 22 November 2026 | introductory primer | 5,600 | Eli the Computer Guy's lecture *Systems Architecture for AI Introduction*, published 21 November 2026 (US Pacific time) |
 | [the-supplier-and-the-customer.md](the-supplier-and-the-customer.md) | *The Supplier and the Customer* | 22 November 2026 | unit on strategy | 8,400 | the author's LinkedIn post of 22 November 2026 on Anthropic, Figma and Claude Design |
-| [the-goalie-and-the-toolbox.md](the-goalie-and-the-toolbox.md) | *The Goalie and the Toolbox* | 29 November 2026 | field guide | 22,300 | none; the author's own working documents of 2003, 2008, 2018 and 2019, consolidated, brought up to date and shown with AI to help do the work; the origin story of this account |
+| [the-goalie-and-the-toolbox.md](the-goalie-and-the-toolbox.md) | *The Goalie and the Toolbox* | 29 November 2026 | field guide | 23,700 | none; the author's own working documents of 2003, 2008, 2018 and 2019, consolidated, brought up to date and shown with AI to help do the work; the origin story of this account |
 
 The date is the masthead date of first publication; *The Map and the Pair* is in its third edition: the second was revised the same day, and the third, of 15 November 2026, adds Section 11, a second reading on the release of 26 October 2026; the CHANGELOG entries of 15 October and 15 November 2026 record the changes. *Sounds Good* carries an amendment of 4 November 2026 (section 8, the Deloitte review), recorded in the CHANGELOG entry of that date. The story of *The Turtle and the Phoenix* is also published as an essay at https://redcaps.substack.com/p/the-turtle-and-the-phoenix; the file here adds the facilitation kit. Words are counted with `wc -w` at v1.20.0 (the board reading guide at v1.21.0, *The Evidence and the Exit* at v1.22.0, *The Map and the Pair* at v1.23.0, the field map and *The Core and the Capability* at v1.24.0, *The Boundary and the Limit* at v1.25.0, *Systems Architecture for AI* at v1.26.0, *The Supplier and the Customer* at v1.27.0) and rounded to the nearest hundred.
 
 *The Evidence and the Exit* has a Korean edition, [증거와 출구](https://github.com/rolldabones/AI-Governance-Academy-ko-wip/blob/main/the-evidence-and-the-exit-ko.md), in the parallel Korean repository, archived on 26 November 2026 as a machine draft whose line review was not completed, [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip). It is a machine draft under the author's review (초벌 번역, 저자 검토 중), and the English text here is the text of record.
 
-*The Goalie and the Toolbox* has a Korean edition, [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), kept in this repository beside the English, on the author's ruling of 30 November 2026 that Korean is limited to the book and this guide (see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md)). It is translated from v1.31.0 and is a machine draft under the author's line review (초벌 번역, 저자 검토 중); the English text is the text of record. It is a translation, not a further publication: the count stays eighteen and it is outside the additions budget.
+*The Goalie and the Toolbox* has a Korean edition, [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), kept in this repository beside the English, on the author's ruling of 30 November 2026 that Korean is limited to the book and this guide (see [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md)). It is translated from v1.31.0, with the additions of v1.33.0 translated in the same way, and is a machine draft under the author's line review (초벌 번역, 저자 검토 중); the English text is the text of record. It is a translation, not a further publication: the count stays eighteen and it is outside the additions budget.
 
 ## How to cite a publication
 
-> Paik, Son-U Michael. *Sounds Good*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/sounds-good.md
+> Paik, Son-U Michael. *Sounds Good*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/sounds-good.md
 
-> Paik, Son-U Michael. *The Turtle and the Phoenix*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-turtle-and-the-phoenix.md
+> Paik, Son-U Michael. *The Turtle and the Phoenix*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-turtle-and-the-phoenix.md
 
-> Paik, Son-U Michael. *Law Firm AI Deployment Spec v2*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/law-firm-ai-deployment-spec.md
+> Paik, Son-U Michael. *Law Firm AI Deployment Spec v2*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/law-firm-ai-deployment-spec.md
 
-> Paik, Son-U Michael. *Slow AI for the Chief Legal Officer*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/slow-ai-for-the-chief-legal-officer.md
+> Paik, Son-U Michael. *Slow AI for the Chief Legal Officer*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/slow-ai-for-the-chief-legal-officer.md
 
-> Paik, Son-U Michael. *The Compression and the Harness*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-compression-and-the-harness.md
+> Paik, Son-U Michael. *The Compression and the Harness*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-compression-and-the-harness.md
 
-> Paik, Son-U Michael. *The Map and the Pair*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-map-and-the-pair.md
+> Paik, Son-U Michael. *The Map and the Pair*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-map-and-the-pair.md
 
-> Paik, Son-U Michael. *The Artificial Familiar*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-artificial-familiar.md
+> Paik, Son-U Michael. *The Artificial Familiar*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-artificial-familiar.md
 
-> Paik, Son-U Michael. *The Philosopher-King Test*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-philosopher-king-test.md
+> Paik, Son-U Michael. *The Philosopher-King Test*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-philosopher-king-test.md
 
-> Paik, Son-U Michael. *Using Claude for Legal with The Slow AI Kitchen*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/using-claude-for-legal-with-the-slow-ai-kitchen.md
+> Paik, Son-U Michael. *Using Claude for Legal with The Slow AI Kitchen*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/using-claude-for-legal-with-the-slow-ai-kitchen.md
 
-> Paik, Son-U Michael. *The Mandate and the Switch*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-mandate-and-the-switch.md
+> Paik, Son-U Michael. *The Mandate and the Switch*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-mandate-and-the-switch.md
 
-> Paik, Son-U Michael. *Final Liability Rests with the Human: Board Reading Guide*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/board-reading-guide.md
+> Paik, Son-U Michael. *Final Liability Rests with the Human: Board Reading Guide*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/board-reading-guide.md
 
-> Paik, Son-U Michael. *The Evidence and the Exit*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-evidence-and-the-exit.md
+> Paik, Son-U Michael. *The Evidence and the Exit*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-evidence-and-the-exit.md
 
-> Paik, Son-U Michael. *Claude's Plugin Families and The Slow AI Kitchen*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/claude-plugin-families-and-the-slow-ai-kitchen.md
+> Paik, Son-U Michael. *Claude's Plugin Families and The Slow AI Kitchen*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/claude-plugin-families-and-the-slow-ai-kitchen.md
 
-> Paik, Son-U Michael. *The Core and the Capability*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-core-and-the-capability.md
+> Paik, Son-U Michael. *The Core and the Capability*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-core-and-the-capability.md
 
-> Paik, Son-U Michael. *The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*. Working paper, version 1.4. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md
+> Paik, Son-U Michael. *The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*. Working paper, version 1.4. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md
 
-> Paik, Son-U Michael. *Systems Architecture for AI: Following One Request through an Enterprise AI Service*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/systems-architecture-for-ai.md
+> Paik, Son-U Michael. *Systems Architecture for AI: Following One Request through an Enterprise AI Service*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/systems-architecture-for-ai.md
 
-> Paik, Son-U Michael. *The Supplier and the Customer: Choosing Whether and How to Build Open or Closed AI Models into a Product or Service*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-supplier-and-the-customer.md
+> Paik, Son-U Michael. *The Supplier and the Customer: Choosing Whether and How to Build Open or Closed AI Models into a Product or Service*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-supplier-and-the-customer.md
 
-> Paik, Son-U Michael. *The Goalie and the Toolbox: All I Knew before AI, Brought up to Date*. In AI Governance Academy, v1.32.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox.md
+> Paik, Son-U Michael. *The Goalie and the Toolbox: All I Knew before AI, Brought up to Date*. In AI Governance Academy, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox.md
 
 A machine-readable citation for the repository as a whole is in [CITATION.cff](CITATION.cff).
 
