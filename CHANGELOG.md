@@ -2,6 +2,15 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.33.1] – 2026-12-01
+
+Patch release: the source note of *The Goalie and the Toolbox* is made consistent on authorship, on Michael Paik's ruling of 1 December 2026 (KST) that he wrote *Ten Tools* alone and that his rights suffice. Raised by the week 2 Reading List. Prepared with Claude (claude-opus-5-5); released by Michael Paik.
+
+- **Corrected, in both languages:** Section 22 described Appendix A of *Ten Tools* as giving "the authors' backgrounds", which read against the source note's statement that all four originals are his. Appendix A is now described as the profile of the legal team the handbook was written for.
+- **Clarified, in both languages:** the source note names (주)사내로, publisher of the printed Korean edition, as the former name of GRC Solutions Korea.
+- **Korean house terms, Korean edition only:** the doctrine wording approved for grcskorea.com on 30 November 2026 is carried into the Korean text, as Michael Paik asked that day: the three doctrine sentences in the approved form (Slow AI with ~거나, so that failing any one test bars deployment; Informed Intent with 가동하지 않으며; Final Liability with 결과의 책임 and 이름이 명시된 인간 책임자); "govern" as 통제하다 and "governed" as 거버넌스가 적용된, in place of 거버넌스하다 and 거버넌스되다; "named" as 이름이 명시된 and "owner" as 책임자 (35 lines). No 청렴 and no GRCnext™ Exits appear in the guide, so the Red Book's 정직하게 and 출구 need no change here. The English text is unchanged by this item.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.33.1. No template text changes; the acceptance status reads as it did. No file is added, removed, renamed or moved.
+
 ## [1.33.0] – 2026-11-30
 
 Minor release: *The Goalie and the Toolbox* is checked against the printed Korean edition of *Ten Tools*, *Toolbox for In-House Counsel*, on Michael Paik's instruction of 30 November 2026 (KST), and what the guide had missed is added to the English and the Korean alike. Prepared with Claude (claude-opus-5-5); released by Michael Paik.

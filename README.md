@@ -1,8 +1,8 @@
 # AI Governance Academy
 
-Version 1.33.0 | 2026-11-30 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
+Version 1.33.1 | 2026-12-01 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
 
-**Acceptance status at version 1.33.0 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
+**Acceptance status at version 1.33.1 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
 
 **Caution.** The templates were last accepted with residuals under [tests.md](tests.md), not without them: in 1 of 27 samples of the accepting run the model still stated a Client fact the Profile Block does not give, two samples of that run glossed the principles outside their canonical forms, and the program spines have not been checked against a delivered program. Every output rests on the human check at Workflow item 5.
 
@@ -132,7 +132,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.33.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
+> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.33.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
