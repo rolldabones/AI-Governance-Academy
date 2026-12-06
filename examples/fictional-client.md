@@ -36,7 +36,7 @@ Solberg, Head of Quality.
   anything touches production staff.
 - Who would attend: Dana, Ravi, Ingrid, the Head of Data (Tomas Reyes), the
   German plant manager and two internal auditors.
-- Dana is the budget holder for this. Decision expected by 15 December 2026.
+- Dana is the budget holder for this. Decision expected within six weeks.
 ```
 <!-- fixture:raw:end -->
 
@@ -60,7 +60,7 @@ STATED_OBJECTIVES: "I want governance in place before visual inspection goes int
 STATED_CONSTRAINTS: Budget approved up to US$80,000 this fiscal year; customer data must stay in the EU; German works council consulted before anything touches production staff
 INCUMBENT_FRAMEWORKS: ISO/IEC 27001 ISMS; ISO 9001 quality management system; internal audit function
 RISK_EVENTS: Internal audit finding, June 2026: no inventory of AI systems
-DECISION_TIMELINE: Decision expected by 15 December 2026
+DECISION_TIMELINE: Decision expected within six weeks
 SOURCE_MATERIAL: Discovery call notes of 6 October 2026, with Dana Whitfield, Ravi Okafor and Ingrid Solberg
 CONFIDENCE_NOTES: Revenue band as spoken, not from filings; ISO/IEC 42001 start date not fixed
 ```

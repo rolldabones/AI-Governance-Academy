@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.33.2] – 2026-12-06
+
+Patch release, and the second release of December 2026 on Michael Paik's express ruling of 6 December 2026 (KST), an exception to one release per repository per month. Shipped with the monthly sweep. Prepared with Claude; released by Michael Paik.
+
+- **Added, in both languages, *The Goalie and the Toolbox*, "What an enforcement authority will ask":** one sentence records that on 3 December 2026 the Attorney General supplemented the *Evaluation of Corporate Compliance Programs* for companies that develop, deploy or use AI, which it does not displace; the source list adds the memorandum, linked to the Department of Justice's own copy.
+- **Corrected, `examples/fictional-client.md`:** "Decision expected by 15 December 2026" becomes "Decision expected within six weeks" in the note and in the DECISION_TIMELINE field, so the fictional example carries no date that passes. No recorded run is changed; the transcripts under `evidence/` keep the text they ran on.
+- README, the template mastheads, `PUBLICATIONS.md` and `CITATION.cff` to v1.33.2. No template text changes; the acceptance status reads as it did. No file is added, removed, renamed or moved.
+
 ## [1.33.1] – 2026-12-01
 
 Patch release: the source note of *The Goalie and the Toolbox* is made consistent on authorship, on Michael Paik's ruling of 1 December 2026 (KST) that he wrote *Ten Tools* alone and that his rights suffice. Raised by the week 2 Reading List. Prepared with Claude (claude-opus-5-5); released by Michael Paik.
