@@ -2,7 +2,7 @@
 
 **A working vocabulary for reading claims that a model has discovered something**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 15 October 2026 · third edition, 15 November 2026
 

@@ -2,7 +2,7 @@
 
 **From strategic outsourcing to the governed AI enterprise: a discussion piece**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 15 November 2026
 

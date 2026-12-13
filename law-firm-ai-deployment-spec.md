@@ -2,7 +2,7 @@
 
 **How to Build a Governed, Useful and Auditable AI Capability in 90 Days**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 22 August 2026
 

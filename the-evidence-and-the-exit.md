@@ -2,7 +2,7 @@
 
 **An Advanced Workshop on the Hinton Lectures 2026**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 15 November 2026
 

@@ -2,7 +2,7 @@
 
 **Reading the AI industry through its terms and its money**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 1 November 2026
 

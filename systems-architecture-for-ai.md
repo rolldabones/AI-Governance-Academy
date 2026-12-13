@@ -2,7 +2,7 @@
 
 **Following one request through an enterprise AI service: an introductory primer**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 22 November 2026
 

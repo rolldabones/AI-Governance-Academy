@@ -2,7 +2,7 @@
 
 **Twenty-five one-page briefs and discussion guides for a board or executive reading group**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 10 November 2026
 

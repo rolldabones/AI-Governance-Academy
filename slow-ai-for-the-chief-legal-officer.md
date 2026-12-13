@@ -2,7 +2,7 @@
 
 **A Practical Primer for Legal Leadership**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 6 October 2026
 

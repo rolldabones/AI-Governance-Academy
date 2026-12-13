@@ -2,7 +2,7 @@
 
 **A beginner's field map: the industry verticals, the job-function plugins and the people at the center of each**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 15 November 2026
 

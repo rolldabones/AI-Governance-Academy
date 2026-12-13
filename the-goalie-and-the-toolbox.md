@@ -2,7 +2,7 @@
 
 **All I knew before AI, brought up to date: a field guide for building governance, risk management and compliance where there is none, with AI to help do the work**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 29 November 2026 · revised 30 November 2026
 

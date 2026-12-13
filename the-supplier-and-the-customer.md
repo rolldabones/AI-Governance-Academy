@@ -2,7 +2,7 @@
 
 **Choosing whether and how to build open or closed AI models into a product or service: a unit on strategy**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 22 November 2026
 

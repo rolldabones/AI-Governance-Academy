@@ -2,6 +2,15 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.33.3] – 2026-12-13
+
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. A further December release, on his ruling of 13 December 2026, as an exception to one release per repository per month. Prepared with Claude, approved by Michael Paik.
+
+- **Masthead byline, eighteen publications,** line 5: "Son-U Michael Paik · CEO, GRC Solutions Korea" now reads "Son-U Michael Paik · Founder, GRC Solutions Korea". The Korean edition of *The Goalie and the Toolbox* reads "백선우 · GRC Solutions Korea 설립자" in place of "대표이사(CEO)".
+- **`the-boundary-and-the-limit.md`, the disclosure and About the author:** "the founder and CEO of GRC Solutions Korea" now reads "the founder of GRC Solutions Korea", in both places.
+- The body of every publication is otherwise unchanged, and no publication masthead date moves. Program templates 01 to 08 change only in their version lines.
+- Every template version line, the README version line, acceptance line and How to Cite, the `PUBLICATIONS.md` masthead and its eighteen citations, and `CITATION.cff` to 1.33.3 in lockstep. LICENSE.md is unchanged.
+
 ## [1.33.2] – 2026-12-06
 
 Patch release, and the second release of December 2026 on Michael Paik's express ruling of 6 December 2026 (KST), an exception to one release per repository per month. Shipped with the monthly sweep. Prepared with Claude; released by Michael Paik.

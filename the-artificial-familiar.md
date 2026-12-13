@@ -2,7 +2,7 @@
 
 **Homunculi, simulacra, golems, familiars and a working mythology for AI**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 30 October 2026
 

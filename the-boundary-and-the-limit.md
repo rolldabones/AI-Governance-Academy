@@ -2,7 +2,7 @@
 
 **Effectiveness, Lean AI and the Theory of the Governed Firm**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 Working paper, version 1.4 · 17 November 2026
 
@@ -559,7 +559,7 @@ James Brian Quinn, whose class I attended in Japan in 1992, taught me to ask wha
 
 ## Declaration of interest
 
-I am the founder and CEO of GRC Solutions Korea, which sells training, education and consulting in governance, risk management and compliance, including the practice described in Sections 3 and 12. I am a director of CUBE Consulting & Communications and a board advisor to Hoppe Marine GmbH. GRC Solutions Korea is a Perplexity Implementation Partner and a ForHumanity licensee for the Independent Audit of AI Systems, and CUBE is a MindStudio Agency Partner. GRC Solutions Korea is working toward a partnership with Anthropic through the Claude Partner Network. I use products of the AI providers named in Section 1. No funding was received for this paper.
+I am the founder of GRC Solutions Korea, which sells training, education and consulting in governance, risk management and compliance, including the practice described in Sections 3 and 12. I am a director of CUBE Consulting & Communications and a board advisor to Hoppe Marine GmbH. GRC Solutions Korea is a Perplexity Implementation Partner and a ForHumanity licensee for the Independent Audit of AI Systems, and CUBE is a MindStudio Agency Partner. GRC Solutions Korea is working toward a partnership with Anthropic through the Claude Partner Network. I use products of the AI providers named in Section 1. No funding was received for this paper.
 
 ## Statement on the use of AI
 
@@ -825,7 +825,7 @@ Three web applications and one site carry the same material.
 
 ## About the author
 
-Son-U Michael Paik is an attorney, AI auditor and governance architect, and the founder and CEO of GRC Solutions Korea, which provides training, education and consulting in governance, risk management and compliance. He has spent more than twenty-five years designing risk systems for cross-border institutions in regulated sectors across Asia, Europe and the United States. He has served as an executive and General Counsel for three listed companies and, from 2024 to 2026, as General Counsel of BABL AI, an AI audit, assurance and certification firm.
+Son-U Michael Paik is an attorney, AI auditor and governance architect, and the founder of GRC Solutions Korea, which provides training, education and consulting in governance, risk management and compliance. He has spent more than twenty-five years designing risk systems for cross-border institutions in regulated sectors across Asia, Europe and the United States. He has served as an executive and General Counsel for three listed companies and, from 2024 to 2026, as General Counsel of BABL AI, an AI audit, assurance and certification firm.
 
 He studied economics at Syracuse University (BA), operations management in Japan, business at the Yale School of Management (MBA) and law at Columbia Law School (JD). He is admitted in New York and, on inactive status, in California. From 2004 to 2024 he taught as adjunct faculty at Seoul National University, Yonsei University and Ewha Womans University. He contributed to the first General-Purpose AI Code of Practice of the European Union and is a ForHumanity Certified Auditor.
 

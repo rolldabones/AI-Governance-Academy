@@ -2,7 +2,7 @@
 
 **A teaching fable on human capability in the age of AI, with the facilitation kit for using it in governance rooms**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 30 July 2026
 

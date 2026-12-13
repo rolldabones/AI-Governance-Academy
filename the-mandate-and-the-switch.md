@@ -2,7 +2,7 @@
 
 **What the agentic-commerce stack of 2026 says about Informed Intent**
 
-Son-U Michael Paik · CEO, GRC Solutions Korea
+Son-U Michael Paik · Founder, GRC Solutions Korea
 
 4 November 2026
 
