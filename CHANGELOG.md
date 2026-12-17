@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.37.0] – 2026-12-17
+
+Minor release: a new publication, *The Chain and the Name*, a unit on designing and testing an AI governance program, on Michael Paik's rulings of 17 December 2026 (KST); the third of three units on method, with *The Row and the Reason* and *Accurate for Whom*, and the third Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
+
+- **Added:** `the-chain-and-the-name.md`. Nine sections: what AI governance inherits; controls, grouping and purpose; principle to commitment to control to evidence (OECD Principle 1.4(b) worked); the operating model on the Three Lines Model; decision rights and a worked decision record; the minimum inventory, policy set and control measures; bought systems (EU AI Act Article 25(1)) and agents; an exercise tracing one live system; discussion questions. Every source was read on 17 December 2026 (KST); the insurer is a constructed case.
+- **Changed:** the publication count from twenty to twenty-one in README, `PUBLICATIONS.md` and `CITATION.cff`; the new row in both indexes and its citation; the eight template version lines (the pin of ruling 8; no template content changed).
+- No file is removed, renamed or moved.
+
 ## [1.36.0] – 2026-12-17
 
 Minor release: a new publication, *Accurate for Whom*, a unit on method for measuring and testing an AI system for bias, on Michael Paik's rulings of 17 December 2026 (KST); the companion to *The Row and the Reason* (v1.35.0) and the second Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
