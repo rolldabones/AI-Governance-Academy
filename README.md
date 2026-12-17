@@ -1,12 +1,12 @@
 # AI Governance Academy
 
-Version 1.35.0 | 2026-12-17 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
+Version 1.36.0 | 2026-12-17 | Status: published; templates accepted with residuals, run A10 (see Acceptance status) | Model-agnostic
 
-**Acceptance status at version 1.35.0 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
+**Acceptance status at version 1.36.0 ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 26 November 2026, KST):** Accepted with residuals. Run A10 (26 November 2026) of the templates at this version passed the critical case, which tests the no-invention rule on its own, and 7 of the 8 other cases after review (87.5 percent): every output of templates 03 to 08 quoted the [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8 forms verbatim, each as one sentence, and one of three samples of template 04 stated a status of the Client's audit finding that the Client Profile Block does not give. The residual defects are controlled at Workflow item 5. Run A9 (25 November 2026) of the text before it was not accepted (62.5 percent): two outputs split a section 8 form into two sentences. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
 
 **Caution.** The templates were last accepted with residuals under [tests.md](tests.md), not without them: in 1 of 27 samples of the accepting run the model still stated a Client fact the Profile Block does not give, two samples of that run glossed the principles outside their canonical forms, and the program spines have not been checked against a delivered program. Every output rests on the human check at Workflow item 5.
 
-This repository has two halves. The first is the Client Content Prompt Pack: eight prompt templates that generate Client-specific sales and delivery content for the AI Governance Academy program options. The second is the Publications: nineteen client-facing pieces, from an essay on how to characterize AI output to a reading of the agentic-commerce stack of 2026 as Informed Intent instruments, an introductory primer on following one request through an enterprise AI service, a unit on strategy for choosing open or closed AI models and a field guide for building governance, risk management and compliance where there is none, published here as the text of record and indexed in [PUBLICATIONS.md](PUBLICATIONS.md). The halves share one version number, one license and one closing line. After the Publications, one entry points to work in progress outside this repository.
+This repository has two halves. The first is the Client Content Prompt Pack: eight prompt templates that generate Client-specific sales and delivery content for the AI Governance Academy program options. The second is the Publications: twenty client-facing pieces, from an essay on how to characterize AI output to a reading of the agentic-commerce stack of 2026 as Informed Intent instruments, an introductory primer on following one request through an enterprise AI service, a unit on strategy for choosing open or closed AI models and a field guide for building governance, risk management and compliance where there is none, published here as the text of record and indexed in [PUBLICATIONS.md](PUBLICATIONS.md). The halves share one version number, one license and one closing line. After the Publications, one entry points to work in progress outside this repository.
 
 ## Client Content Prompt Pack
 
@@ -88,7 +88,7 @@ Templates 02 to 08 state these rules in their own Style Rules, because a model s
 
 ## Publications
 
-Nineteen client-facing publications sit beside the templates, each the text of record for its piece. None is a program template and no Output Contract applies to any of them. [PUBLICATIONS.md](PUBLICATIONS.md) indexes them with each piece's kind, length, occasion and citation.
+Twenty client-facing publications sit beside the templates, each the text of record for its piece. None is a program template and no Output Contract applies to any of them. [PUBLICATIONS.md](PUBLICATIONS.md) indexes them with each piece's kind, length, occasion and citation.
 
 | File | Title | Date |
 |---|---|---|
@@ -111,6 +111,7 @@ Nineteen client-facing publications sit beside the templates, each the text of r
 | [the-supplier-and-the-customer.md](the-supplier-and-the-customer.md) | *The Supplier and the Customer* | 22 November 2026 |
 | [the-goalie-and-the-toolbox.md](the-goalie-and-the-toolbox.md) | *The Goalie and the Toolbox*; Korean edition [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a machine draft under the author's line review; Vietnamese edition [Thủ môn và Hộp đồ nghề](the-goalie-and-the-toolbox-vi.md), a machine translation not yet reviewed by a native speaker | 29 November 2026 |
 | [the-row-and-the-reason.md](the-row-and-the-reason.md) | *The Row and the Reason* | 17 December 2026 |
+| [accurate-for-whom.md](accurate-for-whom.md) | *Accurate for Whom* | 17 December 2026 |
 
 ## Work in progress
 
@@ -133,7 +134,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.35.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
+> Paik, Son-U Michael. *AI Governance Academy: Client Content Prompt Pack and Publications*, v1.36.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/AI-Governance-Academy
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

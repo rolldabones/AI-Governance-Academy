@@ -2,6 +2,14 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.36.0] – 2026-12-17
+
+Minor release: a new publication, *Accurate for Whom*, a unit on method for measuring and testing an AI system for bias, on Michael Paik's rulings of 17 December 2026 (KST); the companion to *The Row and the Reason* (v1.35.0) and the second Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
+
+- **Added:** `accurate-for-whom.md`. Eight sections: the three senses of bias and NIST SP 1270's three categories; where bias enters a system; the quantities and which error harms whom; one worked example (accuracy higher for the group worse off on every other measure); the trade-off when base rates differ (Chouldechova; Kleinberg, Mullainathan and Raghavan); a nine-step test; mitigation by stage, with reweighing worked and the Title VII limit on group-specific cutoffs (42 U.S.C. 2000e-2(l)); reading someone else's bias report. It states no legal threshold; legal tests are left to *AI Governance for Boards* and counsel. Every source was read on 17 December 2026 (KST) and every figure recomputed by script.
+- **Changed:** the publication count from nineteen to twenty in README, `PUBLICATIONS.md` and `CITATION.cff`; the new row in both indexes and its citation; the eight template version lines (the pin of ruling 8; no template content changed).
+- No file is removed, renamed or moved.
+
 ## [1.35.0] – 2026-12-17
 
 Minor release: a new publication, *The Row and the Reason*, a unit on method for assessing the risks and impacts of one AI system in one setting, on Michael Paik's rulings of 17 December 2026 (KST). It is the first Academy release of the integration of his AI governance reference work into his public repositories, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Prepared with Claude, approved by Michael Paik.
