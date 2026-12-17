@@ -1,6 +1,6 @@
 # Prompt Template 02: Executive Briefing
 
-Version 1.37.0 | 2026-12-17 | License: CC BY-NC-SA 4.0 | Program constants: 2 Hours | US$3,000
+Version 1.38.0 | 2026-12-17 | License: CC BY-NC-SA 4.0 | Program constants: 2 Hours | US$3,000
 
 ---
 

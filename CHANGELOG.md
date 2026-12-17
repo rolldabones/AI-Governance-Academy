@@ -2,6 +2,15 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.38.0] – 2026-12-17
+
+Minor release: a new publication, *The Opinion and the Evidence*, a unit on what an AI audit is, what assurance can and cannot say and how to read the report, on Michael Paik's rulings of 17 December 2026 (KST); it reads after the three units on method and is the fourth Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
+
+- **Added:** `the-opinion-and-the-evidence.md`. Seven sections: six engagement types and what ISAE 3000 (Revised) puts outside its scope; five questions that classify any engagement; what a management system certificate covers; the elements and preconditions of assurance, rational purpose and the two levels of assurance; the engagement in ten stages; consulting and assurance, with a ForHumanity note carrying its independence statement and the author's disclosure; twelve questions for reading an AI audit report, and an exercise. ISAE 3000 (Revised) paragraphs 6, 12(a), 24 to 26, A48 and A56 were read from the IAASB's 2013 text and the publication page in the browser on 17 December 2026 (KST), and EU AI Act Article 43(2) in the consolidated text of 27 July 2026 the same day; the vendor is invented.
+- **Changed:** the publication count from twenty-one to twenty-two in README, `PUBLICATIONS.md` and `CITATION.cff`; the new row in both indexes and its citation; the eight template version lines (the pin of ruling 8; no template content changed).
+- **Fixed:** in `PUBLICATIONS.md`, the note on the Korean and Vietnamese editions of *The Goalie and the Toolbox*: the version they were translated from is restored to v1.34.0 (the version bumps of v1.35.0 to v1.37.0 had overwritten it), and the stale count of eighteen is replaced by a statement that translations are not counted.
+- No file is removed, renamed or moved.
+
 ## [1.37.0] – 2026-12-17
 
 Minor release: a new publication, *The Chain and the Name*, a unit on designing and testing an AI governance program, on Michael Paik's rulings of 17 December 2026 (KST); the third of three units on method, with *The Row and the Reason* and *Accurate for Whom*, and the third Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
