@@ -2,6 +2,15 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.35.0] – 2026-12-17
+
+Minor release: a new publication, *The Row and the Reason*, a unit on method for assessing the risks and impacts of one AI system in one setting, on Michael Paik's rulings of 17 December 2026 (KST). It is the first Academy release of the integration of his AI governance reference work into his public repositories, after this repository moved from Maintained to Developed (`account-maintenance` v1.15.0). Prepared with Claude, approved by Michael Paik.
+
+- **Added:** `the-row-and-the-reason.md`. Ten sections: four questions and two vocabularies (NIST AI RMF 1.0, the Council of Europe's HUDERIA); the six-element description; stakeholders, harms and sources; a 5 × 5 rating scale with rules; evaluation, treatment, three states of residual risk and reassessment triggers; two primary records (Obermeyer and others, 2019; the SyRI judgment of 5 February 2020); a constructed exercise on a promotion-ranking tool; a register template; discussion questions. Every source was read in the browser on 17 December 2026 (KST); its Sources section states the respects in which each was read. One ForHumanity note, with the independence statement and the author's disclosure.
+- **Changed:** the publication count from eighteen to nineteen in README, `PUBLICATIONS.md` and `CITATION.cff`; the new row in both indexes and its citation.
+- **Not changed:** the eight templates' content, apart from the version line each carries (the pin of ruling 8); `tests.md`. No case covers a publication.
+- Version references to 1.35.0. No file is removed, renamed or moved. `rolldabones/ECOSYSTEM.md` still counts eighteen publications until the profile repository's patch.
+
 ## [1.34.0] – 2026-12-16
 
 Minor release: *The Goalie and the Toolbox* improved in both languages on Michael Paik's acceptance on 16 December 2026 (KST) of the ten recommendations put to him that day, after a full read of the English and checks of its statements in the browser, and given a Vietnamese edition on his rulings of the same day. The third December release, on his ruling of 16 December 2026, as an exception to one release per repository per month. Prepared with Claude (claude-opus-5-5); released by Michael Paik.
