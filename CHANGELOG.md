@@ -2,6 +2,16 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.0] – 2026-12-17
+
+Minor release: a new publication, *The Signature and the Source*, a unit on a lawyer's duties when AI does part of the work, on Michael Paik's rulings of 17 December 2026 (KST); the fifth Academy release of the integration of his AI governance reference work, drawing on his AI for Legal Professionals course. Prepared with Claude, approved by Michael Paik.
+
+- **Added:** `the-signature-and-the-source.md`. Seven sections: the risk statement (the Magesh et al. study and OpenAI's terms); the conduct duties (ABA Formal Opinion 512, the consent question in IRAC, New York, California, Florida, the CCBE, the SRA and the Law Society, and a comparison); what courts have done (*Mata*, *Park*, *Johnson*, *Ayinde*, the Fifth Circuit notice, New York's 22 NYCRR Part 161, the status of proposed Federal Rule of Evidence 707, EU AI Act Annex III point 8(a) in IRAC and *Lorenzo v. SEC*); privilege and logs (*Tremblay*, *Heppner* in IRAC, the preservation and production orders in *In re OpenAI*, two firm commentaries, *Akzo Nobel*); agents under New York Guideline 9E; MODEL+R and ABCDE; four checklists. Every figure, date and link was checked on 17 December 2026 (KST) at its source; the ABA's own site was down, so Opinion 512 was read from a copy.
+- **Changed:** `slow-ai-for-the-chief-legal-officer.md`, Section 11: the sentence saying the conduct rules classify work by consequence is replaced by what ABA Formal Opinion 512 and New York's 2026 guidelines require of a legal function, and the privilege paragraph now opens with *Heppner*; sources recorded in its source basis.
+- **Changed:** `using-claude-for-legal-with-the-slow-ai-kitchen.md`, source basis: *Heppner*, *Mata* and Opinion 512, previously marked as reported or not re-verified, are recorded as read on 17 December 2026, with links.
+- **Changed:** the publication count from twenty-two to twenty-three in README, `PUBLICATIONS.md` and `CITATION.cff`; the new row in both indexes and its citation; the eight template version lines (the pin of ruling 8; no template content changed).
+- No file is removed, renamed or moved.
+
 ## [1.38.0] – 2026-12-17
 
 Minor release: a new publication, *The Opinion and the Evidence*, a unit on what an AI audit is, what assurance can and cannot say and how to read the report, on Michael Paik's rulings of 17 December 2026 (KST); it reads after the three units on method and is the fourth Academy release of the integration of his AI governance reference work. Prepared with Claude, approved by Michael Paik.
