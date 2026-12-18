@@ -2,6 +2,13 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.1] – 2026-12-18
+
+Patch release, a same-day correction on Michael Paik's ruling of 18 December 2026 (KST), from finding 2 of the read-only audit of that day. Prepared with Claude, approved by Michael Paik.
+
+- **Corrected:** `law-firm-ai-deployment-spec.md`, Section 3: the clause "The rules of professional conduct already classify by consequence" is struck. The rules do not do so in those terms, and v1.39.0 replaced the same sentence in *Slow AI for the Chief Legal Officer*. Nothing is added in its place and no source was read for this release; the duties themselves are set out in *The Signature and the Source*. An amendment line records the change.
+- README, the eight template version lines, `PUBLICATIONS.md` and `CITATION.cff` to v1.39.1. No template text changes; the acceptance status reads as it did. No file is added, removed, renamed or moved.
+
 ## [1.39.0] – 2026-12-17
 
 Minor release: a new publication, *The Signature and the Source*, a unit on a lawyer's duties when AI does part of the work, on Michael Paik's rulings of 17 December 2026 (KST); the fifth Academy release of the integration of his AI governance reference work, drawing on his AI for Legal Professionals course. Prepared with Claude, approved by Michael Paik.
