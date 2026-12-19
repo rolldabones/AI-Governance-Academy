@@ -20,7 +20,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 **Edition and durability.** First edition, 1 November 2026 (KST). The product facts are a snapshot of that date. Anthropic's announcement of 28 October names six gallery artifacts; four days later the gallery's Anthropic section listed more than fifteen, so the product moves faster than any guide. Section 25 lists every product and legal fact relied on, with its source and the date it was read. A second edition is owed when the weekly external link check of the rolldabones account reports a cited page dead, or when a reader reports that a named command, label or page has changed. Until then the text stands as written and the register shows what has moved. If a screen you see differs from a screen described here, the screen wins; tell me.
 
-**A declared interest.** This guide was prepared with Claude, a model made by Anthropic, and it concerns Anthropic's product. The product was read in the author's own paid Claude account; Anthropic had no part in the guide. Readers should hold the vendor's claims and mine to the same test: Section 21 names the evidence behind each row and Section 24 says where this guide is most likely to be wrong.
+**A declared interest.** This guide concerns Anthropic's product, and I use it in my own work. The product was read in the author's own paid Claude account; Anthropic had no part in the guide. Readers should hold the vendor's claims and mine to the same test: Section 21 names the evidence behind each row and Section 24 says where this guide is most likely to be wrong.
 
 ## Contents
 

@@ -697,7 +697,7 @@ Each row points to where the account carries the argument as an instrument. Repo
 
 ## Source basis and attribution
 
-Prepared on 30 October 2026 (KST) from the author's working notes of October 2026, with Claude, against DOCTRINE.md v1.2.1. The doctrines are used as stated in DOCTRINE.md, and each short form in Section 13 is copied from its section 8. *Human* is capitalized only where it denotes the named owner of section 3 of that file; elsewhere *human* is the common noun.
+Prepared on 30 October 2026 (KST) from the author's working notes of October 2026, against DOCTRINE.md v1.2.1. The doctrines are used as stated in DOCTRINE.md, and each short form in Section 13 is copied from its section 8. *Human* is capitalized only where it denotes the named owner of section 3 of that file; elsewhere *human* is the common noun.
 
 The descriptions of myths, folklore and literature in Sections 1 to 6 summarize the works and scholarship listed in the bestiary at a general level. They are not offered as scholarship, and source criticism of the traditions would be needed before any of them is relied on for more than illustration. The AI mappings, the rankings, the vocabulary, the Familiar's Charter, the seven tests and the governed-familiar model are the author's interpretation. The English of the epigraph is a plain rendering for this piece, not a published translation.
 

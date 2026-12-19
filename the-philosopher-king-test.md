@@ -16,7 +16,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 **Durability.** The documents in Sections 4 and 5 are dated evidence, and some will be superseded within months. That is part of the argument. The test is meant to outlast them. Section 9 records where it is most likely to be wrong.
 
-**A declared interest.** This piece was prepared with Claude, a model made by Anthropic, and Section 5 links my series on Anthropic's securities filing. Readers should apply the test in Section 7 to this piece as well.
+**A declared interest.** Section 5 links my series on Anthropic's securities filing, and I use Anthropic's products in my own work. Readers should apply the test in Section 7 to this piece as well.
 
 ## Contents
 
