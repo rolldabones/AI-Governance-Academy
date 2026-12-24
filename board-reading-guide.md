@@ -55,7 +55,7 @@ Thirty-five years of governance, risk management and compliance work inside fail
 - **Setting AI policy and records budgets means choosing between chasing rules and holding doctrine.** "The regulation will move. The tools will move. The named human, the recorded decision and the preserved evidence will not."
 
 **Key terms**
-- Slow AI: "using AI with discipline," one careful choice and one measured move at a time.
+- Slow AI, in the Preface's own words: "using AI with discipline," one careful choice and one measured move at a time.
 - Informed Intent: "being clear what you are trying to do and the potential consequences before you begin."
 - Final Liability: the responsibility a named human carries for what is produced. It "rests with the Human."
 - **Human-made, for Easy Work, Simply Done**: the author's sentence for how AI workflows should be built. They should be ordinary tools that make work easier while keeping judgment intact: "Not the spaceship, the bowl."
@@ -328,7 +328,7 @@ The **accountable executive** directs a live pause test on the highest-risk depl
 ## Chapter 9. Informed Intent
 
 **The argument in three sentences.**
-**Informed Intent** transposes the medical doctrine of **Informed Consent** into AI governance: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets five authorizer conditions. It closes the gap left by **Slow AI** and **Final Liability**, where a signature can sit atop a "confident, fluent understanding of the system that is almost entirely wrong." Without it, assigned liability "is not accountability. It is blame."
+**Informed Intent** transposes the medical doctrine of **Informed Consent** into AI governance: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. It closes the gap left by **Slow AI** and **Final Liability**, where a signature can sit atop a "confident, fluent understanding of the system that is almost entirely wrong." Without it, assigned liability "is not accountability. It is blame."
 
 **Why a board should care**
 - *Approving deployments:* "A signature that could not have been withheld is not a decision." Board resolutions on AI may not count as genuine authorizations.

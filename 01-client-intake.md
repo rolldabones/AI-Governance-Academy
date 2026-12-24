@@ -1,6 +1,6 @@
 # Prompt Template 01: Shared Client Intake
 
-Version 1.39.2 | 2026-12-19 | License: CC BY-NC-SA 4.0 | Run this template first. Its output feeds every program template in this pack.
+Version 1.39.3 | 2026-12-24 | License: CC BY-NC-SA 4.0 | Run this template first. Its output feeds every program template in this pack.
 
 ---
 

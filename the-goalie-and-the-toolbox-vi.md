@@ -616,7 +616,7 @@ Trao đổi chứng cứ là nơi các doanh nghiệp không có quản trị, q
 | Tiếp thị | Sản phẩm có điều gì đặc biệt, và làm sao bạn biết sẽ có người mua? Mua thường xuyên đến đâu và với giá nào, và có thể cung cấp ở mức giá đó mà có lãi không? Tại sao mua từ công ty này mà không phải công ty khác? Đây có phải thời điểm đúng không? Đối thủ là ai, và bạn đã nói chuyện với khách hàng tiềm năng chưa? | Tại sao khách hàng mua thứ này thay vì nhờ một mô hình làm? Nếu câu trả lời là phán đoán, lòng tin hay trách nhiệm giải trình, kế hoạch nên nói những điều đó được cung cấp và chứng minh ra sao |
 | Tiền | Doanh nghiệp có tạo lợi nhuận, và trả được từng hóa đơn khi đến hạn không? Cần những nguồn lực nào, và khi nào bắt đầu có thu nhập? Phần nào của thị trường mang lại thu nhập đó, và nó vững chắc đến đâu? Chi phí để giành được khách hàng mới là bao nhiêu, và khách hàng quay lại sẽ mang lại gì? Các khoản vay có thể được trả cả gốc lẫn lãi không? | AI trong kế hoạch tốn bao nhiêu để vận hành ở quy mô lớn, và chi phí đó có tăng theo mức sử dụng không? Một kế hoạch coi việc vận hành AI là miễn phí là chưa được tính chi phí; [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md) là một học phần về quản trị chi phí đó |
 
-**Công cụ: dự án.** *Toolbox* rút gọn việc thực hiện dự án thành năm bước và một biểu đồ, trong đó đường thực hiện đi lên so với kế hoạch và việc giám sát theo dõi khoảng chênh lệch.
+**Công cụ: dự án.** *Toolbox* rút gọn việc thực hiện dự án thành năm bước và một hình vẽ ngôi nhà: mục tiêu là nền đất, kế hoạch và việc thực hiện là hai bức tường, còn việc giám sát là mái nhà.
 
 1. Xác định các mục tiêu.
 2. Lập kế hoạch công việc: các bước, các nguồn lực (con người, tiền và mọi thứ khác) và lịch trình.

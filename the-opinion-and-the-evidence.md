@@ -20,7 +20,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 2. Assurance needs a practitioner who is independent, criteria fixed before the work and available to the users, enough appropriate evidence and a written conclusion. Remove any one and what remains is an assessment, however it is labeled.
 3. A management system certificate says an organization runs a conforming system of management. It says nothing about whether a given AI system is accurate, fair or robust.
 4. The two preconditions that most often fail in AI work are suitable criteria and access to evidence. A developer that will not give access to the system, its test data or its logs has failed before the work starts.
-5. A firm does not give assurance on work it helped produce. Advice and assurance on the same subject matter, in the same period, are incompatible whatever the engagement letter says.
+5. A firm does not give assurance on work it helped produce. Advice and assurance on the same subject matter, in the same or the preceding period, are incompatible whatever the engagement letter says.
 
 ## Contents
 

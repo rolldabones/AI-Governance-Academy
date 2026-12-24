@@ -106,7 +106,7 @@ What to carry forward:
 - **Signers and supervisors.** *Johnson* sanctioned the lawyers who signed or approved without checking, not only the one who used the tool.
 - **Leadership.** *Ayinde* says practical and effective measures must now be taken by those with leadership responsibility, such as heads of chambers and managing partners, and by regulators.
 
-My inference: the first response after a challenge decides much of the sanction. Prompt, full and truthful correction is what mitigated in *Mata* and *Ayinde*, and its absence is what aggravated.
+My inference: the first response after a challenge decides much of the sanction. Prompt, full and truthful correction is what mitigated in *Ayinde*, and its absence is what aggravated.
 
 ### 3.2 Court rules
 

@@ -8,7 +8,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 **Version note.** Version 1 of this specification is Seth Fenster's LinkedIn post "If an Am Law 100 firm hired me as their Chief AI Officer tomorrow, here's exactly what I'd do in the first 90 days" (Founder & CEO, Litvue; August 2026): [original post](https://www.linkedin.com/posts/seth-fenster_if-an-am-law-100-firm-hired-me-as-their-chief-share-7496334818847248384-etxj/). Credit for the inspiration and for the 90-day brief belongs there. Version 2 is this document: an independent answer to the same brief, built on the governance frameworks maintained at [github.com/rolldabones](https://github.com/rolldabones).
 
-**Amended 18 October 2026 (Korea Standard Time, KST):** phase table added; no other text changed. **Amended 20 October 2026 (KST):** section count corrected to seventeen; Phases added to the Contents; one comma removed; "Day 90" capitalized. **Amended 20 October 2026 (KST), v1.14.0:** Final Liability line set to its canon short form; phase table wording aligned; three acronyms spelled out; AI GRC Copilot named as now titled. **Amended 18 December 2026 (KST), v1.39.1:** in Section 3, the clause saying that the rules of professional conduct already classify by consequence is struck; the rules do not do so in those terms, and the same sentence was replaced in *Slow AI for the Chief Legal Officer* on 17 December 2026.
+**Amended 18 October 2026 (Korea Standard Time, KST):** phase table added; no other text changed. **Amended 20 October 2026 (KST):** section count corrected to seventeen; Phases added to the Contents; one comma removed; "Day 90" capitalized. **Amended 20 October 2026 (KST), v1.14.0:** Final Liability line set to its canon short form; phase table wording aligned; three acronyms spelled out; AI GRC Copilot named as now titled. **Amended 18 December 2026 (KST), v1.39.1:** in Section 3, the clause saying that the rules of professional conduct already classify by consequence is struck; the rules do not do so in those terms, and the same sentence was replaced in *Slow AI for the Chief Legal Officer* on 17 December 2026. **Amended 24 December 2026 (KST), v1.39.3:** two instruments that were archived on 26 November 2026 are marked as archived editions, and the closing line no longer calls every instrument maintained.
 
 ---
 
@@ -161,7 +161,7 @@ At minimum maintain:
 
 Governance should produce decisions and proof, not paperwork for its own sake.
 
-Two instruments shortcut the build. The [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) captures the firm's facts once, in 17 sections of mostly yes/no answers, and the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot) converts them into the 30 canonical AI governance artifacts with owners, evidence and systems of record. The [GRC Workbook's](https://github.com/rolldabones/grc-workbook) thirty-seven item Governance Test is then the audit of whether the resulting system actually governs.
+Two instruments shortcut the build. The [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) (archived edition) captures the firm's facts once, in 17 sections of mostly yes/no answers, and the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot) (archived edition) converts them into the 30 canonical AI governance artifacts with owners, evidence and systems of record. The [GRC Workbook's](https://github.com/rolldabones/grc-workbook) thirty-seven item Governance Test is then the audit of whether the resulting system actually governs.
 
 ## 6. Build a small engineering team.
 
@@ -375,7 +375,7 @@ The objective is not to predict which AI vendor wins.
 
 It is to build a firm that can safely use whichever technology proves best.
 
-The instruments referenced throughout are maintained and mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
+The instruments referenced throughout are mapped, each with its status, in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md).
 
 **Informed Intent: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. Slow AI: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. Final Liability rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene.**
 

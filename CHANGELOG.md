@@ -2,6 +2,21 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.3] – 2026-12-24
+
+Patch release, on Michael Paik's rulings of 6, 18 and 22 December 2026 (KST): corrections only. No template text, case or acceptance status changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
+
+- ***The Goalie and the Toolbox*:** the project drawing in Section 15 is a house, in the English and the Vietnamese; the Korean sentence waits for its reviewer. In the English, the two Korean statutes of Section 19 are stated as analogues of Final Liability with their pinpoints and as-at date, and two passages take the canon's words or go.
+- ***The Boundary and the Limit*** to version 1.5: the first row of Table 7 agrees with Proposition 1 of the Lean AI module; Lean AI is described as closed; the count of repositories and publications is dated; the author line follows the website's wording.
+- ***The Signature and the Source*:** prompt correction mitigated in *Ayinde*, not in *Mata*.
+- ***Accurate for Whom*:** the summary of 42 U.S.C. § 2000e-2(l) keeps the statute's scope, employment related tests in selection or referral, read again on 24 December 2026.
+- ***The Opinion and the Evidence*:** the independence rule reads "in the same or the preceding period" in the summary too.
+- ***Using Claude for Legal with The Slow AI Kitchen*:** the tiers of the five recipes are stated as the recipes reach them.
+- ***The Chain and the Name*, *The Row and the Reason* and the *Board Reading Guide*:** the doctrines in the canon's list forms; one quotation marked as the book's own.
+- ***Law Firm AI Deployment Spec*:** two archived instruments are marked as archived editions.
+- ***Slow AI for the Chief Legal Officer*:** Cook Ding is credited for the image of the joints, and the links into the Kitchen were checked against v3.23.0.
+- **README:** eleven runs, not eight; `tests.md` carries the version of its last logged run. README, the eight template version lines, `PUBLICATIONS.md` and `CITATION.cff` to v1.39.3 in lockstep.
+
 ## [1.39.2] – 2026-12-19
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No template, case or acceptance status changes. A further December release, as an exception to one release per repository per month.

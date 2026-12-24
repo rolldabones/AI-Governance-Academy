@@ -20,7 +20,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 2. Name the error that harms the person before running any number. In a hiring screen it is the false negative; in a fraud flag or a watch list it is the false positive.
 3. When base rates differ between groups, no imperfect model can equalize predictive value and both error rates at once. The choice among fairness criteria is a decision, made in advance by a named person, not a toolkit default.
 4. The data decide before the metric does. Which label stands for the outcome, which group labels exist and which records enter the test settle most of what a fairness number can show.
-5. A mitigation that changes outcomes by group at the moment of decision can itself be unlawful. In US employment, adjusting scores or using different cutoffs by race, color, religion, sex or national origin is an unlawful employment practice.
+5. A mitigation that changes outcomes by group at the moment of decision can itself be unlawful. In US employment, Title VII makes it unlawful, in selecting or referring applicants or candidates for employment or promotion, to adjust the scores of employment related tests, use different cutoffs for them or otherwise alter their results by race, color, religion, sex or national origin (Section 7).
 
 ## Contents
 

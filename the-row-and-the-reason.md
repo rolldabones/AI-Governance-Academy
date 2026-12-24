@@ -76,7 +76,7 @@ Standard frameworks fold purpose and oversight into "context". I split them out 
 
 Keep three lists from the first meeting: what is **known**, with its evidence; what is **assumed**, with who assumed it; and what is **open**, with an owner and a date. The description describes. Judgment of harm comes later.
 
-The description is the factual base for **Informed Intent**: purpose, authority, boundaries and exit conditions cannot be authorized in advance for a system nobody has described. A description written after deployment records what the organization inferred its intent to have been.
+The description is the factual base for **Informed Intent**: purpose, authority, boundaries and exit cannot be authorized in advance for a system nobody has described. A description written after deployment records what the organization inferred its intent to have been.
 
 **Ten intake questions.** Few people can answer all ten. Name one person accountable for knowing the system end to end, put that person in every session and keep the answers in one place instead of circulating a questionnaire.
 
@@ -211,7 +211,7 @@ The score is a floor, not a ceiling: a modest score on discrimination, safety, l
 | Expected residual | Rated on the assumption that the proposed measures work |
 | Residual | Rated after evidence shows the measures work |
 
-NIST defines residual risk as risk remaining after treatment and notes that it falls directly on end users and affected communities; Manage 1.4 asks that negative residual risks to downstream acquirers and end users be documented. **Final Liability** rests with the Human: a residual risk is accepted by a named person with authority to decide, oversee and intervene, or it is treated further.
+NIST defines residual risk as risk remaining after treatment and notes that it falls directly on end users and affected communities; Manage 1.4 asks that negative residual risks to downstream acquirers and end users be documented. **Final Liability** rests with the Human: a residual risk is accepted by a named person with decision rights, oversight and the power to intervene, or it is treated further.
 
 A residual entry is not complete until it names three things that **GRCnext™** asks for: the switch (who can stop or override the system), the exit (how it is withdrawn) and the tolerance that triggers each. NIST's Manage 2.4 asks for the same mechanisms: responsibilities assigned and understood to supersede, disengage or deactivate a system whose performance or outcomes are inconsistent with intended use.
 

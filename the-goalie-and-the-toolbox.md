@@ -4,7 +4,7 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-29 November 2026 · revised 16 December 2026
+29 November 2026 · revised 16 and 24 December 2026
 
 Korean edition: [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a machine draft under the author's line review (초벌 번역, 저자 검토 중).
 
@@ -124,7 +124,7 @@ Each Part ends with questions for discussion, for use in a class, a workshop or 
 - **Informed Intent**: *Informed Intent: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions.*
 - **Final Liability**: *Final Liability rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene.* Its vernacular form is AOTL, ass on the line.
 
-Between them the doctrines answer the four scarcities. Slow AI answers verification: what cannot be checked is not used. Informed Intent answers authorization: nothing acts without a stated yes. Final Liability answers judgment and the stop: a named person decides and can intervene.
+Between them the doctrines answer the four scarcities. Slow AI answers verification, by its three tests: governed, explained, audited. Informed Intent answers authorization, by its four elements: purpose, authority, boundaries, exit. Final Liability answers judgment and the stop, by its three attributes: decision rights, oversight, the power to intervene.
 
 ## 2. The goalie
 
@@ -616,7 +616,7 @@ The *Toolbox* was the two-page set of tools carried into consulting engagements.
 | Marketing | What is special about the offering, and how do you know anyone will buy it? How often and at what price, and can it be delivered at that price at a profit? Why buy from this company rather than another? Is this the right time? Who are the competitors, and have you spoken to potential customers? | Why would a customer buy this rather than ask a model to do it? If the answer is judgment, trust or accountability, the plan should say how those are delivered and shown |
 | Money | Will the business make a profit, and pay each bill as it arrives? What resources are needed, and when does income begin? Which part of the market provides it, and how secure is it? What does it cost to win new business, and what will repeat business bring? Can loans be repaid with interest? | What does the AI in the plan cost to run at scale, and does that cost rise with use? A plan that treats running AI as free has not been costed; [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md) is a module on governing that cost |
 
-**The tool: projects.** The *Toolbox* reduced project execution to five steps and one chart, in which the line of execution rises against the plan and monitoring watches the gap.
+**The tool: projects.** The *Toolbox* reduced project execution to five steps and one drawing, a house. The objectives are the ground, the plan and the execution are the two walls and monitoring is the roof.
 
 1. Define the objectives.
 2. Plan the job: its steps, its resources (people, money and everything else) and its schedule.
@@ -700,7 +700,7 @@ The *Toolbox* was the two-page set of tools carried into consulting engagements.
 
 The source from which the *Toolbox* took this taxonomy is not recorded and is Unknown.
 
-**What changes.** Adopting AI is a change at every level of the pyramid at once, and most firms run it as an expert or directive change at the base: a tool is bought, tasks are redesigned, a policy is issued. That is the easy, visible part. The hard part is at the top: whether people still check the output when it is usually right, whether anyone feels able to stop a system that is going wrong, whether responsibility is accepted or quietly handed to the machine. Those are behavior and culture, and they respond to educative and participative strategies, which are slower. Slow AI is, in these terms, a refusal to run the visible change faster than the invisible one can follow.
+**What changes.** Adopting AI is a change at every level of the pyramid at once, and most firms run it as an expert or directive change at the base: a tool is bought, tasks are redesigned, a policy is issued. That is the easy, visible part. The hard part is at the top: whether people still check the output when it is usually right, whether anyone feels able to stop a system that is going wrong, whether responsibility is accepted or quietly handed to the machine. Those are behavior and culture, and they respond to educative and participative strategies, which are slower.
 
 **Using AI for it.**
 - Ask a model to draft the communications for each level of the pyramid: the process change, the new role descriptions, the reorganization memo and, hardest, the explanation of why the change matters.
@@ -757,7 +757,7 @@ The 2008 handbook designed a global legal department for a group of companies th
 - In Korea, a listed company with total assets of Korean won (KRW) 500 billion or more at the end of its most recent fiscal year must adopt compliance control standards and appoint at least one compliance officer (준법지원인), a lawyer, a law professor of at least five years' standing or another person the Enforcement Decree qualifies, appointed by board resolution to a full-time three-year term, who checks compliance with the standards and reports to the board (Commercial Act, Article 542-13; Enforcement Decree, Articles 39 and 41; Article 39 excludes companies required by other laws to have internal control standards and a compliance officer).
 - Korea's Serious Accidents Punishment Act (Act No. 17907) places the duty to build and run a safety and health management system on the business owner or the responsible management officer personally. Where a breach of that duty leads to a worker's death, it carries imprisonment of at least one year or a fine of up to KRW 1 billion, or both, for the individual, a fine of up to KRW 5 billion for the company and, where the duty was breached intentionally or with gross negligence, damages of up to five times the loss; the company escapes its fine and the multiplied damages only if it exercised due care and supervision. It took effect on 27 January 2022 and, for sole proprietors and workplaces with fewer than 50 workers (in construction, projects under KRW 5 billion), on 27 January 2024; workplaces with fewer than five are outside the chapter on industrial accidents.
 
-The point for the lawyer building the function is not these two rules but the pattern they show: obligations that were once good practice now attach to named individuals by statute. That is Final Liability written into law, and [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) tracks how far the law of AI is moving the same way.
+The point for the lawyer building the function is not these two rules but the pattern they show: obligations that were once good practice now attach to named individuals by statute. Both are analogues of Final Liability, which is a doctrine of governance and not law *[Binding law, Korea. Pinpoints: Commercial Act, Article 542-13; Serious Accidents Punishment Act, Articles 4, 6, 7 and 15. As at 29 November 2026 (KST).]*, and [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) tracks how far the law of AI is moving the same way.
 
 **What scales.** A startup carries the same charter on a smaller frame. The General Counsel may be one person, possibly part-time, and the board may be the founders and two investors. The independent reporting line, the contract register, the intake channel, the AI use register, the network of outside counsel and the annual check are all still possible at that size, and much cheaper to build before the first institutional round than after it.
 

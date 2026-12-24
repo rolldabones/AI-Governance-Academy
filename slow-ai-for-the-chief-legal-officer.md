@@ -563,7 +563,7 @@ Legal should demonstrate governed adoption, not merely prescribe it to everyone 
 
 Slow AI is not an argument for making everything slow.
 
-The risk tiers do not mean uniform friction. They put care at the joints, where judgment and authorization sit, and free movement everywhere else.
+The risk tiers do not mean uniform friction. They put care at the joints, where judgment and authorization sit, and free movement everywhere else. The image is Cook Ding's, whose knife passes through the spaces at the joints and stays sharp (*Zhuangzi*, chapter 3, in [James Legge's translation](https://ctext.org/zhuangzi/nourishing-the-lord-of-life), 1891).
 
 Low-consequence activity should be easy.
 
@@ -747,7 +747,7 @@ And an organization that remains capable of understanding what it is doing, chan
 
 ## Source basis and attribution
 
-Doctrine statements re-verified on 9 November 2026 (KST) against DOCTRINE.md v1.2.3, whose changes since v1.2.0 touch no statement this primer relies on; every link into the account was re-resolved the same day against Slow AI Kitchen v3.3.7 and the other current releases.
+Doctrine statements re-verified on 9 November 2026 (KST) against DOCTRINE.md v1.2.3, whose changes since v1.2.0 touch no statement this primer relies on; every link into the account was re-resolved that day against the releases then current. The links into the Kitchen were checked on 24 December 2026 (KST) and re-resolved the same day against Slow AI Kitchen v3.23.0.
 
 First prepared against Slow AI Kitchen v2.9.2 at repository commit [`c2f8ccd`](https://github.com/rolldabones/slow-ai-kitchen/tree/c2f8ccddf5c2246981d39e6e0ade456638b62a2f) and DOCTRINE.md v1.1.1, reviewed on 6 October 2026 (KST).
 

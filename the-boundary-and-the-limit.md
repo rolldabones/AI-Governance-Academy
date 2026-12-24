@@ -4,7 +4,7 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-Working paper, version 1.4 · 17 November 2026
+Working paper, version 1.5 · 17 November 2026, corrected 24 December 2026
 
 *For Jerry Evensky, who opened my eyes to economics in 1988.*
 
@@ -18,7 +18,7 @@ Working paper, version 1.4 · 17 November 2026
 
 **Graphic novel.** [*Can Your Reach exceed Your Grasp?*](https://drive.google.com/file/d/1BQz83Q6iR2-AURN4H84Ed9ZNWqueIvm5/view), 28 pages adapted under the author's direction (version 1.1, 19 November 2026). Where the two differ, the paper governs.
 
-**Further work.** The practice this paper names is being developed in the [Lean AI folder](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai/README.md) of The Slow AI Kitchen: the module, its pilot protocol, a book in progress and sample workflows, the Lean Tiny Servants. All of it is a work in progress. This paper stays here as the statement of the theory. Where the two differ on the theory, the paper governs.
+**Further work.** The practice this paper names was developed in the [Lean AI folder](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai/README.md) of The Slow AI Kitchen: the module, its pilot protocol, a finished book and one sample workflow, a Lean Tiny Servant that has been specified and not run. That work was closed on 24 December 2026. This paper stays here as the statement of the theory. Where the two differ on the theory, the paper governs.
 
 ---
 
@@ -402,7 +402,7 @@ The order of the pillars matters. Toyota lists *jidoka* first, and so does the p
 
 ### 9.4 Definition and measures
 
-The practice's module defines the term in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability" (Paik 2026g, Lean AI). Its unit is one accepted business outcome. The module disclaims novelty and any ownership of the term, and it is marked as a work in progress: its checks are documentary, no enterprise pilot has been run and no saving is established.
+The practice's module defines the term in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability" (Paik 2026g, Lean AI). Its unit is one accepted business outcome. The module disclaims novelty and any ownership of the term, and it is closed to additions since 24 December 2026: its checks are documentary, no enterprise pilot has been run and no saving is established.
 
 Three measures follow from this paper's argument. The first and the third are already in the module, and the second is proposed here.
 
@@ -465,7 +465,7 @@ A hypothesis should say what would count against it. Each row of Table 7 can be 
 
 | If the argument is right | How to test it | What would count against it |
 |:------------------------|:---------------------------|:------------------------|
-| Oversight hours per qualified person rise before quality falls when delegated volume grows | Track $D$ and $O$ per owner beside defect rates as volume is added | Volume multiplies with flat oversight hours and no rise in defects found later |
+| Once an owner's review is full, more cannot be accepted by reading each item less without more defects found later | Track $D$ and $O$ per owner, and the minutes given to each item, beside defect rates as volume is added | With $D$ at or above $O$ and the review design unchanged, the owner gives each item fewer minutes, more are accepted and defects found later do not rise |
 | Failures cluster where one owner's $D$ had passed $O$ | In each incident review, ask whether the review existed in the design and whether it was performed | Incidents show no relation to oversight load |
 | Exceptions move together after a model change | Compare exception shares across workflows in the weeks before and after each provider update | Workflows on the same model fail independently |
 | Judgment decays where routine work is fully delegated and nothing replaces it | Plant known errors in the work at intervals, as the Workbook's synthetic case kit does, and track how many the reviewers catch | Detection holds over years with no learning design |
@@ -494,7 +494,7 @@ The practice this paper comes from was built before this theory was written, one
 
 *Table 8. The practice read as a set of answers to old questions.*
 
-Twenty-two repositories carry these answers as instruments, in four layers: doctrine and method, assessment and decision tools, guidance for particular audiences and one field study (Paik 2026f, ECOSYSTEM.md; Appendix A). Three web applications carry them to people who will not open a repository: the guided Kitchen in four languages, a reference Library that indexes the account and the AI Architecture Studio, which walks a design from an overview to a blueprint.
+Twenty-two repositories carried these answers as instruments at 17 November 2026 (thirteen of them are dated editions since 26 November 2026), in four layers: doctrine and method, assessment and decision tools, guidance for particular audiences and one field study (Paik 2026f, ECOSYSTEM.md; Appendix A). Three web applications carry them to people who will not open a repository: the guided Kitchen in four languages, a reference Library that indexes the account and the AI Architecture Studio, which walks a design from an overview to a blueprint.
 
 The account also keeps its failures in view, which is the purpose of reaching back. Of the twelve instruments it lists, the status table of 16 November 2026 records two as accepted, four as accepted with residuals and six as not accepted, each with the run and the failed case that decided it. Seven custom GPTs were retired on 1 October 2026, and one repository was retired and deleted in July. The Lean AI module on which Section 9 rests is itself marked as a work in progress. An account that argues for acceptance against criteria fixed in advance has to publish its own results by that rule.
 
@@ -757,7 +757,7 @@ The practice is published at [github.com/rolldabones](https://github.com/rolldab
 | | [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot) | Evidence-led scoring of Global Optionality across critical services |
 | | [Contract-Mechanism-Review-Assistant](https://github.com/rolldabones/Contract-Mechanism-Review-Assistant) | Contracts reviewed as risk-transfer mechanisms |
 | 3. Guidance for particular audiences | [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) | A handbook for directors, with five jurisdiction guides |
-| | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Eight engagement templates and fourteen publications; this paper is to be the fifteenth |
+| | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) | Eight engagement templates and fourteen publications at 17 November 2026; this paper is the fifteenth |
 | | [AI-Governance-Academy-ko-wip](https://github.com/rolldabones/AI-Governance-Academy-ko-wip) | The Academy's publications in Korean |
 | | [the-ai-generalist](https://github.com/rolldabones/the-ai-generalist) | A one-day workshop for working professionals |
 | 4. Field studies | [the-ungoverned-channel](https://github.com/rolldabones/the-ungoverned-channel) | A living case study of agentic AI in multiplayer workflows |
@@ -825,7 +825,7 @@ Three web applications and one site carry the same material.
 
 ## About the author
 
-Son-U Michael Paik is an attorney, AI auditor and governance architect, and the founder of GRC Solutions Korea, which provides training, education and consulting in governance, risk management and compliance. He has spent more than twenty-five years designing risk systems for cross-border institutions in regulated sectors across Asia, Europe and the United States. He has served as an executive and General Counsel for three listed companies and, from 2024 to 2026, as General Counsel of BABL AI, an AI audit, assurance and certification firm.
+Son-U Michael Paik is an attorney, AI auditor and architect, and the founder of GRC Solutions Korea, which provides training, education and consulting in governance, risk management and compliance. He has spent more than twenty-five years designing risk systems for cross-border institutions in regulated sectors across Asia, Europe and the United States. He has served as an executive and General Counsel for three listed companies and, from 2024 to 2026, as General Counsel of BABL AI, an AI audit, assurance and certification firm.
 
 He studied economics at Syracuse University (BA), operations management in Japan, business at the Yale School of Management (MBA) and law at Columbia Law School (JD). He is admitted in New York and, on inactive status, in California. From 2004 to 2024 he taught as adjunct faculty at Seoul National University, Yonsei University and Ewha Womans University. He contributed to the first General-Purpose AI Code of Practice of the European Union and is a ForHumanity Certified Auditor.
 
