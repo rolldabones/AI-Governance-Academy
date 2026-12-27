@@ -68,7 +68,7 @@ The post allowed itself one relapse into philosophy, and it was Zeno. In the par
 
 "Turtles all the way down" is the old joke about infinite regress. The post's addition was "a different turtle each time." A regress is bad enough. A regress whose terms are swapped as it goes is worse, because nothing said later can be checked against what was said before.
 
-Hype claims about AI come in four kinds: capability (what a system can do), timeline (when something will arrive), safety (what will not be deployed, or what is being guarded against) and market (how large the opportunity is). Each kind leans on terms that can move. The table sets out six, each from published documents, side by side and dated. It records what each text says and nothing about why it changed.
+Hype claims about AI come in four kinds: capability (what a system can do), timeline (when something will arrive), safety (what will not be deployed, or what is being guarded against) and market (how large the opportunity is). Each kind leans on terms that can move. The table sets out five in six rows, each from published documents, side by side and dated. It records what each text says and nothing about why it changed.
 
 | Term | One published use | A later or competing use | What moved |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Money does not take part in the Zeno race. It arrives or it does not, and it lea
 
 **Whom the institution pays.** Lobbying registers record spending to influence legislators and officials: in the United States, reports under the Lobbying Disclosure Act on LDA.gov; in the European Union, the Transparency Register run by the European Commission. Declared board and advisory positions, published compensation and equity structures in proxy statements and the published terms of partnerships complete the picture.
 
-The method has four rules, and they are part of it. It reads public records only. It reads institutions and their published claims, never private individuals. It compiles nothing about anyone. And it asks of a public claim one thing: what public money sits behind it. Where the record is silent, the answer is Unknown, which is a finding, not a failure.
+The method has four rules, and they are part of it. It reads public records only. It reads institutions and their published claims, never private individuals. It compiles nothing about anyone. And it asks of a public claim one thing: what money, on the public record, sits behind it. Where the record is silent, the answer is Unknown, which is a finding, not a failure.
 
 The AGI row in Section 4 shows the method at work, because its documents are themselves money records. In October 2025 the verification of AGI governed a revenue share and the life of intellectual property rights. In April 2026 the revenue share ran "independent of OpenAI's technology progress," and the term dropped out of the announcement. The piece draws no inference about why. It does not need to. Set side by side, the two documents show the reader what the word was carrying and when it stopped carrying it.
 
@@ -115,7 +115,7 @@ Both attributions moved while being quoted, which is the Zeno problem in miniatu
 
 ## 7. The test on one page
 
-The table turns the method into the questions a governance reader can take into a meeting. Each row is one kind of claim. "Ask" is the question to put to whoever made it. "Read" is the record that answers it. "What it shows" is what the answer tells you, which is never whether the claim is true.
+The table turns the method into the questions a governance reader can take into a meeting. Each row is one kind of claim: the four of Section 4, then openness and agency. "Ask" is the question to put to whoever made it. "Read" is the record that answers it. "What it shows" is what the answer tells you, which is never whether the claim is true.
 
 | Claim | Ask | Read | What it shows |
 |---|---|---|---|
@@ -128,7 +128,7 @@ The table turns the method into the questions a governance reader can take into 
 
 ## 8. Two doctrines, stated once
 
-The philosopher-king answers to no one. That is the condition the account's doctrine exists to prevent. As stated in DOCTRINE.md: **Final Liability** rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. The last row of the Section 7 table is that doctrine as a question to a vendor.
+The philosopher-king answers to no one. That is the condition the account's doctrine exists to prevent. As stated in DOCTRINE.md: **Final Liability** rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. The last row of the Section 7 table puts a related question to a vendor. The contract's answer allocates liability between the parties; it does not name the human who answers inside the organization.
 
 The second connection is **Informed Intent**: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. An applicant's philosophy is usually a substitute for stating intent in that checkable form. A purpose can be audited. A vision cannot.
 
@@ -158,10 +158,10 @@ Follow the money.
 
 1. Pick one term your organization uses in an AI policy or contract ("agent," "autonomous," "open source," "safe"). Whose definition is it and of which date? Where is that written down?
 2. Which claim about AI has most influenced a decision in your organization in the past year? Where, if anywhere, was it put so that it could fail?
-3. For the vendor you rely on most, what do its public money records show, and what are they silent on?
+3. For the vendor you rely on most, what do the public records of its money show, and what are they silent on?
 4. When a vendor's safety framework or definition changes, who in your organization would notice, and what would they do?
 5. Section 6 offers three philosophies as instruments. Find a case where the money records falsify one of them.
-6. Where does Final Liability sit for the agentic system your organization is closest to deploying, and does the contract say the same thing?
+6. Who, by name, holds Final Liability for the agentic system your organization is closest to deploying, and what does the contract say about liability between you and the vendor?
 
 ## This piece and the account
 
@@ -173,7 +173,7 @@ The piece reads work that already exists in this account. Each row points to whe
 | Section 5: the money method practiced on one filing | The author's [series on the risk factors in Anthropic's S-1](https://lnkd.in/p/gTaZg7YC), LinkedIn, from October 2026 |
 | Section 8: Final Liability and Informed Intent | [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), sections 2, 3 and 8 |
 | Section 8: what stays with the Human | [*The Compression and the Harness*](the-compression-and-the-harness.md#9-what-stays-with-the-driver), Section 9 |
-| Sections 4 and 7: the definition pinned before the work begins | [*The Definition of Done*](https://github.com/rolldabones/definition-of-done), where the Human defines before the work begins |
+| Sections 4 and 7: the definition pinned before the work begins | [*The Definition of Done*](https://github.com/rolldabones/definition-of-done) (archived edition), where the Human defines before the work begins |
 
 The Slow AI Kitchen also runs as a guided web application at [kitchen.grcskorea.com](https://kitchen.grcskorea.com/). The repository is the text of record.
 

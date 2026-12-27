@@ -56,7 +56,7 @@ Labels on reports are unreliable. Ask these in order.
 | 1. Does a practitioner conclude, in writing, on information about a subject matter, for users other than the party responsible for it? | Go to 2 | Assessment, consulting or testing: findings or advice, not a conclusion |
 | 2. Were the criteria fixed before the work, and are they available to the users? | Go to 3 | Not an assurance engagement |
 | 3. Is the practitioner independent of the subject matter and of the party responsible for it? | Go to 4 | Internal review or self-assessment, whatever the report calls itself |
-| 4. Is the conclusion given at a stated level of assurance, reasonable or limited? | An assurance engagement | A certification decision, a conformity declaration or a management-system audit conclusion: find which scheme governs it |
+| 4. Is the conclusion given at a stated level of assurance, reasonable or limited? | An assurance engagement | A certification decision or a management-system audit conclusion: find which scheme governs it |
 | 5. Does a statute or order prescribe the engagement? | Apply the statute's own terms first, and the professional standard where both apply | The engagement letter governs |
 
 One point of confusion worth clearing up. Nothing in ISAE 3000 (Revised) requires criteria to be pass or fail rules. Criteria may be embodied in law, issued by recognized expert bodies, developed collectively, published in scholarly work, sold on a proprietary basis or designed for the engagement (A48), provided they are suitable. A scheme that writes its criteria as binary rules has made a design choice, a defensible one, not followed a rule of the assurance standards.

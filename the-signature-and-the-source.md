@@ -4,9 +4,9 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-17 December 2026
+17 December 2026 · revised 28 December 2026
 
-**Starting point.** An associate asks a chatbot for authority on a limitation point, gets three cases with plausible citations and pastes them into a brief. A partner signs it. Two of the cases do not exist. Opposing counsel notices, and the associate's first reply to the court says the research was done "with standard tools". Every rule that decides what happens next was written before generative AI: the duty to read what you cite, the duty not to mislead a court, the duty to supervise, the duty to keep Client information confidential. This unit is about those duties as courts, bars and regulators now apply them to AI, and about the controls that keep a legal function on the right side of them.
+**Starting point.** An associate asks a chatbot for authority on a limitation point, gets three cases with plausible citations and pastes them into a brief. A partner signs it. Two of the cases do not exist. Opposing counsel notices, and the associate's first reply to the court says the research was done "with standard tools". Most of the rules that decide what happens next were written before generative AI: the duty to read what you cite, the duty not to mislead a court, the duty to supervise, the duty to keep Client information confidential. This unit is about those duties as courts, bars and regulators now apply them to AI, and about the controls that keep a legal function on the right side of them.
 
 **For:** practicing lawyers, general counsel and the managers of legal functions; law students; governance, risk management and compliance leads who must explain to lawyers what the profession's own rules already require.
 
@@ -16,7 +16,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 ## In brief
 
-1. No jurisdiction covered here has written new conduct rules for AI. Competence, confidentiality, communication, candor, supervision and reasonable fees apply as they always did; the guidance differs mainly on when Client consent and disclosure are required.
+1. In the sources read for this unit, no jurisdiction covered here has amended its rules of professional conduct for AI. California has legislated instead: from 1 January 2027 a statute governs how an attorney uses generative AI (2.3). Its State Bar has also put proposed rule amendments out for comment. Competence, confidentiality, communication, candor, supervision and reasonable fees apply as they always did; the guidance differs mainly on when Client consent and disclosure are required.
 2. Courts sanction the filing, not the tool. Every sanctions decision below turns on a lawyer who did not read and confirm what was cited, and the sanctions have grown from fines in 2023 to disqualification, publication and regulatory referral in 2025.
 3. Signing is checking. Lawyers who signed or approved a filing without checking it have been sanctioned alongside the lawyer who used the tool.
 4. Privilege follows its old elements. A client's own sessions with a consumer chatbot, under terms that allowed disclosure and without counsel's direction, were held neither privileged nor work product; counsel's own prompts have been held opinion work product.
@@ -70,7 +70,7 @@ The ABA's website was down on 17 December 2026 (its outage notice was first publ
 ### 2.3 New York, California and Florida
 
 - **New York.** The New York State Bar Association's *Legal Ethics Guidelines for Lawyers' Use of Artificial Intelligence*, approved by its House of Delegates on 31 October 2026, are the most current New York statement ([NYSBA](https://nysba.org/wp-content/uploads/2026/10/APPROVED-REPORT-AIETC-Ethics-Guidelines-2026-10-23-11AM-V7-FINAL-with-comments.pdf)). They are guidance and do not amend the Rules of Professional Conduct, and they reach legal departments and government law offices as well as firms. Among them: verify material output before relying on it; verify that each citation and quotation exists and supports its point; treat AI note-takers as recordings, with the consent and data-flow controls that implies; disclose AI use when the Client asks or when it significantly supports a decision reserved to the Client; bill actual time; and, for AI systems that can act, define their authority and require a lawyer's approval for consequential actions (Section 5). The New York City Bar's Formal Opinion 2024-5 adds that citations supplied by the Client must be checked too.
-- **California.** The State Bar's *Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law*, approved by the Board of Trustees on 14 May 2026, replaces the 2023 guidance and addresses agentic AI. It ties confidentiality diligence to the tool's access and autonomy; requires a lawyer to consider disclosing intended AI use and to follow Client instructions that restrict it; treats general tools as overhead and allows matter-specific AI costs only where the fee agreement provides for them, at actual cost; and says no AI system may file, communicate with a court or make representations without attorney review and approval.
+- **California.** The State Bar's *Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law*, approved by the Board of Trustees on 14 May 2026, replaces the 2023 guidance and addresses agentic AI. It ties confidentiality diligence to the tool's access and autonomy; requires a lawyer to consider disclosing intended AI use and to follow Client instructions that restrict it; treats general tools as overhead and allows matter-specific AI costs only where the fee agreement provides for them, at actual cost; and says no AI system may file, communicate with a court or make representations without attorney review and approval. **By statute, from 1 January 2027:** Business and Professions Code section 6068.1, added by SB 574 (Chapter 858 of 2026, approved 30 September 2026), bars an attorney from delegating the practice of law to generative AI. It bars entering confidential, personal identifying or other nonpublic information into a system whose access to it is not restricted to the attorney and authorized persons bound to protect it. It requires reasonable steps to verify output, citations included, and to correct errors. It requires disclosure of the use of generative AI to the court for all documents submitted to it, and consideration of disclosure for content provided to the public. The same act amends Code of Civil Procedure section 128.7: no paper filed in court may contain a citation that a responsible attorney has not personally verified ([SB 574](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574), read 28 December 2026). The act states no operative date, so the date given is the general one for statutes enacted in 2026. **Proposed, not adopted:** AI amendments to Rules 1.1, 1.4, 1.6, 3.3, 5.1 and 5.3, in a third comment period that closes on 12 January 2027 ([State Bar](https://www.calbar.ca.gov/public-comment/proposed-amendments-rules-professional-conduct-related-artificial-intelligence-0), read 28 December 2026).
 - **Florida.** Ethics Opinion 24-1 (19 January 2024) allows generative AI, applies the standards for nonlawyer assistants by analogy, requires a Client-facing chatbot to tell prospective Clients they are dealing with an AI program and bars duplicate or inflated billing.
 
 ### 2.4 Europe
@@ -82,10 +82,10 @@ The ABA's website was down on 17 December 2026 (its outage notice was first publ
 
 | Topic | ABA Opinion 512 | New York | California (2026) | Florida | England and Wales |
 |---|---|---|---|---|---|
-| Consent before input | Required for self-learning tools; no boilerplate | Required for open systems and systems without adequate protections | Required where the tool may present material confidentiality or security risks | Recommended for third-party tools receiving confidential information | Check terms and Client agreements |
-| Disclosure of use | Fact-dependent; several triggers | On request, for decisions reserved to the Client, or with consent or fee impact | Must consider disclosing; follow Client restrictions | Notice for costs; chatbots identify themselves | Tell Clients; agree use |
+| Consent before input | Required for self-learning tools; no boilerplate | Required for open systems and systems without adequate protections | Required where the tool may present material confidentiality or security risks; from 2027 no nonpublic information into a system without the restricted access the statute requires (2.3) | Recommended for third-party tools receiving confidential information | Check terms and Client agreements |
+| Disclosure of use | Fact-dependent; several triggers | On request, for decisions reserved to the Client, or with consent or fee impact | Must consider disclosing to the Client; follow Client restrictions; from 2027 disclose to the court for documents submitted | Notice for costs; chatbots identify themselves | Tell Clients; agree use |
 | Fees | Actual time; flat fees may become unreasonable | Actual time; disclose AI charges | Actual time; general tools are overhead | No inflation; actual cost | Not addressed in the pages read |
-| Verification | Proportionate to tool and task | Every citation and quotation | Review all output before submission | As for a nonlawyer assistant | Check against authoritative sources |
+| Verification | Proportionate to tool and task | Every citation and quotation | Review all output before submission; from 2027 every citation in a court paper personally verified | As for a nonlawyer assistant | Check against authoritative sources |
 | Agentic AI | Not addressed | Guideline 9E | Limits, monitoring, review; no autonomous filing | Not addressed | Not addressed in the pages read |
 
 ## 3. What courts have done
@@ -207,7 +207,7 @@ Each item is a practice point unless the section it cites states it as law.
 
 1. Place the tool in a tier by where data goes: consumer, enterprise with contractual protections or private deployment (4.6).
 2. Read the terms of use and privacy policy for training, retention, human review, subprocessors and disclosure to third parties and authorities, or get a written summary from someone who has (2.1).
-3. Decide whether information relating to the representation goes in. If it does and the tool learns from inputs, shares them or lacks adequate protections, obtain specific informed consent; boilerplate does not count (2.2).
+3. Decide whether information relating to the representation goes in. If it does and the tool learns from inputs, shares them or lacks adequate protections, obtain specific informed consent; boilerplate does not count (2.2). In California, from 1 January 2027, first confirm that access to the information in the system is restricted to the attorney and authorized persons bound to protect it; if it is not, the information does not go in (2.3).
 4. Check the engagement terms and outside counsel guidelines for restrictions on AI and for disclosure duties (2.1, 2.3).
 5. Decide whether disclosure to the Client is triggered (2.1, 2.5).
 6. Decide how the work is billed: time actually spent, general tools as overhead (2.1, 2.3).
@@ -219,7 +219,7 @@ Each item is a practice point unless the section it cites states it as law.
 1. Pull every cited authority from an authoritative source and read it (*Park*, 3.1).
 2. Confirm that each quotation exists and that each authority supports the proposition it is cited for; a real case cited for the wrong point is also an error (*Ayinde*, 3.1; New York, 2.3).
 3. Check citations supplied by the Client or co-counsel the same way (2.3).
-4. On the filing date, check the court's rules and the judge's practices on AI, record the check and make any certification exactly as worded (3.2).
+4. On the filing date, check the court's rules and the judge's practices on AI, record the check and make any certification exactly as worded (3.2). In California, from 1 January 2027, disclose the use of generative AI to the court for every document submitted (2.3).
 5. Every signer and every supervising lawyer confirms that the checks were done (*Johnson*, 3.1).
 6. Do not let an agentic tool file, communicate with the court or make representations (California, Section 5).
 7. If an error surfaces after filing, correct it at once, in full and truthfully (*Mata* and *Ayinde*, 3.1).
@@ -247,10 +247,10 @@ Each item is a practice point unless the section it cites states it as law.
 
 ## Sources
 
-Each was read on 17 December 2026 (KST) in the respects this unit relies on, at the link given unless a note says otherwise. Statements of law are as at that date.
+Each was read on 17 December 2026 (KST) in the respects this unit relies on, at the link given unless a note says otherwise. Statements of law are as at that date, except the California statute and proposed rules, read on 28 December 2026.
 
 - American Bar Association, Formal Opinion 512 (29 July 2024), read from a copy while the ABA website was offline.
-- New York City Bar, Formal Opinion 2024-5; New York State Bar Association, *Legal Ethics Guidelines for Lawyers' Use of Artificial Intelligence* (2026); State Bar of California, *Practical Guidance* (2026); Florida Bar, Ethics Opinion 24-1.
+- New York City Bar, Formal Opinion 2024-5; New York State Bar Association, *Legal Ethics Guidelines for Lawyers' Use of Artificial Intelligence* (2026); State Bar of California, *Practical Guidance* (2026); Florida Bar, Ethics Opinion 24-1. California SB 574 (Chapter 858 of 2026) and the State Bar's notice of proposed rule amendments, both read 28 December 2026.
 - CCBE guide (2025) and technical guide (2026); Solicitors Regulation Authority, Risk Outlook (2023); Law Society, *Generative AI: the essentials*.
 - *Mata v. Avianca*; *Park v. Kim*; *Johnson v. Dunn*; *Ayinde* [2025] EWHC 1383 (Admin); Fifth Circuit notice; New York AO/75/2026, read from a bar association copy.
 - Advisory Committee on Evidence Rules, October 2026 agenda book; uscourts.gov, proposed amendments published for comment.

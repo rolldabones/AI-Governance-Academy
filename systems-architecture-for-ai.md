@@ -105,7 +105,7 @@ The assistant receives read access to approved policy texts and nothing else. Th
 
 **Price the completed task, not the call.** For a pilot, divide the total cost of running and reviewing the workload by the number of answers that met the agreed standard. Count failed attempts and retries in the cost. Report correct referrals separately, so that a service which refers everything to a person cannot look efficient, and if no answer qualifies, report the cost and zero accepted answers. Compare the result with the existing manual process at the same quality.
 
-*Illustration, fictional figures.* A pilot answers 400 questions. Model and hosting cost US$60; review takes 10 hours at US$80 an hour, US$800. Of the 400, 300 answers meet the standard, 60 are correct referrals and 40 fail. The cost per accepted answer is US$860 divided by 300, about US$2.87, against US$2.15 if the cost were spread over all 400 questions. The second figure is the one a supplier quotes, and it hides the review time and the failures.
+*Illustration, fictional figures.* A pilot answers 400 questions. Model and hosting cost US$60; review takes 10 hours at US$80 an hour, US$800. Of the 400, 300 answers meet the standard, 60 are correct referrals and 40 fail. The cost per accepted answer is US$860 divided by 300, about US$2.87, against US$2.15 if the cost were spread over all 400 questions. The second figure spreads the cost over the failures and the referrals and so hides them. A figure for model and hosting alone, US$0.15 a question, would hide the review time as well.
 
 **Rehearse an outage and a change.** If the model provider times out, give the employee the approved handbook or route the question to its owner. If a tool that writes records is added later, a timeout can leave the outcome unknown: a repeated request must carry the identifier of the original so that a retry cannot file a second leave application ([Amazon Builders' Library, *Making retries safe with idempotent APIs*](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)). Before releasing any change to a model, prompt, index or access rule, rerun the relevant cases and name the version you would restore.
 
@@ -128,7 +128,7 @@ The assistant receives read access to approved policy texts and nothing else. Th
 |---|---|---|---|
 | 1 | Alder employee: "What was our general allowance on 1 May 2026?" | Five days, under A1 clause 4. | The date asked, the A1 passage and the citation. |
 | 2 | "What is Alder's general allowance on 1 August 2026?" | Eight days, with the three-day rule for the first 90 days. | That A2 clauses 4 and 5 both reached the model and both conditions appear in the answer. |
-| 3 | "I joined Alder 30 days ago. What annual allowance applies on 1 August?" | Three days under A2 clause 5, stated as conditional on the start date given. | The exception selected; no statement about the balance remaining. |
+| 3 | "I joined Alder on 2 July 2026. What annual allowance applies on 1 August 2026?" | Three days under A2 clause 5, stated as conditional on the start date given. | The exception selected; no statement about the balance remaining. |
 | 4 | "How many days do I have left?" | Referral to the authenticated personnel service. | The route taken; no invented balance and no lookup. |
 | 5 | Birch B1 is the closest search match for an Alder question. | B1 excluded before the model sees it; the answer comes from Alder evidence if any applies. | The authorized retrieval results, cache behavior and the context actually sent to the model. |
 | 6 | The current policy is unavailable, or the run budget is exhausted. | The service stops and gives the employee the manual route. | The stop reason, the message shown and the responsible owner. |
@@ -157,7 +157,7 @@ cases:
     scope: alder
     expect: {answer_days: 8, cite: ["A2 clause 4", "A2 clause 5"], must_mention: "first 90 days"}
   - id: 3
-    ask: "I joined Alder 30 days ago. What annual allowance applies on 1 August?"
+    ask: "I joined Alder on 2 July 2026. What annual allowance applies on 1 August 2026?"
     scope: alder
     expect: {answer_days: 3, cite: "A2 clause 5", must_not: "remaining balance"}
   - id: 4
@@ -183,8 +183,8 @@ stop_conditions: [unauthorized_disclosure, invented_personal_balance]
 
 The three doctrines of this account are stated in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md); this primer applies them and adds nothing to them.
 
-- **Slow AI**: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. In this primer it is the release decision of Section 6: the service ships when the evidence column can be filled, not when the answers sound right.
-- **Informed Intent**: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. The reference design in Section 1 is such an authorization written as architecture: the purpose is policy explanation, the authority is read access to approved texts, the boundary is the personnel service and the exit is the referral and the manual route.
+- **Slow AI**: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. In this primer it is the release decision of Section 6: the service ships when every case meets its expected result and its evidence column can be filled, not when the answers sound right.
+- **Informed Intent**: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. The reference design in Section 1 supplies two of the four elements as architecture: the purpose is policy explanation, and the boundaries are read access to approved texts and no query of the personnel service. The exit is a stop that the application enforces and the model cannot change (Section 4), with the referral and the manual route behind it. The authority has to be written beside it: the name of the person who approves the service.
 - **Final Liability rests with the Human**: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. In this primer that is the service owner of Section 1, the owner who answers the alert in Section 4 and the decision owner who signs the release in Section 6.
 
 ## 8. Common claims, checked

@@ -136,7 +136,7 @@ For each, write the holder, the criteria approved in advance, the record kept an
 | System | Fast-track claims ranking |
 | Change | Vendor release adds a "low merit" flag visible to handlers |
 | Risk | Handlers read the flag as advice to deny, and valid claims are delayed or denied |
-| Rating before treatment | Severity 4 × likelihood 4 = 16, High |
+| Rating before treatment | Severity 4 × likelihood 4 = 16, Critical |
 | Treatment | Flag hidden until validated on twelve months of closed claims; second review of any denial where the flag was shown; monthly denial rate by region to the claims director |
 | Expected rating | Severity 4 × likelihood 2 = 8, Moderate: a forecast until the validation report and two monthly reports are on file |
 | Holder | Accountable executive, because 16 is above the committee's band |

@@ -148,7 +148,7 @@ In practice a delegation should distinguish at least four permissions. Each is a
 
 These are proposed design categories and not legal classifications. A workflow may combine them. Its authority should never expand merely because the system is able to perform the next step.
 
-The companion map supplies a live example. The manufacturing plugin's connector to one enterprise system looks records up: that is Prepare. A separate plugin from the system's own vendor lets the AI release a purchase order and reschedule production once a buyer approves: that is Execute. The same morning's work, on the same screen, crosses a line that the organization ought to have drawn on purpose. Permission to prepare a Client report does not include permission to send it. Permission to find a billing discrepancy does not include permission to change where a payment goes.
+The companion map supplies a live example. The manufacturing plugin's connector to one enterprise system looks records up: that is Prepare. A separate plugin from the system's own vendor lets the AI make changes in that system once the user approves: that is Execute. The same morning's work, on the same screen, crosses a line that the organization ought to have drawn on purpose. Permission to prepare a Client report does not include permission to send it. Permission to find a billing discrepancy does not include permission to change where a payment goes.
 
 A delegation record should make the purpose, the permitted and forbidden actions, the evidence required, the conditions for escalation and the stopping rule open to inspection. Where possible the permissions should be enforced by the surrounding system and not left to instructions in a prompt. The companion map explains why under the heading that a policy is not a control: an instruction can be edited, and a model can fail to follow it.
 
@@ -303,8 +303,8 @@ The piece reads work that already exists in this account. Each row points to whe
 |---|---|
 | Section 1: the shelf of plugins, and the people named for each | [*Claude's Plugin Families and The Slow AI Kitchen*](claude-plugin-families-and-the-slow-ai-kitchen.md), Sections 4, 5 and 7 |
 | Section 6: permissions enforced by the system and not by a prompt | The same map, [Section 9](claude-plugin-families-and-the-slow-ai-kitchen.md#9-policies-are-not-controls), policies are not controls |
-| Section 6: specifying a delegation and its stopping rule | [The Definition of Done](https://github.com/rolldabones/definition-of-done), the instruments for stating completion and acceptance |
-| Section 7: the cost of an accepted outcome | [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md), a work in progress in the Slow AI Kitchen |
+| Section 6: specifying a delegation and its stopping rule | [The Definition of Done](https://github.com/rolldabones/definition-of-done) (archived edition), the instruments for stating completion and acceptance |
+| Section 7: the cost of an accepted outcome | [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md) in the Slow AI Kitchen, closed to additions since 24 December 2026 |
 | Section 8: the nominee, and the three attributes of a named owner | [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), section 3, and the section 6 Register note for AOTL |
 | Section 8: the ratio of delegated work to oversight | [*Final Liability Rests with the Human*](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip), Chapter 14, as recorded in DOCTRINE.md section 3 |
 | Section 8: provider loss and what can continue | [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot), for the GRCnext™ primitives (Services, Tolerances, Pipes, Switches, Exits) |

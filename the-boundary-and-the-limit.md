@@ -4,7 +4,7 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-Working paper, version 1.5 · 17 November 2026, corrected 24 December 2026
+Working paper, version 1.5 · 17 November 2026, corrected 24 and 28 December 2026
 
 *For Jerry Evensky, who opened my eyes to economics in 1988.*
 
@@ -291,7 +291,7 @@ Others have reached versions of this limit, and the differences are worth statin
 
 Catalini, Hui and Wu (2026) state it for the economy. As the cost of executing falls toward zero, they argue, growth is bound by the human capacity to verify and to underwrite responsibility, and they warn that using AI to verify AI spreads correlated blind spots. Tomašev, Franklin and Osindero (2026) ask how many agents one expert can reliably oversee, and they warn against placing people in a chain of delegation only to absorb liability. Spataro (2025) proposes the ratio of humans to agents as a figure for managers to set task by task. Greenblatt et al. (2024) design safety protocols around a small budget of trusted human labor. Rih (2026a, 2026b) names the scarce thing as the signatures a person can stand behind in a day, and plans capacity in review hours.
 
-The practice reaches the same place from governance. The companion piece on the core of the firm ends its section on competence with this sentence: "The constraint is not how much work AI can perform. It is how much delegated work the organization can remain competent to direct" (Paik 2026a, sec. 8). The book calls the failure accountability thinning: as agents multiply, each named human carries more consequence, until the name exists on paper and the capacity to exercise it does not. It observes that "the lean organization's governance capacity is its scarcest resource", and it is careful about what kind of limit this is. The threshold is not a headcount. "It is a risk-appetite decision", made in advance by the management body and put on the record (Paik 2026d, ch. 14). Past it Final Liability still attaches, but the allocation is defective, because the named human can no longer exercise the three attributes. The book's name for that person is the sin-eater.
+The practice reaches the same place from governance. The companion piece on the core of the firm ends its section on competence with this sentence: "The constraint is not how much work AI can perform. It is how much delegated work the organization can remain competent to direct" (Paik 2026a, sec. 8). The book calls the failure accountability thinning: as agents multiply, each named human carries more consequence, until the name exists on paper and the capacity to exercise it does not. It observes that "the lean organization's governance capacity is its scarcest resource", and it is careful about what kind of limit this is. The threshold is not a headcount. "It is a risk-appetite decision", made in advance by the management body and put on the record (Paik 2026d, ch. 14). Past it Final Liability still attaches, but the allocation is defective, because the named human can no longer exercise one or more of the three attributes. The book's name for that person is the sin-eater.
 
 What this paper adds is placement and a unit. The limit takes the place in Coase's structure that diminishing returns to management held, for the governed firm and not for the directed one. Its unit is the qualified hour of a named owner. The next section shows that the unit can be counted.
 
@@ -496,7 +496,7 @@ The practice this paper comes from was built before this theory was written, one
 
 Twenty-two repositories carried these answers as instruments at 17 November 2026 (thirteen of them are dated editions since 26 November 2026), in four layers: doctrine and method, assessment and decision tools, guidance for particular audiences and one field study (Paik 2026f, ECOSYSTEM.md; Appendix A). Three web applications carry them to people who will not open a repository: the guided Kitchen in four languages, a reference Library that indexes the account and the AI Architecture Studio, which walks a design from an overview to a blueprint.
 
-The account also keeps its failures in view, which is the purpose of reaching back. Of the twelve instruments it lists, the status table of 16 November 2026 records two as accepted, four as accepted with residuals and six as not accepted, each with the run and the failed case that decided it. Seven custom GPTs were retired on 1 October 2026, and one repository was retired and deleted in July. The Lean AI module on which Section 9 rests is itself marked as a work in progress. An account that argues for acceptance against criteria fixed in advance has to publish its own results by that rule.
+The account also keeps its failures in view, which is the purpose of reaching back. Of the twelve instruments it lists, the status table of 16 November 2026 records two as accepted, four as accepted with residuals and six as not accepted, each with the run and the failed case that decided it. Seven custom GPTs were retired on 1 October 2026, and one repository was retired and deleted in July. The Lean AI module on which Section 9 rests has been closed to additions since 24 December 2026, with no enterprise pilot run and no saving established. An account that argues for acceptance against criteria fixed in advance has to publish its own results by that rule.
 
 The lessons from before AI are in the same place. The book opens with one of them: the personal seal at an investment bank in Seoul in 1991, which stood for approval and meant only presence (Paik 2026d, ch. 1).
 
@@ -809,8 +809,8 @@ Three web applications and one site carry the same material.
 2. For each workflow, take the items produced in the busiest recent week.
 3. From the case records, take the routine minutes per item, the share of items that needed a person and the minutes each of those took.
 4. Add the standing hours: the weekly review, the monitoring and the last reauthorization, spread over the weeks it covers.
-5. Compute the hours demanded and set them beside the hours that the owner, or someone the owner has authorized, in fact gave.
-6. Record the oversight load, the governed share and the decision taken: fewer items, a better specification, more qualified hours or an accepted risk, with the name of the person who accepted it.
+5. Compute the hours demanded and set them beside the qualified hours that the owner, or someone the owner has authorized, can give.
+6. Record the oversight load, the governed share and the decision taken: fewer items, a better specification, more qualified hours or an accepted risk, with the name of the person who accepted it. An accepted risk is the risk that the checks fail. An overload that leaves the owner unable to exercise any one of the three attributes cannot be accepted as a risk.
 
 **Questions for a board or a seminar.**
 

@@ -18,7 +18,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 1. A metric can show that a gap exists. Only the legal analysis, with its defenses, decides whether the gap is unlawful. Keep the two apart in every report.
 2. Name the error that harms the person before running any number. In a hiring screen it is the false negative; in a fraud flag or a watch list it is the false positive.
-3. When base rates differ between groups, no imperfect model can equalize predictive value and both error rates at once. The choice among fairness criteria is a decision, made in advance by a named person, not a toolkit default.
+3. When base rates differ between groups, a model that makes false positives cannot, outside degenerate cases, equalize predictive value and both error rates at once. The choice among fairness criteria is a decision, made in advance by a named person, not a toolkit default.
 4. The data decide before the metric does. Which label stands for the outcome, which group labels exist and which records enter the test settle most of what a fairness number can show.
 5. A mitigation that changes outcomes by group at the moment of decision can itself be unlawful. In US employment, Title VII makes it unlawful, in selecting or referring applicants or candidates for employment or promotion, to adjust the scores of employment related tests, use different cutoffs for them or otherwise alter their results by race, color, religion, sex or national origin (Section 7).
 
@@ -167,7 +167,7 @@ Kleinberg, Mullainathan and Raghavan proved a general result for risk scores: th
 | Calibration or predictive parity | Equal false positive and false negative rates |
 | Equalized odds | Calibration within groups |
 | Equal selection rates | Accuracy, or equal error rates |
-| All of them | Not available short of a perfect predictor |
+| All of them | Not available to a model that makes false positives, outside degenerate cases |
 
 This is arithmetic, not a defect of any model. A bias report that lists six metrics and says four "pass" has not decided anything. Under **Final Liability**, the choice among incompatible criteria is a material decision that rests with a named Human with authority to make it, recorded before testing with reasons tied to the harm. It does not rest with the data science team by default or with the vendor's toolkit settings. A finding of "biased" or "not biased" without the criterion named is not a finding.
 

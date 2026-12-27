@@ -6,9 +6,9 @@
 
 Son-U Michael Paik · Nhà sáng lập, GRC Solutions Korea
 
-29 tháng 11 năm 2026 · sửa đổi ngày 16 tháng 12 năm 2026
+29 tháng 11 năm 2026 · sửa đổi ngày 16 và 28 tháng 12 năm 2026
 
-> **Tình trạng: bản dịch máy, chưa được người bản ngữ rà soát (machine translation, not yet reviewed by a native speaker).** Đây là bản dịch bằng AI của văn bản tiếng Anh [The Goalie and the Toolbox](the-goalie-and-the-toolbox.md) (v1.34.0, ngày 16 tháng 12 năm 2026) trong kho [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) (This is an AI translation of the English text at v1.34.0). Văn bản tiếng Anh là văn bản chính thức và được ưu tiên áp dụng khi hai văn bản khác nhau (The English is the text of record and governs where the two differ). Tên vụ án, trích dẫn luật và quy tắc, tên các tác phẩm tiếng Anh và các ấn phẩm tiếng Anh của tài khoản này, và tên người được giữ nguyên như bản gốc. Hãy đối chiếu các nhận định về pháp luật và tiêu chuẩn với nguồn sơ cấp hiện hành trước khi dựa vào chúng (Check statements of law and standards against a current primary source before relying on them).
+> **Tình trạng: bản dịch máy, chưa được người bản ngữ rà soát (machine translation, not yet reviewed by a native speaker).** Đây là bản dịch bằng AI của văn bản tiếng Anh [The Goalie and the Toolbox](the-goalie-and-the-toolbox.md) (v1.34.0, ngày 16 tháng 12 năm 2026, kèm các đính chính đến ngày 28 tháng 12 năm 2026) trong kho [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy) (This is an AI translation of the English text at v1.34.0, with corrections through 28 December 2026). Văn bản tiếng Anh là văn bản chính thức và được ưu tiên áp dụng khi hai văn bản khác nhau (The English is the text of record and governs where the two differ). Tên vụ án, trích dẫn luật và quy tắc, tên các tác phẩm tiếng Anh và các ấn phẩm tiếng Anh của tài khoản này, và tên người được giữ nguyên như bản gốc. Hãy đối chiếu các nhận định về pháp luật và tiêu chuẩn với nguồn sơ cấp hiện hành trước khi dựa vào chúng (Check statements of law and standards against a current primary source before relying on them).
 
 ---
 
@@ -124,7 +124,7 @@ Mỗi Phần kết thúc bằng các câu hỏi thảo luận, để dùng trong
 - **Informed Intent**: *Informed Intent: không hệ thống AI nào hành động khi chưa có sự cho phép trước nêu rõ mục đích, thẩm quyền, ranh giới và lối thoát của nó, do một con người đáp ứng năm điều kiện của người cho phép đưa ra.*
 - **Final Liability**: *Final Liability rests with the Human* (Trách nhiệm Cuối cùng thuộc về Con người)*: mọi kết quả trọng yếu gắn với một chủ sở hữu là con người có tên, có quyền quyết định, quyền giám sát và quyền can thiệp.* Dạng nói thông tục của nó là AOTL, ass on the line, nghĩa là tự mình gánh lấy hậu quả.
 
-Cùng nhau, các học thuyết trả lời bốn sự khan hiếm. Slow AI trả lời việc xác minh: điều gì không thể kiểm tra thì không được dùng. Informed Intent trả lời việc cho phép: không gì hành động khi chưa có một lời đồng ý được nêu rõ. Final Liability trả lời phán đoán và sự dừng lại: một người có tên quyết định và có thể can thiệp.
+Cùng nhau, các học thuyết trả lời bốn sự khan hiếm. Slow AI trả lời việc xác minh, bằng ba phép thử: được quản trị, được giải thích, được kiểm toán. Informed Intent trả lời việc cho phép, bằng bốn yếu tố: mục đích, thẩm quyền, ranh giới, lối thoát. Final Liability trả lời phán đoán và sự dừng lại, bằng ba thuộc tính: quyền quyết định, quyền giám sát, quyền can thiệp.
 
 ## 2. Thủ môn
 
@@ -181,7 +181,7 @@ Sáu câu hỏi vượt qua vấn đề thông tin nhanh hơn bất kỳ chuyên
 |---|---|---|
 | Ai | Ai quyết định dùng nó, và ai chịu trách nhiệm về những gì nó tạo ra? | Chủ sở hữu là con người có tên |
 | Cái gì | Nó làm nhiệm vụ gì, và nó không được làm gì? | Phạm vi và các ranh giới |
-| Khi nào | Nó chạy khi nào, và đầu ra của nó được dựa vào khi nào? | Thời điểm trách nhiệm phát sinh |
+| Khi nào | Nó chạy khi nào, và đầu ra của nó được dựa vào khi nào? | Thời điểm chủ sở hữu xác nhận, và trách nhiệm giải trình kéo dài bao lâu |
 | Ở đâu | Dữ liệu đi đâu, và nhà cung cấp xử lý nó ở đâu? | Rà soát bảo vệ dữ liệu, bảo mật và nơi lưu trữ dữ liệu |
 | Tại sao | Tại sao lại là nhiệm vụ này, và nó phục vụ mục tiêu kinh doanh nào? | Mục đích được nêu rõ |
 | Như thế nào | Mô hình nào, công cụ nào và quyền hạn nào, và nó được dừng như thế nào? | Thẩm quyền và lối thoát |
@@ -208,7 +208,7 @@ Các hàng Cái gì, Tại sao và Như thế nào cung cấp bốn yếu tố c
 
 Công việc của hai hàng giữa là đưa rủi ro về hàng đầu tiên. Hàng cuối cùng là một kỷ luật về năng lực, không phải một thất bại trong lập kế hoạch: một đội pháp chế chạy hết công suất không còn gì cho ngày mà không ai lường trước.
 
-Một hội thảo về mua bán và sáp nhập năm 2016 đã thêm một trạng thái thứ năm mà bảng không thể hiện, *điều "biết" sai*: một rủi ro mà tổ chức coi là điều biết rằng mình biết nhưng thực ra không phải. Trong một giao dịch, nó được gánh bằng các cam đoan và bản ghi nhớ sau khi hoàn tất giao dịch. Trong một doanh nghiệp không có quản trị, quản lý rủi ro và tuân thủ, đó là trạng thái nguy hiểm nhất, vì không ai để ý đến nó.
+Một hội thảo về mua bán và sáp nhập năm 2016 đã thêm một trạng thái thứ năm mà bảng không thể hiện, *điều "biết" sai*: một rủi ro mà tổ chức coi là điều biết rằng mình biết nhưng thực ra không phải. Trong một giao dịch, nó được gánh bằng các bảo đảm (warranties) và bản ghi nhớ sau khi hoàn tất giao dịch. Trong một doanh nghiệp không có quản trị, quản lý rủi ro và tuân thủ, đó là trạng thái nguy hiểm nhất, vì không ai để ý đến nó.
 
 *Ten Tools* đọc rủi ro pháp lý qua định nghĩa trong ISO 31000, hướng dẫn quản lý rủi ro của Tổ chức Tiêu chuẩn hóa Quốc tế (International Organization for Standardization, ISO), theo đó rủi ro là tác động của sự không chắc chắn lên các mục tiêu, và chia sự không chắc chắn pháp lý thành bốn loại:
 
@@ -586,7 +586,7 @@ Trao đổi chứng cứ là nơi các doanh nghiệp không có quản trị, q
 | Đánh giá | Nhu cầu nguồn lực, rủi ro và lợi suất | Chúng ta có đủ sức chi trả không, và rủi ro có xứng với lợi suất không? |
 | Triển khai | Định vị, kế hoạch, con người | Có thể triển khai nó như thế nào, ai có thể làm, họ cần gì và khi nào? |
 
-**Công cụ: sáu câu hỏi, mở rộng.** *Toolbox* đặt các câu hỏi của Công cụ 1 dưới sáu người hầu trung thực của Rudyard Kipling và biến mỗi câu thành bốn câu, tách những gì đang làm với những gì nên làm và với những gì có thể làm khác đi. Nó buộc cuộc trao đổi đi từ mô tả sang các phương án thay thế.
+**Công cụ: sáu câu hỏi, mở rộng.** *Toolbox* đặt các câu hỏi của Công cụ 1 dưới sáu người hầu trung thực của Rudyard Kipling và biến mỗi câu thành ba hoặc bốn câu, tách những gì đang làm với những gì nên làm và với những gì có thể làm khác đi. Nó buộc cuộc trao đổi đi từ mô tả sang các phương án thay thế.
 
 | Câu hỏi | Hiện tại | Có nên | Khác đi |
 |---|---|---|---|
@@ -700,7 +700,7 @@ Trao đổi chứng cứ là nơi các doanh nghiệp không có quản trị, q
 
 Nguồn mà *Toolbox* lấy cách phân loại này không được ghi lại và là Không rõ (Unknown).
 
-**Điều gì thay đổi.** Áp dụng AI là một sự thay đổi ở mọi tầng của kim tự tháp cùng lúc, và phần lớn doanh nghiệp tiến hành nó như một thay đổi kiểu chuyên gia hoặc chỉ thị ở tầng đáy: mua một công cụ, thiết kế lại nhiệm vụ, ban hành một chính sách. Đó là phần dễ, nhìn thấy được. Phần khó nằm ở đỉnh: liệu mọi người có còn kiểm tra đầu ra khi nó thường là đúng không, liệu có ai cảm thấy mình có thể dừng một hệ thống đang đi sai không, liệu trách nhiệm được nhận lấy hay lặng lẽ giao cho cỗ máy. Đó là hành vi và văn hóa, và chúng đáp ứng với các chiến lược giáo dục và tham gia, vốn chậm hơn. Theo cách nói này, Slow AI là sự từ chối chạy phần thay đổi nhìn thấy được nhanh hơn mức phần vô hình có thể theo kịp.
+**Điều gì thay đổi.** Áp dụng AI là một sự thay đổi ở mọi tầng của kim tự tháp cùng lúc, và phần lớn doanh nghiệp tiến hành nó như một thay đổi kiểu chuyên gia hoặc chỉ thị ở tầng đáy: mua một công cụ, thiết kế lại nhiệm vụ, ban hành một chính sách. Đó là phần dễ, nhìn thấy được. Phần khó nằm ở đỉnh: liệu mọi người có còn kiểm tra đầu ra khi nó thường là đúng không, liệu có ai cảm thấy mình có thể dừng một hệ thống đang đi sai không, liệu trách nhiệm được nhận lấy hay lặng lẽ giao cho cỗ máy. Đó là hành vi và văn hóa, và chúng đáp ứng với các chiến lược giáo dục và tham gia, vốn chậm hơn.
 
 **Dùng AI cho việc này.**
 - Hãy yêu cầu một mô hình soạn thông điệp cho mỗi tầng của kim tự tháp: thay đổi quy trình, các bản mô tả vai trò mới, bản ghi nhớ về tái tổ chức và, khó nhất, lời giải thích vì sao thay đổi đó quan trọng.
@@ -757,7 +757,7 @@ Cuốn sổ tay năm 2008 thiết kế một bộ phận pháp chế toàn cầu
 - Tại Hàn Quốc, một công ty niêm yết có tổng tài sản từ 500 tỷ won Hàn Quốc (KRW) trở lên vào cuối năm tài chính gần nhất phải ban hành tiêu chuẩn kiểm soát tuân thủ và bổ nhiệm ít nhất một nhân viên hỗ trợ tuân thủ (준법지원인), là một luật sư, một giáo sư luật có thâm niên ít nhất năm năm hoặc một người khác đủ điều kiện theo Nghị định thi hành, được bổ nhiệm bằng nghị quyết của hội đồng quản trị cho nhiệm kỳ ba năm làm việc toàn thời gian, người kiểm tra việc tuân thủ các tiêu chuẩn đó và báo cáo cho hội đồng quản trị (Commercial Act, Article 542-13; Enforcement Decree, Articles 39 và 41; Article 39 loại trừ các công ty mà luật khác đã buộc phải có tiêu chuẩn kiểm soát nội bộ và một nhân viên tuân thủ).
 - Serious Accidents Punishment Act (Luật Xử phạt Tai nạn Nghiêm trọng, Act No. 17907) của Hàn Quốc đặt nghĩa vụ xây dựng và vận hành một hệ thống quản lý an toàn và sức khỏe lên cá nhân chủ doanh nghiệp hoặc cán bộ quản lý chịu trách nhiệm. Khi việc vi phạm nghĩa vụ đó dẫn đến cái chết của một người lao động, luật quy định hình phạt tù ít nhất một năm hoặc phạt tiền đến 1 tỷ KRW, hoặc cả hai, đối với cá nhân, phạt tiền đến 5 tỷ KRW đối với công ty và, khi nghĩa vụ bị vi phạm cố ý hoặc do sơ suất nghiêm trọng, bồi thường thiệt hại đến năm lần tổn thất; công ty chỉ thoát khỏi khoản phạt tiền và khoản bồi thường gấp nhiều lần đó nếu đã thực hiện sự chú ý và giám sát cần thiết. Luật có hiệu lực từ ngày 27 tháng 1 năm 2022 và, đối với cá nhân kinh doanh (sole proprietors) và đối với nơi làm việc có dưới 50 người lao động (trong xây dựng, các dự án dưới 5 tỷ KRW), từ ngày 27 tháng 1 năm 2024; nơi làm việc có dưới năm người lao động nằm ngoài chương về tai nạn công nghiệp.
 
-Điểm đáng chú ý cho luật sư xây dựng chức năng pháp lý không phải là hai quy tắc này mà là khuôn mẫu chúng cho thấy: những nghĩa vụ từng là thông lệ tốt giờ được luật định gắn với các cá nhân có tên. Đó là Final Liability được viết thành luật, và [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) theo dõi pháp luật về AI đang đi theo cùng hướng đó đến đâu.
+Điểm đáng chú ý cho luật sư xây dựng chức năng pháp lý không phải là hai quy tắc này mà là khuôn mẫu chúng cho thấy: những nghĩa vụ từng là thông lệ tốt giờ được luật định gắn với các cá nhân có tên. Cả hai là những quy định tương đồng (analogue) với Final Liability, vốn là một học thuyết về quản trị chứ không phải pháp luật *[Pháp luật có tính ràng buộc, Hàn Quốc. Dẫn chiếu: Commercial Act, Article 542-13; Serious Accidents Punishment Act, Articles 4, 6, 7 và 15. Tính đến ngày 29 tháng 11 năm 2026 (KST).]*, và [ai-governance-for-boards](https://github.com/rolldabones/ai-governance-for-boards) theo dõi pháp luật về AI đang đi theo cùng hướng đó đến đâu.
 
 **Điều gì có thể thu nhỏ.** Một công ty khởi nghiệp mang cùng bản điều lệ trên một khung nhỏ hơn. Tổng Cố vấn Pháp lý có thể là một người, có thể làm bán thời gian, và hội đồng quản trị có thể là các nhà sáng lập và hai nhà đầu tư. Tuyến báo cáo độc lập, sổ đăng ký hợp đồng, kênh tiếp nhận, sổ đăng ký sử dụng AI, mạng lưới luật sư bên ngoài và cuộc kiểm tra hằng năm đều vẫn khả thi ở quy mô đó, và xây dựng trước vòng gọi vốn tổ chức đầu tiên thì rẻ hơn nhiều so với sau đó.
 
@@ -789,7 +789,7 @@ Cuốn sổ tay năm 2008 đưa ra các số liệu tham chiếu từ một cu�
 
 | Thước đo | Theo dõi điều gì | Vì sao quan trọng |
 |---|---|---|
-| Việc sử dụng AI được quản trị | Tỷ lệ việc sử dụng AI trong sổ đăng ký có một chủ sở hữu có tên, một mục đích được nêu rõ và một cách dừng đã được thử | Trong một doanh nghiệp khởi đầu không có quản trị, quản lý rủi ro và tuân thủ, nó bắt đầu gần bằng không; sự tăng lên của nó là bằng chứng rõ ràng nhất rằng chức năng đang hoạt động |
+| Việc sử dụng AI được quản trị | Tỷ lệ việc sử dụng AI trong sổ đăng ký có một chủ sở hữu có tên, một mục đích được nêu rõ, các ranh giới đã xác định và một cách dừng đã được thử | Trong một doanh nghiệp khởi đầu không có quản trị, quản lý rủi ro và tuân thủ, nó bắt đầu gần bằng không; sự tăng lên của nó là bằng chứng rõ ràng nhất rằng chức năng đang hoạt động |
 | Thời gian đến khi cho phép | Số ngày từ một yêu cầu sử dụng AI đến một câu "Có, nếu" hoặc "Không" | Một câu trả lời chậm khiến bộ phận kinh doanh đi vòng qua chức năng pháp lý |
 | Dịch vụ AI được rà soát | Tỷ lệ hợp đồng dịch vụ AI mà pháp chế đã đọc | Những hợp đồng mà doanh nghiệp ký thường xuyên nhất và đọc ít nhất |
 | Lỗi bắt được trước khi dựa vào | Lỗi của mô hình được phát hiện khi rà soát, theo loại | Cho thấy việc xác minh đang diễn ra; mục tiêu không phải là không tìm thấy lỗi nào, mà là không bỏ sót lỗi nào |
@@ -912,16 +912,16 @@ Hai biểu mẫu này là mức tối thiểu mà một doanh nghiệp cần đ�
 > **Có, việc sử dụng này được cho phép, nếu:**
 > 1. **Mục đích.** Nó chỉ được dùng cho: [nhiệm vụ và mục tiêu kinh doanh].
 > 2. **Thẩm quyền.** Nó được: [những hành động nó được thực hiện, những hệ thống và dữ liệu nó được tiếp cận, mọi cam kết nó được đưa ra].
-> 3. **Ranh giới.** Nó không được: [những hành động, dữ liệu và quyết định nằm ngoài phạm vi của nó]; đầu ra của nó được kiểm tra bởi: [ai, như thế nào, bao lâu một lần].
-> 4. **Lối thoát.** Nó được dừng: [bởi ai, như thế nào và khi có điều kiện kích hoạt nào]; nếu bị dừng, công việc được tiếp tục bằng: [phương án dự phòng].
+> 3. **Ranh giới.** Nó không được: [những hành động, dữ liệu và quyết định nằm ngoài phạm vi của nó]; nó hoạt động trong: [các giới hạn về khối lượng, thời gian và, khi có tiền hoặc hàng hóa được chuyển, giá trị, được thực thi bên ngoài mô hình]; các hành động không thể đảo ngược: [không có, hoặc từng loại và lý do không cần phê duyệt từng lần]; đầu ra của nó được kiểm tra: [kiểm tra những gì, bởi ai hoặc bằng gì, sâu đến đâu, bao lâu một lần và vì sao như vậy là đủ].
+> 4. **Lối thoát.** Nó được dừng: [bởi ai, như thế nào và khi có điều kiện kích hoạt nào, ngoài tầm kiểm soát của mô hình]; nếu bị dừng, công việc được tiếp tục bằng: [phương án dự phòng].
 >
-> **Người cho phép:** [họ tên, chức vụ], người xác nhận rằng mình biết việc sử dụng đó làm gì (Hiểu biết, Knowledge), đã thấy bằng chứng rằng nó hoạt động như mô tả (Bằng chứng, Evidence), có tư cách để cho phép nó (Thẩm quyền, Authority), đã có thời gian cân nhắc nó (Thời gian, Time) và có mọi sự chấp thuận mà doanh nghiệp đòi hỏi (Chấp thuận, Permission).
+> **Người cho phép:** [họ tên, chức vụ], người xác nhận rằng mình biết việc sử dụng đó làm gì (Hiểu biết, Knowledge), đã thấy bằng chứng rằng nó hoạt động như mô tả (Bằng chứng, Evidence), có tư cách để cho phép nó (Thẩm quyền, Authority), đã có thời gian cân nhắc nó (Thời gian, Time) và đã có thể từ chối mà không bị trả đũa (Quyền từ chối, Permission).
 >
-> **Chủ sở hữu:** [họ tên, chức vụ], người chịu trách nhiệm về kết quả và có thể can thiệp.
+> **Chủ sở hữu:** [họ tên, chức vụ], người chịu trách nhiệm về kết quả và có quyền quyết định, quyền giám sát và quyền can thiệp.
 >
 > **Ngày:** [ngày] · **Rà soát trước ngày:** [ngày]
 
-Bốn điều kiện được đánh số là bốn yếu tố của một sự cho phép Informed Intent: mục đích, thẩm quyền, ranh giới và lối thoát. Năm xác nhận là năm điều kiện của người cho phép: Hiểu biết (Knowledge), Bằng chứng (Evidence), Thẩm quyền (Authority), Thời gian (Time) và Chấp thuận (Permission). Dòng chủ sở hữu là Final Liability.
+Bốn điều kiện được đánh số là bốn yếu tố của một sự cho phép Informed Intent: mục đích, thẩm quyền, ranh giới và lối thoát. Năm xác nhận là năm điều kiện của người cho phép: Hiểu biết (Knowledge), Bằng chứng (Evidence), Thẩm quyền (Authority), Thời gian (Time) và Quyền từ chối (Permission). Dòng chủ sở hữu là Final Liability.
 
 ## 25. Câu chuyện nguồn gốc: từ những công cụ này đến các tài liệu khác của tài khoản
 

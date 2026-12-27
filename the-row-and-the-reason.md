@@ -4,9 +4,9 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-17 December 2026
+17 December 2026 · revised 28 December 2026
 
-**Starting point.** A plant licenses a tool that ranks production operators for promotion. For each vacancy HR receives ten names. Ask HR how often anyone has looked at name eleven. In the constructed case in Section 8, the answer is never. Nothing in the vendor's bias report, the procurement file or the IT works agreement records that one cut, and it drives most of the risk the tool creates. This unit is about finding cuts like that before the tool decides who gets interviewed, and about writing the finding down so that someone with authority has to accept it or change it.
+**Starting point.** A plant licenses a tool that ranks production operators for promotion. For each vacancy HR receives ten names. Ask HR how often anyone has looked at name eleven. In the constructed case in Section 8, the answer is never. Nothing in the vendor's bias report, the procurement file or the IT works agreement records that one cut, and much of the risk the tool creates runs through it. This unit is about finding cuts like that before the tool decides who gets interviewed, and about writing the finding down so that someone with authority has to accept it or change it.
 
 **For:** the person who owns an AI system that affects people, the governance, risk management and compliance lead who runs the assessment, internal audit and the senior approver who will sign the decision. No technical background is assumed beyond knowing what the system is for.
 
@@ -255,18 +255,19 @@ A constructed case; the plant and its facts are invented. Run it as a group in 9
 
 **Step 6, treat and decide (15 minutes).** A reference answer: remove protected absence from attendance and normalize for hours worked, with shortlist rates by group each round against a threshold agreed with the works council (H2); attribute stoppages by cause and have HR review ranks 11 to 25 and every nomination (H1); a written explanation on request and a route to correct line data (H4); drop the appraisal summary until a matched test passes (H3); an agreement with the works council limiting the use of stoppage data (H5). The plant manager, as the named approver, defers the next round until the H1, H2 and H4 measures are in place, and signs. Switch: the HR director can suspend the tool for a round. Exit: the contract's termination clause. Triggers: a vendor model update, a new input, a complaint pattern, a group rate outside the threshold.
 
-**Debrief (5 minutes).** One design feature drives most of the exposure in every row: a cut at rank ten below which no person looks. Treat that first.
+**Debrief (5 minutes).** One design feature sits behind the lost interview in H1, H2 and H3: a cut at rank ten below which no person looks. Treat that first.
 
 **The legal overlay is not part of the exercise.** For orientation only: under the EU AI Act, a system intended to make decisions affecting promotion is listed in Annex III, point 4(b), and an Annex III system that profiles natural persons is always high-risk (Article 6(3)), with the deployer duties applying from 2 December 2027 ([consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727), read 17 December 2026). The data protection and works council rules of the Member State concerned apply as well. ⚠ A real deployment of this kind needs employment and data protection counsel in that Member State before the tool is used for a promotion round.
 
 ## 9. The register
 
-One row per harm to one stakeholder group. The fields follow the order of the method, and the right-hand column shows where the field is anchored, so that a register built this way can feed a fundamental rights impact assessment under Article 27 of the EU AI Act, or a data protection impact assessment, without rework.
+One row per harm to one stakeholder group. The fields follow the order of the method, and the right-hand column shows where the field is anchored, so that a register built this way can feed a fundamental rights impact assessment under Article 27 of the EU AI Act, or a data protection impact assessment. It replaces neither. The text of the instrument decides what must be added.
 
 | Field | Rule | Anchored in |
 |---|---|---|
 | ID | Stable across versions | |
 | System and version | Ties the row to a dated version of the six-element description | EU AI Act Art. 27(1)(a) |
+| Period and frequency of use | The period of time the system is intended to be used and how often | Art. 27(1)(b) |
 | Stakeholder | One group per row, with the differential subgroup where relevant | Art. 27(1)(c); NIST Map 5.1 |
 | Interest or right | Name the right where one is engaged | HUDERIA |
 | Harm | A consequence for that stakeholder, not a source word such as "bias" | Art. 27(1)(d) |
@@ -277,7 +278,7 @@ One row per harm to one stakeholder group. The fields follow the order of the me
 | Magnitude and likelihood | Each 1 to 5, each with reasons, rated on the most affected group | Section 5 |
 | Initial score and band | No unproven control credited | Section 5 |
 | Existing controls | What, how often, by whom; credited only on evidence of operation | Art. 27(1)(e) |
-| Proposed treatment | Mitigate, transfer, avoid or accept, with the control specified | NIST Manage 1.3; Art. 27(1)(f) |
+| Proposed treatment | Mitigate, transfer, avoid or accept, with the control specified and what is done if the harm occurs, internal governance and the complaint route included | NIST Manage 1.3; Art. 27(1)(f) |
 | Expected residual | M and L rated separately | Section 6 |
 | Residual | Blank until evidenced | NIST Manage 1.4 |
 | Assurance need | The evaluation question passed to testing, or "governance" | NIST Measure 1.1 |
@@ -287,7 +288,7 @@ One row per harm to one stakeholder group. The fields follow the order of the me
 
 Benefits go in their own rows, rated the same way, with the stakeholder who receives them. They are never netted against a harm inside a row.
 
-**Example row (H2).** Promotion-ranking tool, pilot version; operators with protected absences or part-time schedules; equal treatment in promotion; left off the shortlist more often; attendance that does not separate protected leave, rates not normalized for hours worked; the list decides who is interviewed and nobody looks below rank ten; evidence: the feature list and the pilot logs; unknown: shortlist rates by group; M 4, L 3, 12, High; no credited controls; treatment as in Step 6; expected residual 4 × 2 = 8, Moderate; residual blank; assurance need: shortlist rates by group over two rounds; owner: the plant HR director; acceptance pending; review on a vendor model update or a group rate outside the threshold.
+**Example row (H2).** Promotion-ranking tool, pilot version; used for each vacancy, period of use still to be recorded; operators with protected absences or part-time schedules; equal treatment in promotion; left off the shortlist more often; attendance that does not separate protected leave, rates not normalized for hours worked; the list decides who is interviewed and nobody looks below rank ten; evidence: the feature list and the pilot logs; unknown: shortlist rates by group; M 4, L 3, 12, High; no credited controls; treatment as in Step 6; expected residual 4 × 2 = 8, Moderate; residual blank; assurance need: shortlist rates by group over two rounds; owner: the plant HR director; acceptance pending; review on a vendor model update or a group rate outside the threshold.
 
 > **ForHumanity.** ForHumanity's Risk Management project publishes a risk management framework for AI, algorithmic and autonomous systems that builds on ISO 31000, with guiding documents that include a Risk Taxonomy (v2.1) and guidance on managing residual risks and disclosing them to users and stakeholders ([Risk Management project page](https://forhumanity.center/projects/risk-management/), read 17 December 2026). This unit's method rests on NIST AI RMF 1.0 and HUDERIA, not on ForHumanity's documents, and ForHumanity has not reviewed or endorsed it. Disclosure: I am a ForHumanity Certified Auditor, and GRC Solutions Korea is a ForHumanity licensee.
 

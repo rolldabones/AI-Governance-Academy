@@ -317,7 +317,7 @@ Six families, one sentence. Two entries, life sciences and nonprofits, are missi
 | The one who releases it and answers for it | Does this go out, and who says so? | Owner and Approver, Steps 6 and 9 |
 | The one it lands on | Who is affected if this is wrong: the customer, the patient, the employee, the supplier? | Step 4 |
 
-In a small team one person holds several of the first five roles. In every team the Owner is a human, named before the run: that is the AOTL row, and it is the one that cannot be left blank. The sixth person is never in the room, which is why the method makes someone read the setting on their behalf.
+In a small team one person may hold several of the first five roles at Tier 1 and Tier 2. At Tier 3 the Reviewer, the Approver and the Owner are three different people, so the fifth row takes two names. In every team the Owner is a human, named before the run: that is the AOTL row, and it is the one that cannot be left blank. The sixth person is never in the room, which is why the method makes someone read the setting on their behalf.
 
 **The process.** The plugin's instruction files are plain text, and each family invites you to rewrite them. That is where your organization's own way of working goes in: your playbook, your quoting rules, your escalation path. I hold that a team's own practices, written down and shared, are worth more than any vendor's or industry's version of them. So the people who do the work should write the plugin's local rules, and the plugin should not write theirs. A team that customizes a plugin together has done something useful before the AI has drafted a word: it has said out loud how it works.
 
@@ -469,7 +469,7 @@ The map reads work that already exists in this account. Each row points to where
 | Section 10: one workflow in thirty days | [08-one-workflow-thirty-days.md](08-one-workflow-thirty-days.md) and the [Consultant Workbook](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md) |
 | Section 10 and question 7: what leaves with you | [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot), for the GRCnext™ primitives (Services, Tolerances, Pipes, Switches, Exits) and whether an Exit would execute |
 | What the shelf means for the organization: which capabilities to keep, what a smaller core must still be able to do and the duties owed to the people affected | [*The Core and the Capability*](the-core-and-the-capability.md), the companion piece, especially Sections 6, 8 and 9 |
-| The cost of running many plugins | [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md), a work in progress, on the total cost per accepted outcome |
+| The cost of running many plugins | [Lean AI](https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai.md), closed to additions since 24 December 2026, on the total cost per accepted outcome |
 
 The Slow AI Kitchen also runs as a guided web application at [kitchen.grcskorea.com](https://kitchen.grcskorea.com/), in English, Korean, Vietnamese and Japanese. The repository is the text of record.
 

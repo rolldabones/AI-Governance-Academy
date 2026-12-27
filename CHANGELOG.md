@@ -2,6 +2,34 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.4] – 2026-12-28
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. Corrections; no template text, case or acceptance status changes. A further December release, on his instruction of the same day.
+
+**Statements of law**
+
+- ***The Signature and the Source*:** California regulates attorneys' use of generative AI by statute from 1 January 2027 (SB 574, Chapter 858 of 2026: Business and Professions Code section 6068.1; Code of Civil Procedure section 128.7). The act states no operative date, so that date is inferred. The State Bar's proposed rule amendments are in a third comment period to 12 January 2027. The table and checklists follow. *Using Claude for Legal* points to it. Both read at source on 28 December 2026.
+- ***The Supplier and the Customer*:** least-developed members of the World Trade Organization need not yet apply the TRIPS provisions relied on (Article 66.1).
+- ***The Row and the Reason*:** the register no longer claims to serve an Article 27 assessment "without rework" and gains the period and frequency of use, Article 27(1)(b).
+- ***Board Reading Guide*:** the provider definition and the Article 25(1) grounds follow the AI Act.
+- ***The Goalie and the Toolbox*, Korean and Vietnamese:** Final Liability is a doctrine of governance and not law; the Korean statutes are tagged as its analogues.
+
+**DOCTRINE.md v1.3.0**
+
+- *The Goalie* Form 2, in three languages: the authorizer's Permission is freedom to decline, the owner line records all three attributes, and the form asks for class limits, the care due and an exit outside the model's control. *Slow AI for the Chief Legal Officer*, *The Artificial Familiar* and *Systems Architecture for AI*: the same exit.
+- *The Evidence and the Exit* and *The Boundary and the Limit*: an allocation is defective once any one attribute is lost; an explanation does not rest on a model's own account. *The Philosopher-King Test*: a contract allocates liability between the parties and does not name the human who answers inside the organization.
+- *The Goalie*: the governed-use measure counts defined boundaries, which can lower the share it reports.
+
+**Using Claude for Legal with The Slow AI Kitchen**
+
+- The unsampled GREEN agreements have a named Owner, no skill output can clear a non-lawyer, a Tier 3 path is not lowered to Tier 2, and the recipes name a Reviewer. A firm with no second lawyer cannot run Recipes 2 to 5 as written, and Recipe 3 needs three people.
+
+**Other corrections**
+
+- Facts, figures, counts and cross-references in *Accurate for Whom*, *Board Reading Guide*, *Claude's Plugin Families*, *The Artificial Familiar*, *The Chain and the Name*, *The Core and the Capability*, *The Evidence and the Exit*, *The Mandate and the Switch*, *The Map and the Pair*, *The Opinion and the Evidence*, *The Philosopher-King Test*, *The Supplier and the Customer*, *Systems Architecture for AI* and `examples/fictional-client.md`. Archived editions are labeled where a reader is sent to use them, and Lean AI is described as closed.
+- The Korean and Vietnamese changes have not been read by a native reviewer. The Korean drawing sentence of Section 15 still waits for its reviewer.
+- README, the eight template version lines, `PUBLICATIONS.md` and `CITATION.cff` to v1.39.4 in lockstep.
+
 ## [1.39.3] – 2026-12-24
 
 Patch release, on Michael Paik's rulings of 6, 18 and 22 December 2026 (KST): corrections only. No template text, case or acceptance status changes. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.

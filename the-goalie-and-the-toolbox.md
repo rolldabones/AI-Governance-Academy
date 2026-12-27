@@ -4,7 +4,7 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-29 November 2026 · revised 16 and 24 December 2026
+29 November 2026 · revised 16, 24 and 28 December 2026
 
 Korean edition: [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a machine draft under the author's line review (초벌 번역, 저자 검토 중).
 
@@ -181,7 +181,7 @@ The six questions overcome the information problem faster than any treatise, bec
 |---|---|---|
 | Who | Who decided to use it, and who answers for what it produces? | The named human owner |
 | What | What task does it do, and what may it not do? | The scope and the boundaries |
-| When | When does it run, and when is its output relied on? | The point at which liability attaches |
+| When | When does it run, and when is its output relied on? | The point at which the owner confirms it, and how long accountability holds |
 | Where | Where does the data go, and where does the provider process it? | Data protection, confidentiality and residency review |
 | Why | Why this task, and what business objective does it serve? | The stated purpose |
 | How | Which model, which tools and which permissions, and how is it stopped? | The authority and the exit |
@@ -586,7 +586,7 @@ The *Toolbox* was the two-page set of tools carried into consulting engagements.
 | Evaluation | Resource requirements, risk and return | Can we afford it, and is the risk worth the return? |
 | Implementation | Positioning, the plan, the people | How can it be implemented, who can do it, what do they need and when? |
 
-**The tool: the six questions, expanded.** The *Toolbox* set Tool 1's questions under Rudyard Kipling's six honest serving-men and turned each into four, separating what is done now from what should be done and from what else could be done. It forces the conversation from description to alternatives.
+**The tool: the six questions, expanded.** The *Toolbox* set Tool 1's questions under Rudyard Kipling's six honest serving-men and turned each into three or four, separating what is done now from what should be done and from what else could be done. It forces the conversation from description to alternatives.
 
 | Question | Now | Should | Else |
 |---|---|---|---|
@@ -789,7 +789,7 @@ The 2008 handbook offered benchmark figures from a 2007 law department survey. T
 
 | Measure | What it tracks | Why it matters |
 |---|---|---|
-| AI uses governed | The share of AI uses in the register with a named owner, a stated purpose and a tested stop | In a firm that started without governance, risk management and compliance it starts near zero; its rise is the clearest evidence the function is working |
+| AI uses governed | The share of AI uses in the register with a named owner, a stated purpose, defined boundaries and a tested stop | In a firm that started without governance, risk management and compliance it starts near zero; its rise is the clearest evidence the function is working |
 | Time to authorization | Days from a request to use AI to a "Yes, if" or a "No" | A slow answer sends the business around the legal function |
 | AI services reviewed | The share of AI service contracts that legal has read | The contracts the firm signs most often and reads least |
 | Errors caught before reliance | Model errors found in review, by type | Shows that verification is happening; the target is not zero found, it is zero missed |
@@ -912,12 +912,12 @@ These two forms are the minimum a firm needs to govern its AI use. They are deli
 > **Yes, this use is authorized, if:**
 > 1. **Purpose.** It is used only for: [the task and the business objective].
 > 2. **Authority.** It may: [the actions it may take, the systems and data it may reach, any commitments it may make].
-> 3. **Boundaries.** It may not: [the actions, data and decisions outside its scope]; its output is checked by: [who, how, how often].
-> 4. **Exit.** It is stopped: [by whom, how and on what trigger]; if stopped, the work continues by: [the fallback].
+> 3. **Boundaries.** It may not: [the actions, data and decisions outside its scope]; it stays within: [limits of volume, time and, where money or goods move, value, enforced outside the model]; acts that cannot be undone: [none, or each kind and why it needs no approval one by one]; its output is checked: [what is checked, by whom or by what, how deeply, how often and why that is enough].
+> 4. **Exit.** It is stopped: [by whom, how and on what trigger, outside the model's control]; if stopped, the work continues by: [the fallback].
 >
-> **Authorized by:** [name, role], who confirms that he or she knows what the use does (Knowledge), has seen evidence that it works as described (Evidence), has the standing to authorize it (Authority), has had time to consider it (Time) and holds any permission the firm requires (Permission).
+> **Authorized by:** [name, role], who confirms that he or she knows what the use does (Knowledge), has seen evidence that it works as described (Evidence), has the standing to authorize it (Authority), has had time to consider it (Time) and was able to decline without retaliation (Permission).
 >
-> **Owner:** [name, role], who answers for the outcome and can intervene.
+> **Owner:** [name, role], who answers for the outcome and holds decision rights, oversight and the power to intervene.
 >
 > **Date:** [date] · **Review by:** [date]
 

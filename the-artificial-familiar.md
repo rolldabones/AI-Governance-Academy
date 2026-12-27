@@ -95,7 +95,7 @@ Twelve creatures appear in this piece. Six make the opening taxonomy below; four
 | **Summoned spirit** | The powerful but conditional servant | On what terms was it called, and how is it dismissed? | Invocation, permission and termination are part of the task |
 | **Enchanted implement** | The tool that keeps working | Who can stop it? | Automation without a working stop turns convenience into exposure |
 
-The [bestiary](#a-bestiary-further-reading) at the end gives at least one scholarly book and one good story for each.
+The [bestiary](#a-bestiary-further-reading) at the end gives at least one good story for each and a scholarly book for all but the enchanted implement.
 
 ## 2. Why the familiar wins, but only conditionally
 
@@ -371,7 +371,9 @@ Evidence:        Cite the agreement section and the playbook provision
                  for every material finding.
 Human oversight: A named human legal reviewer approves material
                  conclusions and any proposed action, and can stop the run.
-Exit:            Stop and return control on missing documents, conflicting
+Exit:            The named reviewer can halt the run and revoke the agent's
+                 access without its cooperation. The agent also stops and
+                 returns control on missing documents, conflicting
                  instructions, uncertainty or completion.
 Named owner:     [name, role]
 ```
@@ -514,7 +516,7 @@ My ranking of ten of the twelve figures by how much each helps someone who gover
 
 Two are left off the table and kept in the tests. The puppet describes the system's relationship to third parties rather than the system, and it does its work in Section 10. The enchanted implement is the Apprentice Test, and the epigraph.
 
-I would not describe AI as a homunculus. The figure pulls attention toward whether the artificial being resembles us, and that invites exactly the anthropomorphism responsible use should examine. When I first wrote the Conclusion of my book, [*Final Liability Rests with the Human*](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip/blob/main/manuscript/24-conclusion.md), I called the homunculus the right figure for the agent. Working on agentic AI changed my mind, and this piece is where that thinking now lives. The book's Conclusion has been revised to match: it records the change and makes the familiar the figure for the agent, the one that cannot occupy the lamp, the bench or the seal. The homunculus stays in this piece as a warning, and it ranks seventh because its warning yields one control, refusing the resemblance, while the golem's and the simulacrum's each yield a test and a set of controls.
+I would not describe AI as a homunculus. The figure pulls attention toward whether the artificial being resembles us, and that invites exactly the anthropomorphism responsible use should examine. When I first wrote the Conclusion of my book, [*Final Liability Rests with the Human*](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip/blob/main/manuscript/24-conclusion.md), I called the homunculus the right figure for the agent. Working on agentic AI changed my mind, and this piece is where that thinking now lives. The book's Conclusion has been revised to match: it records the change and makes the familiar the figure for the agent, the one that cannot occupy the lamp, the bench or the seal. The homunculus stays in this piece as a warning, and it ranks seventh because its warning yields one control, refusing the resemblance, while the golem's and the simulacrum's each yield a set of controls.
 
 Nor would I choose the golem. It is excellent on instruction and control, but its modern image as a literal-minded servant understates how generative, adaptive and surprising current systems are.
 
@@ -543,7 +545,7 @@ A piece that warns against mistaking metaphor for control should say where its o
 
 In many of the old stories the real danger is the summoner: the one who does not understand what has been summoned, cannot say what is wanted or lacks the discipline to use the power acquired.
 
-That may be the most durable lesson for enterprise AI. Informed Intent asks five conditions of the person who authorizes: Knowledge, Evidence, Authority, Time, Permission. The apprentice had none of the five. The harder work is making better practitioners, not better familiars.
+That may be the most durable lesson for enterprise AI. Informed Intent asks five conditions of the person who authorizes: Knowledge, Evidence, Authority, Time, Permission. The apprentice had forgotten the word that stops the broom and had no leave to begin. The harder work is making better practitioners, not better familiars.
 
 Keep the familiar small, name it for what it does and write its commission in a book anyone can read. It may extend a person's reach. It must not displace the person's judgment, and it must never be mistaken for a person.
 
@@ -566,7 +568,7 @@ Questions 8 and 10 may produce a record of exposure. Decide before the session w
 
 ## A bestiary: further reading
 
-For context and, yes, for fun. Each creature has scholarship and stories; read one of each. Where a primary text is in the public domain, the link goes to a free copy.
+For context and, yes, for fun. Most of the creatures have scholarship as well as stories. Where both are listed, read one of each. Where a primary text is in the public domain, the link goes to a free copy.
 
 ### Familiars
 
@@ -686,12 +688,12 @@ Each row points to where the account carries the argument as an instrument. Repo
 
 | In this piece | Where the account carries it |
 |---|---|
-| Section 2: the commission and the protagonist | [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), sections 2 and 3; [The Definition of Done](https://github.com/rolldabones/definition-of-done) |
+| Section 2: the commission and the protagonist | [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), sections 2 and 3; [The Definition of Done](https://github.com/rolldabones/definition-of-done) (archived edition) |
 | Section 3: literal execution and the switch | [computational-drafting](https://github.com/rolldabones/computational-drafting), the drafting of specifications that hold across human and machine readers; [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot) for Switches and Exits |
 | Section 4: simulated assurance | [*Sounds Good*](sounds-good.md), in this repository; [Coetzee's Kitchen](https://github.com/rolldabones/slow-ai-kitchen/blob/main/coetzees-kitchen.md) for Return to Source |
 | Section 5: the homunculus, the vocabulary discipline, Tiny Servants and Spellbooks | The [profile README](https://github.com/rolldabones/rolldabones#definitions) for the definitions of Tiny Servants and Spellbooks; [*The Compression and the Harness*](the-compression-and-the-harness.md), in this repository; the book's [Conclusion](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip/blob/main/manuscript/24-conclusion.md) |
 | Section 6: the ushabti and the hydra | The [profile README](https://github.com/rolldabones/rolldabones#definitions) for Tiny Servants; [*The Ungoverned Channel*](https://github.com/rolldabones/the-ungoverned-channel) for agents in a shared channel |
-| Section 9: the charter and the tests | The [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen), the method; the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the Informed Intent gate in tool form |
+| Section 9: the charter and the tests | The [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen), the method; the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool) (archived edition), the Informed Intent gate in tool form |
 | Sections 10 and 16: authority, ratification and the summoner | [*Slow AI for the Chief Legal Officer*](slow-ai-for-the-chief-legal-officer.md), in this repository; [AI Governance for Boards](https://github.com/rolldabones/ai-governance-for-boards) at board altitude |
 | Section 12: capture | [*The Map and the Pair*](the-map-and-the-pair.md), in this repository, on reading claims you cannot check yourself |
 

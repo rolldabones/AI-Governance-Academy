@@ -10,7 +10,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 **For:** non-executive directors, committee chairs and the executives who brief them, and the facilitators of board sessions and Client workshops who use the book as a reading text.
 
-**How it was made.** Each brief is confined to what its chapter says, and any quotation is verbatim. Every quotation was checked by script against the chapter, word for word; none departs from it. Where a brief defined one of the three doctrines, the definition was replaced with the sentence form in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8, the account's single normative statement of the three doctrines. The author reviewed the guide before publication. The book is the text of record: where a brief and its chapter differ, the chapter governs. The briefs are rebuilt when the book changes.
+**How it was made.** Each brief is confined to what its chapter says, and any quotation is verbatim. Every quotation was checked by script against the chapter, word for word; none departs from it. Where a brief defined one of the three doctrines, except in the key terms of the Preface brief, which keep the Preface's own words, the definition was replaced with the sentence form in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) section 8, the account's single normative statement of the three doctrines. The author reviewed the guide before publication. The book is the text of record: where a brief and its chapter differ, the chapter governs. The briefs follow book v1.12.1. Later changes to the book are not yet carried into them, apart from corrections to the briefs for Chapters 15 and 16.
 
 ---
 
@@ -493,7 +493,7 @@ Agentic AI stress-tests the **Three Lines Model** because all three lines assume
 **Why a board should care**
 - **Risk appetite:** The management body owns the ratio of agents to human oversight. "Adding agents without adding governance capacity is not scaling. It is accountability thinning with a productivity story attached."
 - **Oversight approvals:** Moving a system from human-in-the-loop to human-on-the-loop or human-in-command is "a governance event requiring formal approval," not a technical update.
-- **Assurance planning:** Periodic audit cycles leave gaps while agents operate continuously. Under EU AI Act Article 25, a substantial modification can turn a deployer into a provider with provider obligations.
+- **Assurance planning:** Periodic audit cycles leave gaps while agents operate continuously. Under EU AI Act Article 25, a substantial modification of a high-risk system can turn its deployer into a provider with provider obligations.
 
 **Key terms**
 - **Trust boundary:** "The explicit definition that transforms a policy aspiration into a governance control." It sets authorized, escalation and prohibited zones.
@@ -521,7 +521,7 @@ AI's opacity, cross-functional breadth and speed leave boards dependent on manag
 
 **Why a board should care**
 - **Setting the agenda and choosing who presents:** In the Deloitte survey, 72% of boards engaged the CIO or CTO on AI, and only 12% engaged the CISO or CRO. The board "receives nearly all of its information from the management team."
-- **Approving compensation metrics:** Qorvo weighted an AI objective at 20% of its long-term incentive. Ralph Lauren replaced sustainability metrics with AI scorecard metrics. The compensation committee can accelerate the very risk that the risk committee is meant to restrain.
+- **Approving compensation metrics:** Qorvo weighted an AI objective at 20% of its fiscal 2025 Objectives-based performance restricted stock units, part of its long-term incentive. Ralph Lauren disclosed plans to replace its citizenship and sustainability metrics with AI scorecard metrics. The compensation committee can accelerate the very risk that the risk committee is meant to restrain.
 - **Approving public disclosures:** Under *Sanford* commentary, a gap between public "responsible AI" claims and internal capacity compounds oversight liability with potential securities exposure.
 
 **Key terms**
@@ -549,7 +549,7 @@ The Risk Committee Chair directs the Chief Risk Officer to establish an independ
 Running the governance means deciding whether and how the enterprise can act; a governance, risk management and compliance function that only operates controls "inherits a design it did not author and cannot defend." No single function can bind authority, risk, evidence and consequence, so the chapter replaces the single seat with an allocation among five named owners. That allocation produces four outputs: the architecture, a live record, a change log and readiness for the asking.
 
 **Why a board should care**
-- **Setting risk appetite:** "A deployment outside the appetite cannot be signed for by anyone below the management body, however complete its record."
+- **Setting risk appetite:** "A deployment outside the appetite cannot be signed for, however complete its record."
 - **Choosing an AI governance structure:** Handing AI governance wholly to one function, the General Counsel included, lets "one owner carry a part it cannot produce." A steering group makes the join "nobody's responsibility."
 - **Positioning the General Counsel:** Most sit downstream, "with authority to advise but not to block." The board decides whether to grant standing at the deployment decision point.
 
@@ -645,7 +645,7 @@ Enterprise Clients, insurers and regulators judge AI governance with real money 
 - **Trustworthiness:** A property of the deployment, not the model. It means proven performance in the actual operational context, continuous monitoring for drift and documented human oversight proportionate to impact.
 - **TEVV:** Testing against defined scenarios, evaluation against acceptance criteria, validation in the real environment and verification after deployment, conducted at each lifecycle stage.
 - **Deployer:** An organization using an AI system under its own authority. Its obligations include oversight, log retention and input data.
-- **Provider:** The party placing a system on the market under its own name. A deployer becomes one through branding, substantial modification or changing a system's intended purpose so it becomes high-risk (Article 25(1)).
+- **Provider:** The party that develops a system, or has one developed, and places it on the market or puts it into service under its own name or trademark. A deployer is treated as the provider of a high-risk system if it puts its name or trademark on one, substantially modifies one so that it remains high-risk or changes a system's intended purpose so that it becomes high-risk (Article 25(1)).
 
 **Five discussion questions**
 1. Which policy responds to each material AI deployment? *Evidence:* a use-case inventory mapped to policy lines, plus current wordings and any CG 40 47, CG 40 48 or CG 35 08 endorsements.

@@ -4,7 +4,7 @@
 
 Son-U Michael Paik · Founder, GRC Solutions Korea
 
-1 November 2026
+1 November 2026 · revised 28 December 2026
 
 *GRC Solutions Korea is not affiliated with Anthropic, and Anthropic has not reviewed or endorsed this guide. Claude and Claude for Legal are Anthropic's product names, used here to refer to the product.*
 
@@ -77,7 +77,7 @@ The guide has six parts. Part I explains the words and the two things being comb
 
 Three reading paths. A General Counsel with twenty minutes reads Sections 4, 6, 7, 8 and 23. The person doing the setup reads Sections 9 to 13 with the product open, then Section 15. The person who will own the deployment reads everything, and Section 21 twice.
 
-The guide is complete in a defined sense. It runs one plugin (commercial-legal) and five of the ready-made legal artifacts from the decision to buy to the first quarterly review, and it names the other eleven plugins without working them. A team that has done everything in it will have a working first workflow, a registry entry, a role matrix and an evidence trail. It will not have covered its litigation, privacy or corporate practice; the same recipe form applies there, and the gap table in Section 21 is how to check any further plugin or artifact before relying on it.
+The guide is complete in a defined sense. It runs one plugin (commercial-legal) and four of the ready-made legal artifacts from the decision to buy to the first quarterly review, and it names the other eleven plugins without working them. A team that has done everything in it will have a working first workflow, a registry entry, a role matrix and an evidence trail. It will not have covered its litigation, privacy or corporate practice; the same recipe form applies there, and the gap table in Section 21 is how to check any further plugin or artifact before relying on it.
 
 Two conventions. Where the guide describes a screen or a label, it was seen in the product on 1 November 2026 and is written as seen; where it describes a behavior that Anthropic documents but I did not run, it says so. The method's units, steps, gates and tiers, are written as the Kitchen writes them: capitalized when numbered (Step 2, Gate 1, Tier 3) and lowercase otherwise; the role names (Owner, Reviewer, Approver, Builder, Preparer) are capitalized. The product's own built-in checks are also called gates, in the vendor's word; when this guide means the method's, it says the Kitchen's gates. All of these are explained in Section 5 before they are used.
 
@@ -144,7 +144,7 @@ The nine steps of one dish, with their kitchen names: Define the Dish (Step 1, f
 
 Tiers set the depth of each gate and never remove one. Tier 1 is low-stakes internal work. Tier 2 is moderate: internal analyses, training materials, Client-facing drafts under review, process documentation, with a full set of tests, a documented context check, a named Reviewer and an evidence log. Tier 3 is high-stakes: decisions affecting customers, employees or regulated operations, legal, compliance or risk determinations, external representations, automation tied to action, with the full method, the first pass retained as evidence, distinct Reviewer, Approver and Owner with the escalation path named, second review with an evidence log, a sign-off record, a remediation or rollback plan on file and a Service Record. The tier is assigned before the work begins, by a named human, with the reason recorded; in organizational use the registry under Step 10 sets it, and a team does not classify its own work down.
 
-Five task roles run through the recipes: Preparer, Builder, Reviewer, Approver and Owner. In a small team one person holds several. In every team the Owner is a human. At the Feast, three organizational roles: the AI Owner, accountable for AI-assisted outcomes in a function; AI Operators, trained and authorized to use specific tools at specific tiers; and an Executive Sponsor at the top of the escalation chain.
+Five task roles run through the recipes: Preparer, Builder, Reviewer, Approver and Owner. In a small team one person may hold several, except at Tier 3, where the Reviewer, the Approver and the Owner are three different people. In every team the Owner is a human. At the Feast, three organizational roles: the AI Owner, accountable for AI-assisted outcomes in a function; AI Operators, trained and authorized to use specific tools at specific tiers; and an Executive Sponsor at the top of the escalation chain.
 
 Three doctrines run through all twelve steps. **Informed Intent**: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. The playbook written before the review is the instrument that records that authorization, so that the machine executes a standard rather than reconstructing one afterward. **Slow AI**: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. In this product the three tests are applied at the joints, the approvals, the connectors and the exceptions, which is where the attention goes. **Final Liability rests with the Human**: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. In legal work that owner is a named lawyer on every output who holds all three, because the Owner cannot be the AI. The closing line of every document in this account states the third: Final Liability rests with the Human.
 
@@ -173,12 +173,12 @@ Step 10, Gate 8, is the authorized tool registry: which tools, for which workflo
 
 | Field | Entry |
 |---|---|
-| Tool | Claude Enterprise; the commercial-legal and privacy-legal plugins from anthropics/claude-for-legal; the Tabular review, Playbook deviation board, Cite check, Regulatory horizon scan and Ask legal artifacts |
+| Tool | Claude Enterprise; the commercial-legal plugin from anthropics/claude-for-legal; the Tabular review, Playbook deviation board, Cite check, Regulatory horizon scan and Ask legal artifacts |
 | Surfaces | claude.ai, the Claude desktop app, the Claude for Word sidebar |
 | Terms | Commercial terms with the data processing addendum signed; retention period set in the Enterprise retention controls and recorded here; matters the General Counsel designates as highly sensitive do not run here but on the API with zero data retention on a model it covers, or in the company's own cloud |
 | Tier 1 | Internal notes and summaries |
 | Tier 2 | Contract first pass (Recipe 2), horizon scans (Recipe 4), front-door routing (Recipe 5) |
-| Tier 3 | Anything filed, sent to a counterparty or relied on for a legal determination, and the GREEN path of NDA triage (Recipe 1) until reclassified; second review and sign-off record |
+| Tier 3 | Anything filed, sent to a counterparty or relied on for a legal determination, and the GREEN path of NDA triage (Recipe 1); second review and sign-off record |
 | Prohibited | Client material on personal accounts; material under a protective order until the order has been read against the Morgan conditions in Section 7; investigation material outside its designated workspace; any connector with write access to the document management system |
 | Connectors | Named individually; read-only unless the AI Owner approves otherwise; a research connector connected before any citation is relied on |
 | Sharing | Artifacts stay inside the organization; external sharing off unless the AI Owner allows it for a named artifact; production artifacts made in clean chats |
@@ -252,11 +252,11 @@ The Cookbook's starter set stays in Tiers 1 and 2. Recipe 3 below runs at Tier 3
 
 ## 15. Recipe 1: NDA triage
 
-**Tier.** 2 for the YELLOW and RED paths, which reach a lawyer by design. 3 for the GREEN path, which can reach signature without one, until the weekly sample has run clean for a quarter and the AI Owner records the reclassification in the registry.
+**Tier.** 2 for the YELLOW and RED paths, which reach a lawyer by design. 3 for the GREEN path, which routes to signature and needs a lawyer's recorded yes before it gets there.
 
-**The Dish.** The week's inbound nondisclosure agreements (NDAs), triaged so that only the hard ones reach a lawyer's desk. The plugin's three outcomes, in its own labels: GREEN, route to signature; YELLOW, flag for the named approver; RED, do not submit, talk to legal first. GREEN means route to signature. It does not negotiate.
+**The Dish.** The week's inbound nondisclosure agreements (NDAs), triaged so that a lawyer's time goes to the hard ones. The plugin's three outcomes, in its own labels: GREEN, route to signature; YELLOW, flag for the named approver; RED, do not submit, talk to legal first. GREEN means route to signature. It does not negotiate.
 
-**Done Means.** Five tests. No GREEN was issued before attorney-reviewed NDA positions were in the profile. Every YELLOW names its approver and every RED quotes the clause. No GREEN carries an obligation beyond confidentiality. While the GREEN path is Tier 3, every GREEN that went to signature carries a lawyer's recorded yes to the skill's question whether an attorney has reviewed it; once reclassified, the weekly sample stands in. The misses are logged.
+**Done Means.** Five tests. No GREEN was issued before attorney-reviewed NDA positions were in the profile. Every YELLOW names its approver and every RED quotes the clause. No GREEN carries an obligation beyond confidentiality. Every GREEN that went to signature carries a lawyer's recorded yes to the skill's question whether an attorney has reviewed it, whatever tier the registry gives the path. The misses are logged.
 
 **Prep by Hand.** Read three of this week's NDAs in full by hand and write the team's position for each check the skill runs: mutuality, the definition of confidential information and its marking and oral-disclosure rules, the carve-outs, residuals, term and survival, restrictive covenants, attorneys' fees, the backup and archival carve-out and governing law. Decide which side the company sits on for NDAs. The skill reads those positions from a section headed `NDA triage positions` under the matching side of the profile's Playbook. The template does not contain that section and the interview does not write it; the skill offers to add a position whenever it meets a term the playbook does not cover, says of itself that it "does not ship with default positions on NDA terms," and will not issue GREEN until the section exists and has been attorney-reviewed. Add the section yourself, under the side you use, before the first run. Its lines are what every GREEN will be measured against, and nobody but you can write them.
 
@@ -264,11 +264,11 @@ The Cookbook's starter set stays in Tiers 1 and 2. Recipe 3 below runs at Tier 3
 
 **Bring in AI.** In the desktop app, type `/commercial-legal:review` in the message box and attach the NDA; in Claude Code, give the file's path after the command. The command takes one agreement at a time, as a file, a link, a contract-system record or pasted text, and by default asks you to confirm where it is routing the review before it proceeds; the loop over the week's inbox is yours. The skill determines the side and asks if that is unclear. Any obligation beyond confidentiality, a standstill, a license grant, a non-solicit, a non-compete, exclusivity, an assignment of intellectual property, a right of first refusal, a most-favored-nation term or broad arbitration, makes the NDA YELLOW automatically. It checks the clauses listed above against the playbook. GREEN returns a check table with playbook references; a clean NDA gets one line, no red flags identified, route for signature per standard process. YELLOW returns one-line actionable edits and, for each flagged item, its section, the playbook position it hits, a legal risk rating, a business friction rating and a likely resolution. RED returns the exact quoted language, why it is a problem, the ratings and a recommended response: use our paper, push back with specific language or walk. Redlines are as small as possible, a word before a phrase, a subclause before a sentence, a sentence before a clause; anything needing new drafting is routed to legal. Three gates are built in. If the output is headed outside the privilege circle, the skill flags it and offers a privileged version and a sanitized one. Before a non-lawyer's GREEN proceeds to signature, the skill asks for an explicit yes to the question whether an attorney has reviewed, and without one it generates a one-page brief for the attorney instead. Without attorney-reviewed positions in the profile it will not issue GREEN at all, and defaults to YELLOW.
 
-**Who Signs.** The salesperson who runs the triage is the Builder. One named counsel is Owner of every YELLOW, every RED and the weekly GREEN sample, and is the attorney whose review the skill asks about. A second lawyer or the contracts manager is Reviewer of the sample. The signatory under the signature authority policy is Approver. The approvers named in the YELLOW labels come from the escalation matrix.
+**Who Signs.** The salesperson who runs the triage is the Builder. One named counsel is Owner of every YELLOW, every RED and every GREEN, and is the attorney whose review the skill asks about. A second lawyer or the contracts manager is Reviewer of the sample. The signatory under the signature authority policy is Approver. The approvers named in the YELLOW labels come from the escalation matrix.
 
 **Plate and Taste.** Each week, reread three GREENs in full against the positions written by hand. One miss returns the week's GREENs to YELLOW and reopens the profile, because a miss is a profile defect before it is a model defect.
 
-**Serve.** Sign within scope. Log what the triage missed. A Service Record within a day for the GREEN path while it is Tier 3. After a quarter of clean samples the AI Owner may record the GREEN path as Tier 2 in the registry; nothing else reclassifies it.
+**Serve.** Sign within scope. Log what the triage missed. A Service Record within a day for the GREEN path.
 
 What the product does at the gates: the refusal to issue GREEN without attorney-reviewed positions, which is Gate 1 built into the skill; the confirmation demanded before a non-lawyer's GREEN reaches signature, which is Gate 7; the automatic YELLOW for obligations beyond confidentiality, which is part of Gate 3; and quoted clauses with playbook references, which are Gate 6's evidence. What the Kitchen adds: the positions written by hand before the first run, the weekly rereading of what the machine passed, an Owner who is not the person pressing the button and the record.
 
@@ -286,7 +286,7 @@ What the product does at the gates: the refusal to issue GREEN without attorney-
 
 **Bring in AI.** For one contract, `/commercial-legal:review` in the Word sidebar with tracked changes on. The repository says every contract-touching skill is authored to work in the Claude for Word sidebar with tracked changes as the output mode, so that a reviewer accepts or rejects each change as for a human markup. I have not tested that path; test it on a contract you have already reviewed by hand before relying on it. For a stack of contracts, the playbook deviation board artifact: each clause marked standard, fallback or deviation with the contract's wording quoted beside the playbook position, and each deviation held, waiting for a decision, until the person who approves it approves. Asking for a stakeholder summary turns the review into two paragraphs for the business; that skill has no slash command and fires on the request.
 
-**Who Signs.** The deal lawyer is Owner. The approver of each deviation is whoever the escalation matrix names for that clause and amount.
+**Who Signs.** The deal lawyer is Owner. A second lawyer is Reviewer. The approver of each deviation is whoever the escalation matrix names for that clause and amount. The signatory under the signature authority policy is Approver at signature.
 
 **Plate and Taste.** Accept or reject every change. Never accept all. Check the three marked clauses first; if the review missed one, fix the profile, not the lawyer. Every plugin output carries the reviewer note, Sources, Read, Flagged for your judgment, Currency, Before relying. That is Gate 6, pre-printed by the vendor. Fill the human half.
 
@@ -308,7 +308,7 @@ What the product does at the gates: the deviation hold for a named approver, whi
 
 **Bring in AI.** From the gallery, Cite check, Try it to see the sample, then Make it yours; add the brief and the source files. The sample reads "31 citations. 7 need a reviewer." The flags come in three kinds. Can't be found: not found, by citation or by name. Substance: a quotation that differs by a word, a source read as saying something else, a citation with no significance, a pincite that points to the wrong page. Form: drop "at" before the pincite. Each flag takes one of three decisions: Fixed, Not an issue, Flag for attorney.
 
-**Who Signs.** The signing attorney, who certifies the filing under Federal Rule of Civil Procedure 11 in a United States federal court or the local equivalent, is Owner and, in a small firm, Approver as well; where the team allows it, a partner who did not draft approves. A second lawyer is Reviewer.
+**Who Signs.** The signing attorney, who certifies the filing under Federal Rule of Civil Procedure 11 in a United States federal court or the local equivalent, is Owner. A partner who did not draft approves. A second lawyer is Reviewer.
 
 **Plate and Taste.** Open every flag, and a sample of the unflagged. Can't be found means a missing file or a case that does not exist; pull it from the reporter before deciding which. Not an issue is a human override; record the reason. The artifact flags what it detects. The risk sits in what it did not.
 
@@ -330,7 +330,7 @@ What the product does at the gates: the comparison of each footnote against its 
 
 **Bring in AI.** From the gallery, Regulatory horizon scan, Try it, then Make it yours. Describe the business and where it operates. The artifact puts upcoming laws and regulations on one timeline, scores each for its impact on the business and links it to its source; the sample shows an impact rating and a next key date for each item. Then ask it what it excluded, and why.
 
-**Who Signs.** Regulatory counsel owns the timeline.
+**Who Signs.** Regulatory counsel owns the timeline. A second lawyer is Reviewer.
 
 **Plate and Taste.** Click every link. No official source, delete the item. Compare the timeline against the hand list and account for every regime missing from either side.
 
@@ -352,7 +352,7 @@ What the product does at the gates: a source link on every item, which is Gate 6
 
 **Bring in AI.** From the gallery, Ask legal, Try it, then Make it yours. The artifact has two views, Legal and Colleague, and three tabs: Inbox, with filters for new, waiting and due or late; Guidance, with filters for published, lawyers only, drafts and to review, an audience setting per item and the Approved by and Review by fields; and Insights. The sample reports its own headline figure, the share answered without a lawyer. Read that figure weekly. Do not celebrate it.
 
-**Who Signs.** The lawyer named in Approved by owns the answer. The lawyer who receives a routed question owns that one.
+**Who Signs.** The lawyer named in Approved by owns the answer. The lawyer who receives a routed question owns that one. A second lawyer is Reviewer.
 
 **Plate and Taste.** Weekly, read what was routed and sample what was answered. An item that keeps escalating becomes new guidance or leaves the set. An answer a lawyer would not have given retires its item the same day.
 
@@ -414,7 +414,7 @@ Four documents govern a legal team's use of this product as at 1 November 2026, 
 
 **The courts.** *Heppner* turned on a consumer account and the absence of counsel's direction; it said nothing about lawyers using enterprise tools. *Morgan v. V2X* approved protective-order language that reads like a registry entry: no training on inputs, no disclosure beyond service delivery, deletion on request, written documentation kept and the name of the platform disclosed on order. None of the decisions Anthropic reports is appellate, and a protective order binds the parties to it. Read yours.
 
-**Your bar rules require more.** Competence, including technological competence; confidentiality in the selection and supervision of vendors; supervision of non-lawyer assistance, which is what a skill is; candor to the tribunal, which is what Recipe 3 protects; and, where a bar opinion or a Client asks for it, disclosure and consent in the engagement letter. The product's gates do not satisfy any of them. They make the lawyer's satisfaction of them faster to evidence.
+**Your bar rules require more.** Competence, including technological competence; confidentiality in the selection and supervision of vendors; supervision of non-lawyer assistance, which is what a skill is; candor to the tribunal, which is what Recipe 3 protects; and, where a bar opinion or a Client asks for it, disclosure and consent in the engagement letter. A statute can add to them: from 1 January 2027 California requires an attorney to disclose the use of generative AI to the court for documents submitted to it ([*The Signature and the Source*](the-signature-and-the-source.md), 2.3). The product's gates do not satisfy any of them. They make the lawyer's satisfaction of them faster to evidence.
 
 ## 23. Next steps: the first day, week, month and quarter
 
@@ -438,7 +438,7 @@ What to do, in order, with the section that explains each item.
 
 **The first month: one workflow, measured.**
 
-11. Run NDA triage as Recipe 1 for four weeks: one lawyer owns every YELLOW and RED and rereads three GREENs a week; the misses are logged; a Service Record closes each week while the GREEN path is Tier 3 (Section 15).
+11. Run NDA triage as Recipe 1 for four weeks: one lawyer owns every YELLOW, RED and GREEN and rereads three GREENs a week; the misses are logged; a Service Record closes each GREEN within a day (Section 15).
 12. Review one supplier MSA as Recipe 2 on a contract you have already reviewed by hand, so you can see what the review missed (Section 16).
 13. Staff the brigade: the role matrix, the training record and the billing code for AI work (Section 20).
 14. Write the first incident procedure before you need it: who pulls an output, who reads the profile, who writes the Service Record (Section 20).
@@ -446,7 +446,7 @@ What to do, in order, with the section that explains each item.
 
 **The first quarter: review, then widen.**
 
-16. Hold the first quarterly review of the registry: what ran, what was prohibited and whether the GREEN path has earned Tier 2 (Sections 8 and 15).
+16. Hold the first quarterly review of the registry: what ran, what was prohibited and what the weekly GREEN samples showed (Sections 8 and 15).
 17. Read the Service Records together; ten of them trigger a method review (Section 20).
 18. Only now add a second plugin, and before relying on it run the gap table of Section 21 against its skill files and samples.
 19. Reread Section 25. Anything whose status has moved since 1 November 2026 is a reason to recheck the matching instruction, and a reason to tell me.

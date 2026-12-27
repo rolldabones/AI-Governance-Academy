@@ -8,7 +8,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 **Version note.** Version 1 of this specification is Seth Fenster's LinkedIn post "If an Am Law 100 firm hired me as their Chief AI Officer tomorrow, here's exactly what I'd do in the first 90 days" (Founder & CEO, Litvue; August 2026): [original post](https://www.linkedin.com/posts/seth-fenster_if-an-am-law-100-firm-hired-me-as-their-chief-share-7496334818847248384-etxj/). Credit for the inspiration and for the 90-day brief belongs there. Version 2 is this document: an independent answer to the same brief, built on the governance frameworks maintained at [github.com/rolldabones](https://github.com/rolldabones).
 
-**Amended 18 October 2026 (Korea Standard Time, KST):** phase table added; no other text changed. **Amended 20 October 2026 (KST):** section count corrected to seventeen; Phases added to the Contents; one comma removed; "Day 90" capitalized. **Amended 20 October 2026 (KST), v1.14.0:** Final Liability line set to its canon short form; phase table wording aligned; three acronyms spelled out; AI GRC Copilot named as now titled. **Amended 18 December 2026 (KST), v1.39.1:** in Section 3, the clause saying that the rules of professional conduct already classify by consequence is struck; the rules do not do so in those terms, and the same sentence was replaced in *Slow AI for the Chief Legal Officer* on 17 December 2026. **Amended 24 December 2026 (KST), v1.39.3:** two instruments that were archived on 26 November 2026 are marked as archived editions, and the closing line no longer calls every instrument maintained.
+**Amended 18 October 2026 (Korea Standard Time, KST):** phase table added; no other text changed. **Amended 20 October 2026 (KST):** section count corrected to seventeen; Phases added to the Contents; one comma removed; "Day 90" capitalized. **Amended 20 October 2026 (KST), v1.14.0:** Final Liability line set to its canon short form; phase table wording aligned; three acronyms spelled out; AI GRC Copilot named as now titled. **Amended 18 December 2026 (KST), v1.39.1:** in Section 3, the clause saying that the rules of professional conduct already classify by consequence is struck; the rules do not do so in those terms, and the same sentence was replaced in *Slow AI for the Chief Legal Officer* on 17 December 2026. **Amended 24 December 2026 (KST), v1.39.3:** two instruments that were archived on 26 November 2026 are marked as archived editions, and the closing line no longer calls every instrument maintained. **Amended 28 December 2026 (KST), v1.39.4:** seven further links to archived instruments are marked as archived editions.
 
 ---
 
@@ -75,7 +75,7 @@ If experimentation competes with billable-hour expectations, experimentation wil
 
 Treat participation as productive firm work and measure the investment.
 
-Structured learning counts too. The [Slow AI Kitchen's workshop](https://github.com/rolldabones/slow-ai-kitchen#the-workshop) is a training method as much as a control architecture: it runs teams through the twelve steps on real tasks, so the discipline is learned by cooking rather than by policy memo. [The AI Generalist](https://github.com/rolldabones/the-ai-generalist) is the one-day on-ramp: large language model (LLM) foundations, a repeatable prompting workflow and the minimum AI governance, risk management and compliance control set.
+Structured learning counts too. The [Slow AI Kitchen's workshop](https://github.com/rolldabones/slow-ai-kitchen#the-workshop) is a training method as much as a control architecture: it runs teams through the twelve steps on real tasks, so the discipline is learned by cooking rather than by policy memo. [The AI Generalist](https://github.com/rolldabones/the-ai-generalist) (archived edition) is the one-day on-ramp: large language model (LLM) foundations, a repeatable prompting workflow and the minimum AI governance, risk management and compliance control set.
 
 ## 1. Establish Informed Intent.
 
@@ -91,7 +91,7 @@ The last question is not optional. DOCTRINE.md states it plainly: an authorizati
 
 Informed Intent is as stated in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), the account's single normative statement of the three doctrines. Stating intent to the model is a user skill that serves it, and it is trainable. Teach lawyers to state intent to the model before the work begins: the task, the audience, the constraints, the form of the answer and what done looks like. Prefer workflows that force that clarification before any output is produced. The Kitchen opens this way by design, Define the Dish and then Mise en Place with a Definition of Done before AI touches the task, and a well-built operating prompt halts on missing inputs rather than inventing them.
 
-The [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool) is the Informed Intent gate in tool form, aligned to the EU AI Act, the National Institute of Standards and Technology AI Risk Management Framework (NIST AI RMF) and ISO/IEC 42001, and mapped by topic to ISO/IEC 42005.
+The [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool) (archived edition) is the Informed Intent gate in tool form, aligned to the EU AI Act, the National Institute of Standards and Technology AI Risk Management Framework (NIST AI RMF) and ISO/IEC 42001, and mapped by topic to ISO/IEC 42005.
 
 This becomes the baseline against which architecture, controls and return on investment are evaluated.
 
@@ -133,7 +133,7 @@ Evaluate training and secondary use, retention, telemetry, subprocessors, data r
 
 Ask separately what the arrangement does to privilege and work product. Whether disclosure to a provider risks waiver is jurisdiction-specific, and it must be answered before the first privileged document moves, not after.
 
-Read the agreements as what they are: risk-transfer mechanisms and executable business plans. The [Contract Mechanism Review Assistant](https://github.com/rolldabones/Contract-Mechanism-Review-Assistant) exists for exactly this review. And observe the drafting rule in DOCTRINE.md: a vendor can assume contractual risk between the parties; it cannot assume a duty the firm owes a regulator. In a law firm the logic reaches further: the professional duties owed a Client are the lawyer's under the rules of professional conduct and do not delegate to a vendor.
+Read the agreements as what they are: risk-transfer mechanisms and executable business plans. The [Contract Mechanism Review Assistant](https://github.com/rolldabones/Contract-Mechanism-Review-Assistant) (archived edition) exists for exactly this review. And observe the drafting rule in DOCTRINE.md: a vendor can assume contractual risk between the parties; it cannot assume a duty the firm owes a regulator. In a law firm the logic reaches further: the professional duties owed a Client are the lawyer's under the rules of professional conduct and do not delegate to a vendor.
 
 Client-specific restrictions must also be capable of overriding firm-wide permissions, and the firm must be able to evidence each override when the Client asks. Outside counsel guidelines increasingly say so expressly.
 
@@ -203,7 +203,7 @@ Models should be replaceable.
 
 The firm's knowledge, controls, evaluations and workflows should not be.
 
-That is optionality, and optionality is the core safety property of the [GRCnext™](https://github.com/rolldabones/GRCnext-Copilot) framework, which supplies the operating primitives: Services, Tolerances, Pipes, Switches, Exits. The gateway is a Pipe. A provider change is an Exit. [RedCap-00](https://github.com/rolldabones/RedCap-00) tests whether the Exit would actually execute under disruption, before the day the firm needs it.
+That is optionality, and optionality is the core safety property of the [GRCnext™](https://github.com/rolldabones/GRCnext-Copilot) framework, which supplies the operating primitives: Services, Tolerances, Pipes, Switches, Exits. The gateway is a Pipe. A provider change is an Exit. [RedCap-00](https://github.com/rolldabones/RedCap-00) (archived edition) tests whether the Exit would actually execute under disruption, before the day the firm needs it.
 
 ## 9. Connect identity and authorization.
 
@@ -247,7 +247,7 @@ Measure the baseline before introducing AI. This is [Gate 2 of the Kitchen](http
 
 Otherwise there is no credible return-on-investment calculation later.
 
-[RedCap-01](https://github.com/rolldabones/RedCap-01) carries the same discipline into target selection: pick work whose improvement changes the decisions that determine objective achievement, not work that is merely frequent.
+[RedCap-01](https://github.com/rolldabones/RedCap-01) (archived edition) carries the same discipline into target selection: pick work whose improvement changes the decisions that determine objective achievement, not work that is merely frequent.
 
 ## 12. Convert tacit legal judgment into evaluation rubrics.
 
@@ -271,7 +271,7 @@ The objective is not merely to teach AI how the firm writes.
 
 It is to make the firm's definition of quality measurable.
 
-A rubric written this way is a specification, and specification design is its own discipline: [computational drafting](https://github.com/rolldabones/computational-drafting), the design of specifications that translate human and institutional intent into behavior across legal, organizational and technical interpreters. Write the rubric before the work begins and it becomes a [Definition of Done](https://github.com/rolldabones/definition-of-done): acceptance criteria fixed in advance, confirmed before reliance.
+A rubric written this way is a specification, and specification design is its own discipline: [computational drafting](https://github.com/rolldabones/computational-drafting), the design of specifications that translate human and institutional intent into behavior across legal, organizational and technical interpreters. Write the rubric before the work begins and it becomes a [Definition of Done](https://github.com/rolldabones/definition-of-done) (archived edition): acceptance criteria fixed in advance, confirmed before reliance.
 
 ## 13. Test before trusting.
 
@@ -305,7 +305,7 @@ Give the system only as much autonomy as the consequence justifies.
 
 The first production system should be capable of demonstrating measurable improvement while remaining observable, reversible and interruptible.
 
-A workflow like this is what I have elsewhere called a [Tiny Servant](https://redcaps.substack.com/p/made-to-hold): narrow purpose, clear boundaries, a named owner, one useful task done well, then it stops. The [Origami Method](https://github.com/rolldabones/origami-method) is the design discipline for folding one: stage-gated, with creases, gates and a fold log. For a legal team on Claude for Legal, [*Using Claude for Legal with The Slow AI Kitchen*](using-claude-for-legal-with-the-slow-ai-kitchen.md) works the same first workflow, NDA triage, as its first recipe.
+A workflow like this is what I have elsewhere called a [Tiny Servant](https://redcaps.substack.com/p/made-to-hold): narrow purpose, clear boundaries, a named owner, one useful task done well, then it stops. The [Origami Method](https://github.com/rolldabones/origami-method) (archived edition) is the design discipline for folding one: stage-gated, with creases, gates and a fold log. For a legal team on Claude for Legal, [*Using Claude for Legal with The Slow AI Kitchen*](using-claude-for-legal-with-the-slow-ai-kitchen.md) works the same first workflow, NDA triage, as its first recipe.
 
 ## 15. Measure economics, quality and risk together.
 
@@ -355,7 +355,7 @@ A guided implementation of the twelve steps runs at [kitchen.grcskorea.com](http
 
 ## Day 90: Definition of Done
 
-"Definition of Done" is not a figure of speech here. It is the [acceptance doctrine](https://github.com/rolldabones/definition-of-done): done is defined before the work begins and confirmed before reliance.
+"Definition of Done" is not a figure of speech here. It is the [acceptance doctrine](https://github.com/rolldabones/definition-of-done) (archived edition): done is defined before the work begins and confirmed before reliance.
 
 At the end of 90 days, the firm should not merely have "AI."
 
