@@ -20,7 +20,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 2. Frameworks differ in how they group controls, not in the controls themselves. Take the grouping from the instrument that binds you, and test the controls against it.
 3. A principle can be audited only once it is written as a commitment that names a system, an owner, an action and a date.
 4. Test a program by tracing one live system from the inventory to the stop, and finding the first link that has no owner or no record.
-5. Every material outcome traces to a named person with decision rights, oversight and the power to intervene. A committee vote does not replace that name.
+5. Every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. A committee vote does not replace that name.
 
 ## Contents
 
@@ -110,7 +110,7 @@ Design choices to make and write down:
 - **Give the first line a named risk role,** a risk partner inside the team that builds or buys systems. Problems found there never reach a committee.
 - **Write whether each committee advises or decides.** A committee that can stop or change a product is a control. One that cannot is a forum, and the register should not credit it as a control.
 
-The accountable executive row is **Final Liability** in organizational form: Final Liability rests with the Human, so each material outcome traces to a named person with decision rights, oversight and the power to intervene, and a committee vote does not replace that name.
+The accountable executive row is **Final Liability** in organizational form: Final Liability rests with the Human, so every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene, and a committee vote does not replace that name.
 
 **One test for any allocation of responsibility.** However the organization draws its matrix of who does, who answers, who is consulted and who is told, two things must hold: every activity has exactly one person who answers for it, and that person holds the authority the delegation gives them. The stop is the activity most often left with no one. Give the system owner the right to stop in an emergency without a meeting, and let the accountable executive answer for the stop afterwards.
 

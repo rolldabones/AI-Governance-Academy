@@ -404,7 +404,7 @@ The order of the pillars matters. Toyota lists *jidoka* first, and so does the p
 
 The practice's module defines the term in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability" (Paik 2026g, Lean AI). Its unit is one accepted business outcome. The module disclaims novelty and any ownership of the term, and it is closed to additions since 24 December 2026: its checks are documentary, no enterprise pilot has been run and no saving is established.
 
-Three measures follow from this paper's argument. The first and the third are already in the module, and the second is proposed here.
+Three measures follow from this paper's argument. The module carries all three; the second was first proposed here.
 
 1. *Cost per accepted outcome.* The total attributable cost of all cases and attempts, divided by the outcomes accepted under a definition of done agreed beforehand. Failed attempts and review time stay in the numerator.
 2. *Oversight load per owner.* $\lambda_j$ of Section 8, with the governed share beside it.
@@ -465,7 +465,7 @@ A hypothesis should say what would count against it. Each row of Table 7 can be 
 
 | If the argument is right | How to test it | What would count against it |
 |:------------------------|:---------------------------|:------------------------|
-| Once an owner's review is full, more cannot be accepted by reading each item less without more defects found later | Track $D$ and $O$ per owner, and the minutes given to each item, beside defect rates as volume is added | With $D$ at or above $O$ and the review design unchanged, the owner gives each item fewer minutes, more are accepted and defects found later do not rise |
+| Once an owner's review is full, more cannot be accepted by reading each item less without more defects found later | Track $D$ and $O$ per owner, and the minutes given to each item, beside defect rates as volume is added | With $D$ at or above $O$, production alone is added, with the review design and $O$ unchanged; the owner gives each item fewer minutes, more are accepted and defects found later do not rise |
 | Failures cluster where one owner's $D$ had passed $O$ | In each incident review, ask whether the review existed in the design and whether it was performed | Incidents show no relation to oversight load |
 | Exceptions move together after a model change | Compare exception shares across workflows in the weeks before and after each provider update | Workflows on the same model fail independently |
 | Judgment decays where routine work is fully delegated and nothing replaces it | Plant known errors in the work at intervals, as the Workbook's synthetic case kit does, and track how many the reviewers catch | Detection holds over years with no learning design |

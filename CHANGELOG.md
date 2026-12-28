@@ -2,6 +2,18 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.5] – 2026-12-28
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No template text, case or acceptance status changes.
+
+- ***Using Claude for Legal with The Slow AI Kitchen*:** where Recipes 4 and 5 reach Tier 3, a third person is Approver and the Tier 3 controls of Section 5 apply. The AI Owner no longer signs reclassifications, because v1.39.4 removed them. The opening no longer says that all seven examples are recipes. ***Claude's Plugin Families*:** Step 6 confirms the Approver too.
+- ***The Mandate and the Switch*:** the GRCnext™ framework is stated in GRCnext-Copilot and not in grc; the fourth of the hotel's questions is the one about the exit. ***The Chain and the Name*:** Final Liability in the canon's words.
+- ***The Boundary and the Limit*:** the first row of Table 7 adds production alone, as Proposition 1 of the Lean AI module does; the module carries all three measures. Still version 1.5.
+- ***The Supplier and the Customer*:** the first reason for an open model, in Section 6, no longer reads OpenAI's term as wider than the same section states it below.
+- ***The Goalie and the Toolbox*, in three languages:** the tag for binding law stands beside the two Korean statutes and not beside Final Liability, which is a doctrine. No statement of law changes. The Vietnamese date line gains 24 December.
+- ***Sounds Good*:** in *Mata v. Avianca* opposing counsel reported first that the cases could not be found. ***Law Firm AI Deployment Spec*:** a count of eight.
+- README links the examples of runs A9 and A10. README, the eight template version lines, `PUBLICATIONS.md` and `CITATION.cff` to v1.39.5 in lockstep.
+
 ## [1.39.4] – 2026-12-28
 
 Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. Corrections; no template text, case or acceptance status changes. A further December release, on his instruction of the same day.

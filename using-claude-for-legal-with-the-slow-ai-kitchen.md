@@ -12,7 +12,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 >
 > LinkedIn, 1 November 2026
 
-**Starting point.** On 1 November 2026 (Korea Standard Time, KST) I published a LinkedIn post that opens with the line above, with nine comments beneath it: Anthropic's own sources, a setup guide and seven worked examples ([post](https://www.linkedin.com/feed/update/urn:li:activity:7522632632627716096/)). The post ran Claude for Legal, Anthropic's offering for in-house legal teams and law firms, through the twelve steps of the Slow AI Kitchen. This guide is the thread rewritten for a reader who is meeting Claude for Legal for the first time, and perhaps Claude for the first time. It runs from the decision to buy to the first quarterly review. Every command, label and field named here was checked against Anthropic's published source or against the product as it stood in my own Claude account that day, and Section 25 says which. The method's vocabulary is explained as it arrives, the seven examples are written out as recipes with their tests, and the guide keeps the one thing the thread could not hold: a table of what the product does at each of the method's gates, what it does not do and what the lawyer adds.
+**Starting point.** On 1 November 2026 (Korea Standard Time, KST) I published a LinkedIn post that opens with the line above, with nine comments beneath it: Anthropic's own sources, a setup guide and seven worked examples ([post](https://www.linkedin.com/feed/update/urn:li:activity:7522632632627716096/)). The post ran Claude for Legal, Anthropic's offering for in-house legal teams and law firms, through the twelve steps of the Slow AI Kitchen. This guide is the thread rewritten for a reader who is meeting Claude for Legal for the first time, and perhaps Claude for the first time. It runs from the decision to buy to the first quarterly review. Every command, label and field named here was checked against Anthropic's published source or against the product as it stood in my own Claude account that day, and Section 25 says which. The method's vocabulary is explained as it arrives, the worked examples are written out as recipes with their tests, and the guide keeps the one thing the thread could not hold: a table of what the product does at each of the method's gates, what it does not do and what the lawyer adds.
 
 **For:** the General Counsel or deputy deciding whether and how to adopt Claude for Legal; the lawyer or legal operations lead who will set it up; the person who will own it afterward; and any colleague who wants to understand what the product is before using it. No prior knowledge of Claude is assumed. The doctrine behind the method is [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md). The method is the [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen) and the recipe form is its [Cookbook](https://github.com/rolldabones/slow-ai-kitchen/blob/main/slow-ai-cookbook.md). This guide adds five recipes, two Feast records and one table. It adds no doctrine, step, gate, tier or form.
 
@@ -330,7 +330,7 @@ What the product does at the gates: the comparison of each footnote against its 
 
 **Bring in AI.** From the gallery, Regulatory horizon scan, Try it, then Make it yours. Describe the business and where it operates. The artifact puts upcoming laws and regulations on one timeline, scores each for its impact on the business and links it to its source; the sample shows an impact rating and a next key date for each item. Then ask it what it excluded, and why.
 
-**Who Signs.** Regulatory counsel owns the timeline. A second lawyer is Reviewer.
+**Who Signs.** Regulatory counsel owns the timeline. A second lawyer is Reviewer. A compliance determination is Tier 3: a third person is Approver, and the Tier 3 controls of Section 5 apply.
 
 **Plate and Taste.** Click every link. No official source, delete the item. Compare the timeline against the hand list and account for every regime missing from either side.
 
@@ -352,7 +352,7 @@ What the product does at the gates: a source link on every item, which is Gate 6
 
 **Bring in AI.** From the gallery, Ask legal, Try it, then Make it yours. The artifact has two views, Legal and Colleague, and three tabs: Inbox, with filters for new, waiting and due or late; Guidance, with filters for published, lawyers only, drafts and to review, an audience setting per item and the Approved by and Review by fields; and Insights. The sample reports its own headline figure, the share answered without a lawyer. Read that figure weekly. Do not celebrate it.
 
-**Who Signs.** The lawyer named in Approved by owns the answer. The lawyer who receives a routed question owns that one. A second lawyer is Reviewer.
+**Who Signs.** The lawyer named in Approved by owns the answer. The lawyer who receives a routed question owns that one. A second lawyer is Reviewer. A final answer to an individual is Tier 3: a third person is Approver, and the Tier 3 controls of Section 5 apply.
 
 **Plate and Taste.** Weekly, read what was routed and sample what was answered. An item that keeps escalating becomes new guidance or leaves the set. An answer a lawyer would not have given retires its item the same day.
 
@@ -367,7 +367,7 @@ What the product does at the gates: approval before colleagues see an answer, wh
 | Role | Who | Record |
 |---|---|---|
 | Executive Sponsor | The General Counsel | Named in the registry; top of the escalation chain |
-| AI Owner | One deputy per function | Accountable for outcomes in that function; signs reclassifications |
+| AI Owner | One deputy per function | Accountable for outcomes in that function |
 | AI Operators | The lawyers who have completed the cold-start interview for their plugin and a Slow AI Kitchen workshop | Listed against tools and tiers; training completion logged; reauthorized on a cycle |
 | Builders | The non-lawyers who run NDA triage and ask the front door | Authorized for Tier 1 and the triage path only |
 | Reviewer and Approver | Per the escalation matrix, by clause and amount | Distinct from the Owner at Tier 3 |

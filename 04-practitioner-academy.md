@@ -1,6 +1,6 @@
 # Prompt Template 04: Practitioner Academy
 
-Version 1.39.4 | 2026-12-28 | License: CC BY-NC-SA 4.0 | Program constants: 2 Days | US$12,500
+Version 1.39.5 | 2026-12-28 | License: CC BY-NC-SA 4.0 | Program constants: 2 Days | US$12,500
 
 ---
 

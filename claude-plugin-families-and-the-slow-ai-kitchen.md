@@ -343,7 +343,7 @@ The Slow AI Kitchen has twelve steps and ten gates. Steps 1 to 9 govern one piec
 | 3 | Knife Work (Gate 2, manual first pass) | Look at the material yourself first | Reads the request, the contract, the inspection report or the ledger before the plugin does |
 | 4 | Read the Kitchen (Gate 3, context) | Ask who is affected and what follows | Notes who this lands on and what happens if it is wrong, and confirms the tier |
 | 5 | Apply Heat (Gate 4, bounded AI use) | Use the AI inside those limits | Runs the plugin on this task, with the connectors the registry allows and no others |
-| 6 | Name the Chef de Partie (Gate 5, Final Liability) | Confirm who answers | Confirms the named Owner, the Reviewer and where a problem is escalated |
+| 6 | Name the Chef de Partie (Gate 5, Final Liability) | Confirm who answers | Confirms the named Owner, the Reviewer, the Approver and where a problem is escalated |
 | 7 | Build the Plate | Assemble the deliverable | Puts the draft into the form it will be used in |
 | 8 | Taste Before Service (Gate 6, verification) | Test it against the tests | Checks the draft against the Step 2 tests and against something outside the model: the source record, the drawing, the statute, the bank statement |
 | 9 | Open the Pass (Gate 7, release) | A person decides to let it go | Releases it or sends it back, and records which |
