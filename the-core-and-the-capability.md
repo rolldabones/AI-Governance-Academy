@@ -318,7 +318,7 @@ The piece reads work that already exists in this account. Each row points to whe
 2. **One study carries Section 5.** It is a good study and it is one study: one company, one day, one model.
 3. **Quinn is read in part.** The openings of both articles were read word for word and the body of the 2000 article in summary. The body of the 1994 article was not read. What I heard in his class in 1992 is recollection, not record.
 4. **The law in Section 9 is three examples.** They are not a survey, and the Korean provision is stated from practitioner sources. Nothing there is advice.
-5. **The permission categories are mine.** Prepare, Recommend, Execute and Commit are a proposed design vocabulary. They have not been tested in an engagement.
+5. **The permission categories are mine.** Prepare, Recommend, Execute and Commit are a proposed design vocabulary. No study validates them, and another organization may draw them differently.
 6. **The example in Section 11 is invented.** It shows an order of work, not a result.
 7. **It says little about small firms.** A five-person firm has no department to redesign. The argument applies to it mainly through Sections 6 and 8.
 

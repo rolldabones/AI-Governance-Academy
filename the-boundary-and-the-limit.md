@@ -402,7 +402,7 @@ The order of the pillars matters. Toyota lists *jidoka* first, and so does the p
 
 ### 9.4 Definition and measures
 
-The practice's module defines the term in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability" (Paik 2026g, Lean AI). Its unit is one accepted business outcome. The module disclaims novelty and any ownership of the term, and it is closed to additions since 24 December 2026: its checks are documentary, no enterprise pilot has been run and no saving is established.
+The practice's module defines the term in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability" (Paik 2026g, Lean AI). Its unit is one accepted business outcome. The module disclaims novelty and any ownership of the term, and it is closed to additions since 24 December 2026: its checks are documentary, no pilot result is published and no saving is established.
 
 Three measures follow from this paper's argument. The module carries all three; the second was first proposed here.
 
@@ -496,7 +496,7 @@ The practice this paper comes from was built before this theory was written, one
 
 Twenty-two repositories carried these answers as instruments at 17 November 2026 (thirteen of them are dated editions since 26 November 2026), in four layers: doctrine and method, assessment and decision tools, guidance for particular audiences and one field study (Paik 2026f, ECOSYSTEM.md; Appendix A). Three web applications carry them to people who will not open a repository: the guided Kitchen in four languages, a reference Library that indexes the account and the AI Architecture Studio, which walks a design from an overview to a blueprint.
 
-The account also keeps its failures in view, which is the purpose of reaching back. Of the twelve instruments it lists, the status table of 16 November 2026 records two as accepted, four as accepted with residuals and six as not accepted, each with the run and the failed case that decided it. Seven custom GPTs were retired on 1 October 2026, and one repository was retired and deleted in July. The Lean AI module on which Section 9 rests has been closed to additions since 24 December 2026, with no enterprise pilot run and no saving established. An account that argues for acceptance against criteria fixed in advance has to publish its own results by that rule.
+The account also keeps its failures in view, which is the purpose of reaching back. Of the twelve instruments it lists, the status table of 16 November 2026 records two as accepted, four as accepted with residuals and six as not accepted, each with the run and the failed case that decided it. Seven custom GPTs were retired on 1 October 2026, and one repository was retired and deleted in July. The Lean AI module on which Section 9 rests has been closed to additions since 24 December 2026, with no pilot result published and no saving established. An account that argues for acceptance against criteria fixed in advance has to publish its own results by that rule.
 
 The lessons from before AI are in the same place. The book opens with one of them: the personal seal at an investment bank in Seoul in 1991, which stood for approval and meant only presence (Paik 2026d, ch. 1).
 
@@ -504,7 +504,7 @@ This paper adds no doctrine, step, gate, tier or form to that account. It suppli
 
 ## 13. Limitations
 
-1. **It is a hypothesis.** No measurement of any firm is reported, because none is known to me that would bear the weight. The worked example is invented and the inequality has not yet been used in an engagement.
+1. **It is a hypothesis.** No measurement of any firm is reported, because none is known to me that would bear the weight. The worked example is invented, and the paper reports no use of the inequality on recorded data.
 2. **The economics is read in part and simplified.** Appendix B states how each source was read. Coase's paper was read in full. Most of the rest was read at the abstract, in the Nobel committee's summaries or in standard accounts. A specialist would object at several points. Alchian and Demsetz denied that authority marks the firm at all. Hart's theory concerns the ownership of physical assets and was not written about software. Penrose's limit is on the rate of growth and not on size. Fama and Jensen wrote about organizations of people.
 3. **The ownership rule is an inference.** As it is usually summarized, Hart and Moore's own analysis favors common ownership of assets that are of little use apart, which is not on offer here. Renting the model and owning the rest is what I take from the problem they describe. It is not their conclusion.
 4. **Direction without employment is a reading of Coase and not a statement of law.** Coase himself noted that the two concepts are not identical, and the reading treats metered access to a model as the hire of a machine, which an economist could contest.
@@ -745,7 +745,7 @@ The practice is published at [github.com/rolldabones](https://github.com/rolldab
 | | [definition-of-done](https://github.com/rolldabones/definition-of-done) | How done is defined before work begins and confirmed before reliance |
 | | [origami-method](https://github.com/rolldabones/origami-method) | A stage-gated method for designing repeatable AI workflows |
 | | [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) | The book manuscript and its two instruments |
-| | [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | The Korean edition, a machine draft under the author's review |
+| | [final-liability-rests-with-the-human-ko-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip) | The Korean edition, a working translation in review |
 | | [computational-drafting](https://github.com/rolldabones/computational-drafting) | Specifications that carry intent across legal, organizational and technical interpreters |
 | 2. Assessment and decision tools | [AI-Impact-Assessment-Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool) | Lifecycle impact assessment with the Informed Intent gate |
 | | [risk-informed-decision-making-prompt](https://github.com/rolldabones/risk-informed-decision-making-prompt) | Decisions under uncertainty, with an auditable work product |

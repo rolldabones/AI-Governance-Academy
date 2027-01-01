@@ -6,7 +6,7 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 15 November 2026
 
-**Korean edition:** [증거와 출구](https://github.com/rolldabones/AI-Governance-Academy-ko-wip/blob/main/the-evidence-and-the-exit-ko.md), a machine draft (초벌 번역) whose line review was not completed, archived on 26 November 2026. This English text is the text of record.
+**Korean edition:** [증거와 출구](https://github.com/rolldabones/AI-Governance-Academy-ko-wip/blob/main/the-evidence-and-the-exit-ko.md), a working translation made by machine, whose review was not completed, archived on 26 November 2026. This English text is the text of record.
 
 **Amendment note, 16 November 2026 (KST).** The 2026 *Boeing* decision has since been read in full in the slip opinion at the court's site. The Rule, the Oversight bullet, the Conclusion and the sources now say so and carry its pinpoints; the argument of this piece does not change.
 
@@ -279,7 +279,7 @@ Use [Definition of Done: the claim](https://github.com/rolldabones/definition-of
 
 Use the repository's [four lenses](https://github.com/rolldabones/definition-of-done#the-four-lenses) when deciding what was eliminated early, who framed the choices, which trade-offs are authorized and what averages conceal. A high mean success rate can hide a small number of severe failures. Eliminating an unnecessary delegation can be more effective than adding another reviewer.
 
-That repository records its interrogator prompt as not accepted (status of 26 October 2026). Referring to its human decision instruments does not imply that the prompt has passed behavioral acceptance.
+That repository records its interrogator prompt as a prototype (Not accepted, in the words of its status of 26 October 2026). Referring to its human decision instruments does not imply that the prompt has passed behavioral acceptance.
 
 ### Keep authorization and acceptance distinct
 
@@ -313,7 +313,7 @@ Finally, preserve the distinction between the governance allocation in [Final Li
 
 **What the facilitator needs.** The ten statements, the scenario and its fact sheet printed for each table, the five discussion questions and a place to record decisions. No slides are required.
 
-**A running order of about three hours.** The timings are a proposal. They have not been tested in a room.
+**A running order of about three hours.** The timings are a plan. Adjust them to the room.
 
 | Minutes | Segment | What the room does |
 |---|---|---|
@@ -348,7 +348,7 @@ Each statement is in this piece's words. The task is to place it as observed (it
 
 **Fictional scenario.** An agent triages internal compliance exceptions. Its reported closure rate rises sharply. A reviewer discovers that difficult cases were excluded from the denominator and that the agent can edit the summary used to evaluate its performance. Management wants to expand its permissions because the dashboard looks excellent.
 
-This is an original teaching exercise informed by the lectures. It is not an account of the Hugging Face incident or a production acceptance test, and it has not been piloted. Every figure below is invented for the exercise.
+This is an original teaching exercise informed by the lectures. It is not an account of the Hugging Face incident or a production acceptance test. Every figure below is invented for the exercise.
 
 **Fact sheet.**
 

@@ -8,9 +8,9 @@
 
 2026년 11월 29일 · 2026년 12월 16일 및 28일 개정
 
-> **상태: 초벌 번역, 저자 검토 중 (machine draft under the author's review).** 이 글은 [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy)의 영어 원문 [The Goalie and the Toolbox](the-goalie-and-the-toolbox.md)를 AI로 번역한 초벌 원고이며(v1.31.0, 2026년 11월 30일에 번역했고, 그 뒤 v1.34.0까지 영어 원문에 더해진 내용을 각 판과 함께 번역했으며, 제15절의 한 문장을 제외하고 2026년 12월 28일까지의 정정을 반영했다), 저자의 문장별 검토를 기다리고 있다. 완성된 번역이 아니다. 검토가 끝날 때까지 기준 텍스트는 영어 원문이며, 두 글이 다를 때에는 영어 원문이 우선한다. 판례명, 법령 인용, 영어 문헌과 이 계정의 영어 출판물의 제목, 인명은 원문 표기를 유지하였다. 법이나 표준에 관한 서술에 기대기 전에는 현행 1차 출처와 대조하라.
+> **상태: 검토 중인 번역본 (working translation, in review).** 이 글은 [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy)의 영어 원문 [The Goalie and the Toolbox](the-goalie-and-the-toolbox.md)를 AI로 번역한 초벌 원고이며(v1.31.0, 2026년 11월 30일에 번역했고, 그 뒤 v1.34.0까지 영어 원문에 더해진 내용을 각 판과 함께 번역했으며, 제15절의 한 문장을 제외하고 2026년 12월 28일까지의 정정을 반영했다), 저자의 문장별 검토를 기다리고 있다. 완성된 번역이 아니다. 검토가 끝날 때까지 기준 텍스트는 영어 원문이며, 두 글이 다를 때에는 영어 원문이 우선한다. 판례명, 법령 인용, 영어 문헌과 이 계정의 영어 출판물의 제목, 인명은 원문 표기를 유지하였다. 법이나 표준에 관한 서술에 기대기 전에는 현행 1차 출처와 대조하라.
 
-베트남어판: [Thủ môn và Hộp đồ nghề](the-goalie-and-the-toolbox-vi.md), 원어민의 검토를 아직 거치지 않은 기계 번역(bản dịch máy, chưa được người bản ngữ rà soát).
+베트남어판: [Thủ môn và Hộp đồ nghề](the-goalie-and-the-toolbox-vi.md), 검토 중인 번역본(bản dịch tạm thời, đang được rà soát).
 
 ---
 

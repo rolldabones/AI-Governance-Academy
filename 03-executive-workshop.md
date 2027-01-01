@@ -1,6 +1,6 @@
 # Prompt Template 03: Executive Workshop
 
-Version 1.39.5 | 2026-12-28 | License: CC BY-NC-SA 4.0 | Program constants: 1 Day | US$7,500
+Version 1.39.6 | 2027-01-02 | License: CC BY-NC-SA 4.0 | Program constants: 1 Day | US$7,500
 
 ---
 

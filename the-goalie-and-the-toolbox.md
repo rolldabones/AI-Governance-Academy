@@ -6,9 +6,9 @@ Son-U Michael Paik · Founder, GRC Solutions Korea
 
 29 November 2026 · revised 16, 24 and 28 December 2026
 
-Korean edition: [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a machine draft under the author's line review (초벌 번역, 저자 검토 중).
+Korean edition: [골키퍼와 공구함](the-goalie-and-the-toolbox-ko.md), a working translation, in review (검토 중인 번역본).
 
-Vietnamese edition: [Thủ môn và Hộp đồ nghề](the-goalie-and-the-toolbox-vi.md), a machine translation not yet reviewed by a native speaker (bản dịch máy, chưa được người bản ngữ rà soát). This English text is the text of record.
+Vietnamese edition: [Thủ môn và Hộp đồ nghề](the-goalie-and-the-toolbox-vi.md), a working translation, in review (bản dịch tạm thời, đang được rà soát). Both were made by machine and sent to native readers for review on 16 December 2026. This English text is the text of record.
 
 ---
 

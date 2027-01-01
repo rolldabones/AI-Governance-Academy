@@ -2,6 +2,15 @@
 
 All notable changes to the AI Governance Academy Client Content Prompt Pack and Publications are documented here. Format follows Keep a Changelog conventions. Versioning is semantic.
 
+## [1.39.6] – 2027-01-02
+
+Patch release: how the repository speaks of its own use, on Michael Paik's instruction of 2 January 2027 (KST). No template instruction, case or acceptance status changes.
+
+- **README:** a short form above the Caution. The repository belongs to a body of work that is in use with Clients and still changing; use is not proof. The Caution and the Known limitation call the program spines planning structures and say that no check against a delivered program is published. The limitation stays open. The AI Architecture Studio is no longer called in progress: since 24 December 2026 it is maintained and not developed.
+- ***The Core and the Capability*, *The Evidence and the Exit* and *The Boundary and the Limit*:** five statements that something had not been tested, piloted, run or used now say what is published or what the reader should adjust. What is a hypothesis is still called one. The working paper stays at version 1.5.
+- **Translations:** the Korean and Vietnamese editions of *The Goalie and the Toolbox* are called working translations, in review. The head note of each still says that it was made by machine and that the English governs. No translated passage changes. *The Evidence and the Exit* describes its archived Korean edition in the same words and calls the Definition of Done interrogator a prototype, as ACCEPTANCE.md v1.3.0 does.
+- README, the eight template version lines, `PUBLICATIONS.md` and `CITATION.cff` to v1.39.6 in lockstep.
+
 ## [1.39.5] – 2026-12-28
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No template text, case or acceptance status changes.
